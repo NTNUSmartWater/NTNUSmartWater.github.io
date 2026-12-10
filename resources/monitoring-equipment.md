@@ -64,8 +64,8 @@ blurbs:
         credit: "Joseph Kwarko-Kyei, 2024"
 ---
 
-The group works with the water and wastewater department of Ålesund municipality to monitor environmental conditions and how they affect the urban water system in Ålesund. Much of this work centres on Brusdalsvatnet, the main drinking-water source for Ålesund and several neighbouring municipalities.
+The group cooperates closely with the water and wastewater department of Ålesund municipality to monitor environmental conditions and how they interact with water infrastructure in Ålesund. Much of this work centres on Brusdalsvatnet, a drinking-water source for Ålesund and several neighbouring municipalities.
 
-Ongoing and earlier investigations use the lake as a case study for digitalisation and automation in source-water protection, in projects including [DigiWater]({{ '/projects/digiwater/' | relative_url }}), [Smart Water]({{ '/projects/smart-water/' | relative_url }}) and [Climate change and waterborne illness]({{ '/projects/climate-waterborne-illness/' | relative_url }}).
+Past and present investigations use the lake as a case study for digitalisation and automation technologies in source-water protection, in projects including [DigiWater]({{ '/projects/digiwater/' | relative_url }}), [Smart Water]({{ '/projects/smart-water/' | relative_url }}) and [Climate change and waterborne illness]({{ '/projects/climate-waterborne-illness/' | relative_url }}).
 
 {% include blurbs.html %}

@@ -45,7 +45,16 @@
     </div>
     <nav class="primary-nav" aria-label="{{ locale.menu }}">
       <ul class="wrap nav-list">
-        {% for item in site.data.navigation -%}
+        {%- comment -%} Home first, then the other tabs in alphabetical order of their label in this language. {%- endcomment -%}
+        {% capture nav_keys %}{% for nav_item in site.data.navigation %}{% unless nav_item.id == "home" %};;{{ locale.navigation[nav_item.id] }}|{{ nav_item.id }}{% endunless %}{% endfor %}{% endcapture %}
+        {% assign nav_sorted = nav_keys | remove_first: ";;" | split: ";;" | sort_natural %}
+        {% assign nav_items = site.data.navigation | where: "id", "home" %}
+        {% for key in nav_sorted %}
+          {% assign nav_id = key | split: "|" | last %}
+          {% assign nav_match = site.data.navigation | where: "id", nav_id %}
+          {% assign nav_items = nav_items | concat: nav_match %}
+        {% endfor %}
+        {% for item in nav_items -%}
           <li>
             <a href="{{ item.path | prepend: locale.prefix | relative_url }}"{% if route == item.path %} aria-current="page"{% elsif item.id == "projects" and page.project_order %} aria-current="location"{% elsif item.id == page.parent %} aria-current="location"{% endif %}>{{ locale.navigation[item.id] }}</a>
           </li>

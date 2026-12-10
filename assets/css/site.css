@@ -392,6 +392,12 @@ main { flex: 1 0 auto; }
 
 .photo-grid a { display: block; }
 
+.photo-credit {
+  margin-top: .35rem;
+  color: var(--muted);
+  font-size: .85rem;
+}
+
 @media (max-width: 40rem) {
   .photo-grid { grid-template-columns: 1fr 1fr; }
 }

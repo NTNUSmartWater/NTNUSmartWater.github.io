@@ -12,6 +12,7 @@ blurbs:
     maker_url: "https://www.ysi.com/"
     model: "Vertical Profiler System, EXO2-sonde"
     text: "En profileringsbøye fra YSI som er forankret i Brusdalsvatnet, senker en multiparametersonde for vannkvalitet gjennom vannsøylen med faste mellomrom. Profilene viser hvordan temperatur og vannkvalitet endrer seg med dybde og årstid, blant annet sjiktning og omrøring, og brukes til å kalibrere og kontrollere de hydrodynamiske modellene og vannkvalitetsmodellene for innsjøen."
+    photo_credit: "Joseph Kwarko-Kyei, 2025"
     photos:
       - file: profiler-buoy
         alt: "Den gule profileringsbøyen med solcellepaneler og instrumentmast, forankret i Brusdalsvatnet."
@@ -20,17 +21,17 @@ blurbs:
       - file: profiler-buoy-moored
         alt: "Profileringsbøyen og en merkebøye på innsjøen, med lave skyer over lia."
   - title: "Værstasjon i Brusdalen"
-    text: "En værstasjon i Brusdalen, ved innsjøen, registrerer det lokale været. Stasjonen er bygd rundt en datalogger av typen Campbell Scientific CR1000X og måler lufttemperatur, luftfuktighet, vindstyrke og vindretning, kort- og langbølget stråling, snødybde og lufttrykk, og et himmelkamera registrerer skydekket. Dataene beskriver været ved selve innsjøen og brukes i studier og modeller av innsjøen og nedbørfeltet."
+    text: "En værstasjon i Brusdalen, ved innsjøen, registrerer det lokale været. Stasjonen er bygd rundt en datalogger av typen Campbell Scientific CR1000X og måler lufttemperatur, luftfuktighet, vindstyrke og vindretning, kort- og langbølget stråling og lufttrykk, og et himmelkamera registrerer skydekket. Dataene beskriver været ved selve innsjøen og brukes i studier og modeller av innsjøen og nedbørfeltet."
+    photo_credit: "Joseph Kwarko-Kyei, 2025"
     photos:
       - file: weather-station-brusdal-north
         alt: "En værstasjonsmast og en nedbørmåler med vindskjerm på et jorde i Brusdalen."
-      - file: weather-station-pump-station
-        alt: "Værsensorer på en stang over Brusdalsvatnet."
   - title: "Ubemannet overflatefartøy av typen Otter med sonde"
     maker: "Maritime Robotics"
     maker_url: "https://www.maritimerobotics.com/"
     model: "Otter"
     text: "Et ubemannet overflatefartøy av typen Otter fører en multiparametersonde av typen AML-3 XC fra AML Oceanographic langs programmerte ruter og kartlegger vannkvaliteten i innsjøen mellom de faste målepunktene."
+    photo_credit: "Joseph Kwarko-Kyei, 2025"
     photos:
       - file: otter-on-lake
         alt: "Det ubemannede overflatefartøyet Otter, merket med logoene til NTNU og Ålesund kommune, på innsjøen."
@@ -45,6 +46,7 @@ blurbs:
     maker_url: "https://www.oceanalpha.com/"
     model: "SL40"
     text: "Et ubemannet overflatefartøy fra OceanAlpha har en automatisk vannprøvetaker, slik at prøver til laboratorieanalyse kan tas på valgte steder i innsjøen uten bemannet båt."
+    photo_credit: "Joseph Kwarko-Kyei, 2025"
     photos:
       - file: oceanalpha-sampler
         alt: "SL40 med åpen luke, som viser prøveflaskene og slangene i vannprøvetakeren."

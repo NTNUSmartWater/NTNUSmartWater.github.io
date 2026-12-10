@@ -7,7 +7,8 @@ Cards for the `blurbs` list in a page's front matter. Every card follows the sam
   the title is taken from the project page)
 - `text`, a short description
 - optional `photos`: each a `file` in assets/images/resources/ (without .jpg; a "-small" copy is
-  shown and links to the full-size file) and `alt`, a description of what the photo shows
+  shown and links to the full-size file) and `alt`, a description of what the photo shows.
+  `photo_credit` (photographer, year) is shown below the photos.
 - optional `publications` and `resources`, shown as on a project page (see publication-list.html
   and resource-list.html). Do not repeat the title's url, a project already listed under
   `projects`, or a link that the page's introduction gives.
@@ -55,6 +56,7 @@ Each card gets an id from its title (or `id`), so other pages can link to it.
             <li><a href="{{ photo_path | append: '.jpg' | relative_url }}"><img src="{{ photo_path | append: '-small.jpg' | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy"></a></li>
           {% endfor %}
         </ul>
+        {% if item.photo_credit %}<p class="photo-credit">{% if item.photos.size > 1 %}{{ blurb_locale.photo_credit_plural }}{% else %}{{ blurb_locale.photo_credit }}{% endif %}: {{ item.photo_credit | escape }}</p>{% endif %}
       {% endif %}
       {% if item.publications.size > 0 or item.resources.size > 0 %}
         <div class="blurb-sections">

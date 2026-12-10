@@ -390,10 +390,12 @@ main { flex: 1 0 auto; }
   list-style: none;
 }
 
+.photo-grid figure { margin: 0; }
+
 .photo-grid a { display: block; }
 
 .photo-credit {
-  margin-top: .35rem;
+  margin-top: .25rem;
   color: var(--muted);
   font-size: .85rem;
 }
@@ -418,12 +420,15 @@ main { flex: 1 0 auto; }
   border-top: 1px solid var(--line);
 }
 
-.page-banner {
+.page-banner { margin: 0 0 1.5rem; }
+
+.page-banner img {
   display: block;
   width: 100%;
   height: auto;
-  margin-bottom: 1.5rem;
 }
+
+.page-banner .photo-credit { text-align: right; }
 
 .page-body > p + .blurb-list,
 .page-body > p + .roster-group { margin-top: 1.5rem; }

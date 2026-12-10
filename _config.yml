@@ -30,4 +30,7 @@ exclude:
   - LICENSE
   - LICENSE-CONTENT.md
   - README.md
+  # Source photos and equipment manuals: local only, never published.
+  - resource_content
+  - tools
   - vendor

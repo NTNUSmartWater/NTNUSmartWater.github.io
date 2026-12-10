@@ -14,7 +14,12 @@ layout: default
     {% if page.lead %}<p class="lead">{{ page.lead | escape }}</p>{% endif %}
   </header>
   <div class="page-body">
-    {% if page.banner %}<img class="page-banner" src="{{ page.banner.file | prepend: '/assets/images/resources/' | append: '.jpg' | relative_url }}" alt="{{ page.banner.alt | escape }}">{% endif %}
+    {% if page.banner %}
+    <figure class="page-banner">
+      <img src="{{ page.banner.file | prepend: '/assets/images/resources/' | append: '.jpg' | relative_url }}" alt="{{ page.banner.alt | escape }}">
+      {% if page.banner.credit %}<figcaption class="photo-credit">{{ page.banner.credit | escape }}</figcaption>{% endif %}
+    </figure>
+    {% endif %}
     {{ content }}
     {% if page.project_order %}{% include project-sections.html project=page %}{% endif %}
   </div>

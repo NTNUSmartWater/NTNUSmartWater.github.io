@@ -21,8 +21,6 @@ en:
   additional_resources: Additional resources
   manufacturer: Manufacturer
   model: Model
-  photo_credit: Photo
-  photo_credit_plural: Photos
   licence: Licence
   project_label: Project
   projects_label: Projects
@@ -89,8 +87,6 @@ nb:
   additional_resources: Flere ressurser
   manufacturer: Produsent
   model: Modell
-  photo_credit: Foto
-  photo_credit_plural: Foto
   licence: Lisens
   project_label: Prosjekt
   projects_label: Prosjekter
@@ -157,8 +153,6 @@ nn:
   additional_resources: Fleire ressursar
   manufacturer: Produsent
   model: Modell
-  photo_credit: Foto
-  photo_credit_plural: Foto
   licence: Lisens
   project_label: Prosjekt
   projects_label: Prosjekt

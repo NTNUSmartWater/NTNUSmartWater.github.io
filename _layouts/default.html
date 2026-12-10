@@ -18,6 +18,9 @@
     <link rel="alternate" hreflang="{{ entry[0] }}" href="{{ alternate | absolute_url }}">
   {% endfor -%}
   <link rel="alternate" hreflang="x-default" href="{{ route | absolute_url }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
+  <link rel="icon" href="{{ '/assets/images/logo.png' | relative_url }}" type="image/png">
+  <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>

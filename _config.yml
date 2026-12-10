@@ -1,5 +1,13 @@
 title: Smart Water Lab
 campus: NTNU Ålesund
+# Public contact shown in the footer, from the person's NTNU profile.
+contact:
+  name: Razak Seidu
+  email: rase@ntnu.no
+  profile:
+    en: https://www.ntnu.edu/employees/rase
+    nb: https://www.ntnu.no/ansatte/rase
+    nn: https://www.ntnu.no/ansatte/rase
 url: https://ntnusmartwater.github.io
 baseurl: ""
 markdown: kramdown
@@ -20,5 +28,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - LICENSE
+  - LICENSE-CONTENT.md
   - README.md
   - vendor

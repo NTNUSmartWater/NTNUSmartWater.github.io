@@ -23,6 +23,12 @@ Open `http://localhost:4000`. To build without serving, run `bundle exec jekyll 
 - The Publications page shows one tab per publication kind. `assets/js/tabs.js` adds the tabs. Without JavaScript, the page lists every kind with links to each section.
 - Add News & outreach items to `_data/news.yml`, with one entry per story and summaries in all three languages. Link the original publisher's public page. List reposts and other outlets' versions of the same story under `also`. If a source page disappears, link an archived copy and set `archived: true`.
 - The separate `publication-updater` repository exports eligible records to `_data/updater_publications.json` and `_data/project_grants.json`. Review them on the local site, record exclusions in the updater, and export again. The curated bibliography and project pages can still be edited here.
+- List only current programmes and courses on the Teaching page. A course that is in NTNU's course registry but not taught this year stays. Remove a course once its page says it is no longer taught. Link programmes and courses to their pages on ntnu.edu and ntnu.no.
+- The footer contact comes from `contact` in `_config.yml`. Copy the name and email from the person's public NTNU profile.
+
+## Licences
+
+The code is licensed under the MIT License in [LICENSE](LICENSE). The site's text is licensed under CC BY 4.0, as described in [LICENSE-CONTENT.md](LICENSE-CONTENT.md). The footer states the text licence. NTNU's name and marks, bibliographic records and material from linked sources are not covered.
 
 ## Editorial style
 

@@ -8,6 +8,10 @@ en:
   faculty: Faculty of Engineering
   university: Norwegian University of Science and Technology
   lab: Water and Environmental Engineering Laboratory
+  contact: Contact
+  contact_title: Professor
+  license_text: Text on this site is licensed under
+  license_url: https://creativecommons.org/licenses/by/4.0/
   all_projects: All projects
   project_grants: Project grants
   publication_types: Publication types
@@ -63,6 +67,10 @@ nb:
   faculty: Fakultet for ingeniørvitenskap
   university: Norges teknisk-naturvitenskapelige universitet
   lab: Laboratoriet for vann- og miljøteknikk
+  contact: Kontakt
+  contact_title: professor i vann- og miljøteknikk
+  license_text: Teksten på nettstedet er lisensiert under
+  license_url: https://creativecommons.org/licenses/by/4.0/deed.no
   all_projects: Alle prosjekter
   project_grants: Prosjektbevilgninger
   publication_types: Publikasjonstyper
@@ -118,6 +126,10 @@ nn:
   faculty: Fakultet for ingeniørvitskap
   university: Noregs teknisk-naturvitskaplege universitet
   lab: Laboratoriet for vass- og miljøteknikk
+  contact: Kontakt
+  contact_title: professor i vass- og miljøteknikk
+  license_text: Teksten på nettstaden er lisensiert under
+  license_url: https://creativecommons.org/licenses/by/4.0/deed.no
   all_projects: Alle prosjekt
   project_grants: Prosjektløyvingar
   publication_types: Publikasjonstypar

@@ -61,6 +61,12 @@
         <li><a href="https://www.ntnu.edu/">{{ locale.university }}</a></li>
       </ul>
       <p><a href="https://www.ntnu.edu/ihb/water-and-environmental-engineering-lab">{{ locale.lab }}</a></p>
+      <p class="footer-contact">
+        {{ locale.contact }}:
+        <a href="{{ site.contact.profile[language] }}">{{ site.contact.name | escape }}</a>, {{ locale.contact_title }}<br>
+        <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>
+      </p>
+      <p class="footer-license">{{ locale.license_text }} <a href="{{ locale.license_url }}" rel="license">CC BY 4.0</a>.</p>
     </div>
   </footer>
 </body>

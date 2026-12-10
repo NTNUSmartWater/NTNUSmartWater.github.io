@@ -387,4 +387,10 @@ h3 { font-size: 1.15rem; }
 }
 
 .footer-layout ul { margin: 0; }
+
+.footer-license {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: .88rem;
+}
 .site-footer a { font-size: .94rem; }

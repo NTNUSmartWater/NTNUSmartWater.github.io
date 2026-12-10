@@ -8,7 +8,7 @@ blurbs:
     url: "https://github.com/NTNUSmartWater/DigiH2O-Platform"
     licence: "GPL-3.0"
     projects: ["/projects/digiwater/"]
-    text: "Developed with Ålesund municipality, DigiH2O-Platform is a web-based platform, deployed from a Windows server, that provides turnkey hydrodynamic and water quality simulation built on the open-source modelling suite Delft3D FM. Coupling with the wflow catchment model is partly implemented on a development branch. Its goal is to make simulation-based scenario analysis accessible to users such as municipal water supply managers, who may lack the resources and expertise to develop such models and workflows from source code alone. The related HydroAI Platform is a multi-user web application from the group that adds model calibration and catchment hydrology."
+    text: "DigiH2O-Platform is a web-based platform deployed from a Windows server which provides turnkey hydrodynamic and water quality simulation built on the open-source modelling suite Delft3D FM. Coupling with the wflow hydrological modelling suite is under development. The platform was developed in cooperation with Ålesund municipality with the goal of making simulation-based scenario analysis accessible to users such as municipal water supply managers, who may lack the specialized resources and capacity necessary to implement such workflows from raw data and source code. The successor HydroAI Platform is a multi-user web application that adds model calibration and catchment hydrology."
     resources:
       - label: "Delft3D FM"
         url: "https://oss.deltares.nl/web/delft3dfm"
@@ -24,8 +24,6 @@ blurbs:
         url: "/projects/climate-waterborne-illness/"
 ---
 
-A major focus of the group's research is developing and validating digital tools for monitoring, modelling and controlling water systems. Some of these tools are publicly distributed, and others may be available by agreement.
-
-The group publishes its open-source tools on [GitHub](https://github.com/NTNUSmartWater).
+A major focus of the group's research is developing and validating digital tools for monitoring, modelling and controlling water systems. Some of these tools are publicly distributed on [GitHub](https://github.com/NTNUSmartWater), and others may be available by agreement.
 
 {% include blurbs.html %}

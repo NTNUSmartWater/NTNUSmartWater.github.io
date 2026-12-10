@@ -14,6 +14,7 @@ layout: default
     {% if page.lead %}<p class="lead">{{ page.lead | escape }}</p>{% endif %}
   </header>
   <div class="page-body">
+    {% if page.banner %}<img class="page-banner" src="{{ page.banner.file | prepend: '/assets/images/resources/' | append: '.jpg' | relative_url }}" alt="{{ page.banner.alt | escape }}">{% endif %}
     {{ content }}
     {% if page.project_order %}{% include project-sections.html project=page %}{% endif %}
   </div>

@@ -3,21 +3,55 @@ title: "Utstyr for miljøovervåking"
 lang: nb
 permalink: /nb/resources/monitoring-equipment/
 parent: resources
+banner:
+  file: brusdalsvatnet-panorama
+  alt: "Panorama over Brusdalsvatnet en stille dag, med den skogkledde strandlinjen speilet i vannet."
 blurbs:
   - title: "Profileringsbøye i Brusdalsvatnet"
     maker: "YSI"
     maker_url: "https://www.ysi.com/"
+    model: "Vertical Profiler System, EXO2-sonde"
     text: "En profileringsbøye fra YSI som er forankret i Brusdalsvatnet, senker en multiparametersonde for vannkvalitet gjennom vannsøylen med faste mellomrom. Profilene viser hvordan temperatur og vannkvalitet endrer seg med dybde og årstid, blant annet sjiktning og omrøring, og brukes til å kalibrere og kontrollere de hydrodynamiske modellene og vannkvalitetsmodellene for innsjøen."
+    photos:
+      - file: profiler-buoy
+        alt: "Den gule profileringsbøyen med solcellepaneler og instrumentmast, forankret i Brusdalsvatnet."
+      - file: profiler-exo2-sonde
+        alt: "YSI EXO2-sonden blir rengjort på dekket til bøyen."
+      - file: profiler-buoy-moored
+        alt: "Profileringsbøyen og en merkebøye på innsjøen, med lave skyer over lia."
   - title: "Værstasjon i Brusdalen"
-    text: "En værstasjon i Brusdalen, ved innsjøen, registrerer det lokale været. Dataene beskriver været ved selve innsjøen og brukes i studier og modeller av innsjøen og nedbørfeltet."
+    text: "En værstasjon i Brusdalen, ved innsjøen, registrerer det lokale været. Stasjonen er bygd rundt en datalogger av typen Campbell Scientific CR1000X og måler lufttemperatur, luftfuktighet, vindstyrke og vindretning, kort- og langbølget stråling, snødybde og lufttrykk, og et himmelkamera registrerer skydekket. Dataene beskriver været ved selve innsjøen og brukes i studier og modeller av innsjøen og nedbørfeltet."
+    photos:
+      - file: weather-station-brusdal-north
+        alt: "En værstasjonsmast og en nedbørmåler med vindskjerm på et jorde i Brusdalen."
+      - file: weather-station-pump-station
+        alt: "Værsensorer på en stang over Brusdalsvatnet."
   - title: "Ubemannet overflatefartøy av typen Otter med sonde"
     maker: "Maritime Robotics"
     maker_url: "https://www.maritimerobotics.com/"
-    text: "Et ubemannet overflatefartøy av typen Otter fører en multiparametersonde langs programmerte ruter og kartlegger vannkvaliteten i innsjøen mellom de faste målepunktene."
+    model: "Otter"
+    text: "Et ubemannet overflatefartøy av typen Otter fører en multiparametersonde av typen AML-3 XC fra AML Oceanographic langs programmerte ruter og kartlegger vannkvaliteten i innsjøen mellom de faste målepunktene."
+    photos:
+      - file: otter-on-lake
+        alt: "Det ubemannede overflatefartøyet Otter, merket med logoene til NTNU og Ålesund kommune, på innsjøen."
+      - file: otter-launch
+        alt: "En forsker i vadebukse setter Otter ut fra land."
+      - file: otter-in-lab
+        alt: "De doble skrogene og sensormasten på Otter, på laboratoriet."
+      - file: otter-aml-sonde
+        alt: "Nærbilde av AML-3 XC-sonden fra AML Oceanographic."
   - title: "Ubemannet overflatefartøy fra OceanAlpha med prøvetaker"
     maker: "OceanAlpha"
     maker_url: "https://www.oceanalpha.com/"
+    model: "SL40"
     text: "Et ubemannet overflatefartøy fra OceanAlpha har en automatisk vannprøvetaker, slik at prøver til laboratorieanalyse kan tas på valgte steder i innsjøen uten bemannet båt."
+    photos:
+      - file: oceanalpha-sampler
+        alt: "SL40 med åpen luke, som viser prøveflaskene og slangene i vannprøvetakeren."
+      - file: oceanalpha-remote-control
+        alt: "En forsker styrer SL40 med fjernkontroll fra land om vinteren."
+      - file: oceanalpha-base-station
+        alt: "SL40 i gresset ved siden av antennene til basestasjonen og en tilhenger."
 ---
 
 Gruppen samarbeider med vann- og avløpsavdelingen i Ålesund kommune om å overvåke miljøforholdene og hvordan de påvirker vannsystemet i Ålesund. Mye av arbeidet gjelder Brusdalsvatnet, den viktigste drikkevannskilden for Ålesund og flere nabokommuner.

@@ -1,0 +1,26 @@
+{%- comment -%}
+"Selected publications": a labelled list of entries from the publication data.
+Pass `urls` (DOI or record links of entries in the publication data), `lang` and `heading`
+(h2 on a project page, h3 inside a Resources card). Shown only when `urls` has entries.
+{%- endcomment -%}
+{% if include.urls.size > 0 %}
+{% assign pub_locale = site.data.locales[include.lang] %}
+{% assign all_publications = site.data.publications %}
+{% if site.data.updater_publications %}{% assign all_publications = all_publications | concat: site.data.updater_publications %}{% endif %}
+<section>
+  <{{ include.heading }} class="section-label">{{ pub_locale.selected_publications }}</{{ include.heading }}>
+  <ul class="reference-list compact">
+    {% for url in include.urls %}
+      {% assign entry = all_publications | where: "url", url | first %}
+      {% if entry %}
+        <li>
+          <a href="{{ entry.url | escape }}"{% if entry.language and entry.language != "" %} lang="{{ entry.language | escape }}"{% endif %}>{{ entry.title | normalize_whitespace | escape }}</a>
+          <p class="reference-meta">
+            {{ entry.authors | join: ", " | escape }}{% if entry.year %} · {{ entry.year }}{% endif %}{% if entry.venue and entry.venue != "" %} · <cite>{{ entry.venue | escape }}</cite>{% endif %}
+          </p>
+        </li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

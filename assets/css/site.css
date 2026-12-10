@@ -141,6 +141,13 @@ h3 { font-size: 1.1rem; font-weight: 700; }
   text-decoration: none;
 }
 
+.site-logo {
+  width: auto;
+  height: 3rem;
+  margin-inline-end: .7rem;
+  vertical-align: middle;
+}
+
 .site-name span {
   margin-inline-start: .6rem;
   color: var(--muted);
@@ -373,14 +380,43 @@ main { flex: 1 0 auto; }
   font-size: .9em;
 }
 
-.blurb-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .3rem 1.25rem;
-  margin: .7rem 0 0;
+/* Photos in a card: a row of thumbnails, each linking to the full-size image. */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: .6rem;
+  margin: 1rem 0 0;
   padding: 0;
   list-style: none;
-  font-size: .93rem;
+}
+
+.photo-grid a { display: block; }
+
+@media (max-width: 40rem) {
+  .photo-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.photo-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+/* Selected publications and Additional resources inside a card, styled as on a project page. */
+.blurb-sections > section {
+  margin-top: 1rem;
+  padding-top: .8rem;
+  border-top: 1px solid var(--line);
+}
+
+.page-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.5rem;
 }
 
 .page-body > p + .blurb-list,

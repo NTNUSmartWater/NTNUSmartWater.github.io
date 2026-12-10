@@ -1,0 +1,25 @@
+{%- comment -%}
+"Additional resources": a labelled list of links to related tools, equipment and sites.
+Pass `links` (each with a label, a url and optionally the `language` of the linked page), `lang`
+and `heading` (h2 on a project page, h3 inside a Resources card). A url that starts with "/" is a
+page on this site and gets the language prefix. Give `language` only when a reader could not
+tell the language from the label: leave it out for software and documentation that is plainly in English.
+Shown only when `links` has entries.
+{%- endcomment -%}
+{% if include.links.size > 0 %}
+{% assign res_locale = site.data.locales[include.lang] %}
+<section>
+  <{{ include.heading }} class="section-label">{{ res_locale.additional_resources }}</{{ include.heading }}>
+  <ul class="link-list">
+    {% for link in include.links %}
+      {% assign first = link.url | slice: 0 %}
+      {% if first == "/" %}{% assign href = link.url | prepend: res_locale.prefix | relative_url %}{% else %}{% assign href = link.url %}{% endif %}
+      {% assign link_note = "" %}{% if link.language %}{% assign link_note = res_locale.language_notes[link.language] | default: "" %}{% endif %}
+      <li>
+        <a href="{{ href | escape }}"{% if link.language and link.language != include.lang %} hreflang="{{ link.language | escape }}"{% endif %}>{{ link.label | escape }}</a>
+        {% if link_note != "" %}<span class="link-note">({{ link_note }})</span>{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

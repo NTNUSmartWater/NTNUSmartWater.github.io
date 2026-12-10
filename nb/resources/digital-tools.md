@@ -6,26 +6,20 @@ parent: resources
 blurbs:
   - title: "DigiH2O-Platform"
     url: "https://github.com/NTNUSmartWater/DigiH2O-Platform"
-    language: "en"
     licence: "GPL-3.0"
     projects: ["/projects/digiwater/"]
     text: "DigiH2O-Platform er utviklet i samarbeid med Ålesund kommune. Det er en nettbasert plattform, driftet fra en Windows-server, som gir ferdig oppsatt hydrodynamisk simulering og vannkvalitetssimulering basert på den åpne modellpakken Delft3D FM. Kobling til nedbørfeltsmodellen wflow er delvis implementert i en utviklingsgren. Målet er å gjøre simuleringsbasert scenarioanalyse tilgjengelig for brukere som kommunale vannforsyningsledere, som kanskje mangler ressursene og kompetansen som trengs for å utvikle slike modeller og arbeidsflyter fra kildekoden alene. Den beslektede HydroAI Platform er en nettapplikasjon for flere brukere fra gruppen som i tillegg har modellkalibrering og nedbørfeltshydrologi."
-    links:
+    resources:
       - label: "Delft3D FM"
         url: "https://oss.deltares.nl/web/delft3dfm"
-        language: en
       - label: "wflow"
         url: "https://deltares.github.io/Wflow.jl/"
-        language: en
       - label: "HydroAI Platform"
         url: "https://github.com/Lam-V-Nguyen/HydroAI-Platform"
-        language: en
   - title: "HWQSS"
     text: "Et tidligere verktøy fra gruppen for hydrodynamisk simulering og vannkvalitetssimulering. Gruppens første hydrodynamiske vannkvalitetsmodell for Brusdalsvatnet ble laget med GEMSS (Generalized Environmental Modeling System for Surfacewaters) i KLIMAFORSK-prosjektet."
-    links:
-      - label: "Modellstudie av Brusdalsvatnet (Water, 2019)"
-        url: "https://doi.org/10.3390/w11030527"
-        language: en
+    publications: ["https://doi.org/10.3390/w11030527"]
+    resources:
       - label: "Prosjektet Klimaendringer og vannbåren sykdom"
         url: "/projects/climate-waterborne-illness/"
 ---

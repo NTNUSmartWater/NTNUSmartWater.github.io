@@ -1,12 +1,16 @@
 {%- comment -%}
 Cards for the `blurbs` list in a page's front matter. Every card follows the same template:
-- title, with an optional `url` (the item's own page) and the `language` of that page
-- a facts line built from optional fields: `maker` and `maker_url` (manufacturer), `licence`,
+- title, with an optional `url` (the item's own page) and the `language` of that page. Leave out
+  `language` for software and documentation that is plainly in English.
+- a facts line built from optional fields: `maker` and `maker_url` (manufacturer), `model`, `licence`,
   and `projects` (project permalinks without the language prefix, e.g. /projects/digiwater/;
   the title is taken from the project page)
 - `text`, a short description
-- optional `links` (label, url, language) to related pages. Do not repeat the title's url, a
-  project already listed under `projects`, or a link that the page's introduction gives.
+- optional `photos`: each a `file` in assets/images/resources/ (without .jpg; a "-small" copy is
+  shown and links to the full-size file) and `alt`, a description of what the photo shows
+- optional `publications` and `resources`, shown as on a project page (see publication-list.html
+  and resource-list.html). Do not repeat the title's url, a project already listed under
+  `projects`, or a link that the page's introduction gives.
 A url that starts with "/" is a page on this site and gets the current language's prefix.
 Each card gets an id from its title (or `id`), so other pages can link to it.
 {%- endcomment -%}
@@ -24,11 +28,12 @@ Each card gets an id from its title (or `id`), so other pages can link to it.
       {% endif %}
       {% assign title_note = "" %}
       {% if item.url and item.language %}{% assign title_note = blurb_locale.language_notes[item.language] | default: "" %}{% endif %}
-      {% if item.maker or item.licence or item.projects or title_note != "" %}
+      {% if item.maker or item.model or item.licence or item.projects or title_note != "" %}
         <p class="blurb-meta">
           {%- capture facts -%}
             {%- if title_note != "" -%}<span>{{ title_note | capitalize }}</span>|{%- endif -%}
             {%- if item.maker -%}<span>{{ blurb_locale.manufacturer }}: {% if item.maker_url %}<a href="{{ item.maker_url | escape }}"{% if page.lang != "en" %} hreflang="en"{% endif %}>{{ item.maker | escape }}</a>{% else %}{{ item.maker | escape }}{% endif %}</span>|{%- endif -%}
+            {%- if item.model -%}<span>{{ blurb_locale.model }}: {{ item.model | escape }}</span>|{%- endif -%}
             {%- if item.licence -%}<span>{{ blurb_locale.licence }}: {{ item.licence | escape }}</span>|{%- endif -%}
             {%- if item.projects -%}
               <span>{% if item.projects.size > 1 %}{{ blurb_locale.projects_label }}{% else %}{{ blurb_locale.project_label }}{% endif %}:
@@ -43,16 +48,19 @@ Each card gets an id from its title (or `id`), so other pages can link to it.
         </p>
       {% endif %}
       <p>{{ item.text | escape }}</p>
-      {% if item.links %}
-        <ul class="blurb-links">
-          {% for link in item.links %}
-            {% assign first = link.url | slice: 0 %}
-            {% if first == "/" %}{% assign href = link.url | prepend: blurb_locale.prefix | relative_url %}{% else %}{% assign href = link.url %}{% endif %}
-            {% assign link_note = "" %}
-            {% if link.language %}{% assign link_note = blurb_locale.language_notes[link.language] | default: "" %}{% endif %}
-            <li><a href="{{ href | escape }}"{% if link.language and link.language != page.lang %} hreflang="{{ link.language | escape }}"{% endif %}>{{ link.label | escape }}</a>{% if link_note != "" %} <span class="link-note">({{ link_note }})</span>{% endif %}</li>
+      {% if item.photos.size > 0 %}
+        <ul class="photo-grid">
+          {% for photo in item.photos %}
+            {% capture photo_path %}/assets/images/resources/{{ photo.file }}{% endcapture %}
+            <li><a href="{{ photo_path | append: '.jpg' | relative_url }}"><img src="{{ photo_path | append: '-small.jpg' | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy"></a></li>
           {% endfor %}
         </ul>
+      {% endif %}
+      {% if item.publications.size > 0 or item.resources.size > 0 %}
+        <div class="blurb-sections">
+          {% include publication-list.html urls=item.publications lang=page.lang heading="h3" %}
+          {% include resource-list.html links=item.resources lang=page.lang heading="h3" %}
+        </div>
       {% endif %}
     </li>
   {% endfor %}

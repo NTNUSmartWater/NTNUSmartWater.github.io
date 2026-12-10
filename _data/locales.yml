@@ -20,6 +20,7 @@ en:
   selected_publications: Selected publications
   additional_resources: Additional resources
   manufacturer: Manufacturer
+  model: Model
   licence: Licence
   project_label: Project
   projects_label: Projects
@@ -85,6 +86,7 @@ nb:
   selected_publications: Utvalgte publikasjoner
   additional_resources: Flere ressurser
   manufacturer: Produsent
+  model: Modell
   licence: Lisens
   project_label: Prosjekt
   projects_label: Prosjekter
@@ -150,6 +152,7 @@ nn:
   selected_publications: Utvalde publikasjonar
   additional_resources: Fleire ressursar
   manufacturer: Produsent
+  model: Modell
   licence: Lisens
   project_label: Prosjekt
   projects_label: Prosjekt

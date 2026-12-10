@@ -14,8 +14,8 @@ blurbs:
       - file: lab-membrane-filtration
         alt: "A researcher beside a membrane filtration setup in a fume hood."
         credit: "Joseph Kwarko-Kyei, 2023"
-      - file: lab-pipetting
-        alt: "Two researchers pipetting samples in the laboratory."
+      - file: lab-sampler-compartment
+        alt: "Four numbered sample bottles and tubing inside the sampling compartment of the OceanAlpha SL40 uncrewed surface vehicle."
         credit: "Joseph Kwarko-Kyei, 2023"
       - file: lab-snow-samples
         alt: "Road snow samples in foil-covered containers, thawing in the laboratory."

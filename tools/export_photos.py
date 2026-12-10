@@ -46,7 +46,7 @@ PHOTOS = {
     "OceanAlpha/Themba_OceanAlpha_manual_control.JPG": ("oceanalpha-remote-control", 1600, 720),
     "OceanAlpha/OceanAlpha_SamplingDay1.JPG": ("oceanalpha-base-station", 1600, 720, (0.12, 0.2, 0.92, 1.0)),
     "lab/Joseph_MembraneFiltrationBench.JPG": ("lab-membrane-filtration", 1600, 720),
-    "lab/Themba_Michelle_Lab.JPG": ("lab-pipetting", 1600, 720),
+    "lab/OceanAlpha_inside_compartment.JPG": ("lab-sampler-compartment", 1600, 720),
     "lab/RoadSnowSamples_thawing_at_VannLab.JPG": ("lab-snow-samples", 1600, 720),
     "lab/YSI_QuatroPro_multiparameter.jpg": ("lab-proquatro-meter", 1600, 720),
 }

@@ -14,8 +14,8 @@ blurbs:
       - file: lab-membrane-filtration
         alt: "En forsker ved et oppsett for membranfiltrering i et avtrekksskap."
         credit: "Joseph Kwarko-Kyei, 2023"
-      - file: lab-pipetting
-        alt: "To forskere pipetterer prøver på laboratoriet."
+      - file: lab-sampler-compartment
+        alt: "Fire nummererte prøveflasker og slanger i prøvetakingsrommet på det ubemannede overflatefartøyet OceanAlpha SL40."
         credit: "Joseph Kwarko-Kyei, 2023"
       - file: lab-snow-samples
         alt: "Snøprøver fra veikanten i folietildekte beholdere, som tiner på laboratoriet."

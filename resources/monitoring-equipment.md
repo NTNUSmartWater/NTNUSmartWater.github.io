@@ -20,7 +20,7 @@ blurbs:
       - file: profiler-buoy-moored
         alt: "The profiler buoy and a marker float on the lake, with low cloud over the hillside."
   - title: "Brusdalen weather station"
-    text: "A weather station in Brusdalen, beside the lake, records local weather conditions. Built around a Campbell Scientific CR1000X data logger, it measures air temperature, humidity, wind speed and direction, short- and longwave radiation, snow depth and air pressure, and an all-sky camera records cloud cover. Its data describe the weather at the lake itself and support studies and models of the lake and its catchment."
+    text: "A weather station in Brusdalen, beside the lake, records local weather conditions. Built around a Campbell Scientific CR1000X data logger, it measures air temperature, humidity, wind speed and direction, short- and longwave radiation, and air pressure, and an all-sky camera records cloud cover. Its data describe the weather at the lake itself and support studies and models of the lake and its catchment."
     photos:
       - file: weather-station-brusdal-north
         alt: "A weather station mast and a precipitation gauge with a wind shield in a field in Brusdalen."
@@ -30,7 +30,7 @@ blurbs:
     maker: "Maritime Robotics"
     maker_url: "https://www.maritimerobotics.com/"
     model: "Otter"
-    text: "An Otter uncrewed surface vehicle carries an AML-3 XC multiparameter sonde from AML Oceanographic along programmed routes, mapping water quality across the lake between the fixed monitoring points."
+    text: "An Otter uncrewed surface vehicle carries an AML-3 XC multiparameter sonde from AML Oceanographic along programmed routes, mapping water quality across the lake between the fixed monitoring points such as the profiler."
     photos:
       - file: otter-on-lake
         alt: "The Otter uncrewed surface vehicle, marked with the NTNU and Ålesund municipality logos, on the lake."

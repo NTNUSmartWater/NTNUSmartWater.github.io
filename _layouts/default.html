@@ -25,7 +25,7 @@
   <header class="site-header">
     <div class="wrap masthead">
       <a class="site-name" href="{{ '/' | prepend: locale.prefix | relative_url }}">
-        {{ site.title }} <span>NTNU · Ålesund</span>
+        {{ site.title }} <span>{{ site.campus | escape }}</span>
       </a>
       <details class="language-picker">
         <summary><span class="visually-hidden">{{ locale.languages }} · </span>{{ locale.name }}</summary>
@@ -54,7 +54,7 @@
   </main>
   <footer class="site-footer">
     <div class="wrap footer-layout">
-      <p><a href="https://www.ntnu.edu/alesund">NTNU · Ålesund</a></p>
+      <p><a href="https://www.ntnu.edu/alesund">{{ site.campus | escape }}</a></p>
       <ul>
         <li><a href="https://www.ntnu.edu/ihb">{{ locale.affiliation }}</a></li>
         <li><a href="https://www.ntnu.edu/iv">{{ locale.faculty }}</a></li>

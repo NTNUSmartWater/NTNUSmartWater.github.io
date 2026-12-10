@@ -15,7 +15,8 @@
             {% if person.links %}
               <ul class="profile-links">
                 {% for link in person.links %}
-                  <li><a href="{{ link[1] | escape }}">{{ locale.links[link[0]] | default: link[0] | escape }}<span class="visually-hidden"> · {{ person.name | escape }}</span></a></li>
+                  {% assign link_type = link[0] %}
+                  <li><a href="{{ link[1] | escape }}">{{ locale.links[link_type] | default: link_type | escape }}<span class="visually-hidden"> · {{ person.name | escape }}</span></a></li>
                 {% endfor %}
               </ul>
             {% endif %}

@@ -15,6 +15,7 @@ en:
     scholar: Google Scholar
     orcid: ORCID
     thesis: Master's thesis
+    doctoral_thesis: Doctoral thesis
   works:
     article: Articles
     book: Books
@@ -31,7 +32,7 @@ en:
     projects: Projects
     teaching: Teaching
     dissemination: Dissemination
-    resources: Additional Resources
+    resources: Additional resources
   roles:
     head: Head
     faculty: Faculty
@@ -61,6 +62,7 @@ nb:
     scholar: Google Scholar
     orcid: ORCID
     thesis: Masteroppgave
+    doctoral_thesis: Doktoravhandling
   works:
     article: Artikler
     book: Bøker
@@ -107,6 +109,7 @@ nn:
     scholar: Google Scholar
     orcid: ORCID
     thesis: Masteroppgåve
+    doctoral_thesis: Doktoravhandling
   works:
     article: Artiklar
     book: Bøker

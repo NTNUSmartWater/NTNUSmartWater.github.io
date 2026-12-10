@@ -1,0 +1,12 @@
+{% assign projects = site.pages | where: "lang", page.lang | where_exp: "item", "item.project_order" | sort: "project_order" %}
+<ul class="project-list">
+  {% for project in projects %}
+    <li>
+      <h2><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h2>
+      <p>{{ project.summary | escape }}</p>
+      {% if project.external_url %}
+        <p><a href="{{ project.external_url | escape }}">{{ project.external_label | escape }}</a></p>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

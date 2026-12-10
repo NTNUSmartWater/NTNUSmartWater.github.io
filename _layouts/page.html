@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% assign locale = site.data.locales[page.lang] -%}
+<div class="wrap page-layout">
+  <header class="page-header">
+    {% if page.project_order %}
+      <p class="back-link"><a href="{{ '/projects/' | prepend: locale.prefix | relative_url }}">{{ locale.all_projects }}</a></p>
+    {% endif %}
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.lead %}<p class="lead">{{ page.lead | escape }}</p>{% endif %}
+  </header>
+  <div class="page-body">
+    {{ content }}
+  </div>
+</div>

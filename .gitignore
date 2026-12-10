@@ -1,0 +1,7 @@
+/.bundle/
+/.jekyll-cache/
+/.jekyll-metadata
+/.local/
+/.venv/
+/_site/
+/vendor/

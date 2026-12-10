@@ -1,0 +1,18 @@
+{% assign locale = site.data.locales[page.lang] %}
+{% assign kinds = "article,doctoral,masters,bachelors" | split: "," %}
+{% for kind in kinds %}
+  {% assign entries = site.data.publications | where: "kind", kind | sort: "year" | reverse %}
+  {% if entries.size > 0 %}
+  <section class="bibliography">
+    <h2>{{ locale.works[kind] }}</h2>
+    <ul class="reference-list">
+      {% for entry in entries %}
+        <li>
+          <a href="{{ entry.url | escape }}" lang="{{ entry.language | escape }}">{{ entry.title | escape }}</a>
+          <p class="reference-meta">{{ entry.authors | join: ", " | escape }} · {{ entry.year }}{% if entry.venue %} · <cite>{{ entry.venue | escape }}</cite>{% endif %}</p>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+{% endfor %}

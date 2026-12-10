@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "article",
+    "title": "Multi-matrix pollution assessment for a road traffic-impacted drinking water catchment in Norway",
+    "language": "en",
+    "authors": ["Joseph Kwarko-Kyei", "Ann-Kristin Tveten", "Razak Seidu"],
+    "year": 2026,
+    "venue": "Environmental Advances",
+    "url": "https://doi.org/10.1016/j.envadv.2026.100712"
+  },
+  {
+    "kind": "article",
+    "title": "A Machine Learning Approach to Predicting the Turbidity from Filters in a Water Treatment Plant",
+    "language": "en",
+    "authors": ["Joseph Kwarko-Kyei", "Hoese Michel Tornyeviadzi", "Razak Seidu"],
+    "year": 2025,
+    "venue": "Water",
+    "url": "https://doi.org/10.3390/w17202938"
+  },
+  {
+    "kind": "article",
+    "title": "Predictive analysis of microbial water quality using machine-learning algorithms",
+    "language": "en",
+    "authors": ["Hadi Mohammed", "Andreas Longva", "Razak Seidu"],
+    "year": 2018,
+    "venue": "Environmental Research, Engineering and Management",
+    "url": "https://doi.org/10.5755/j01.erem.74.1.20083"
+  }
+]

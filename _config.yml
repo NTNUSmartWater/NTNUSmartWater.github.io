@@ -1,0 +1,23 @@
+title: Smart Water Group
+url: https://ntnusmartwater.github.io
+baseurl: ""
+markdown: kramdown
+theme: null
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      lang: en
+      layout: page
+
+exclude:
+  - .local
+  - .venv
+  - .vscode
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - vendor

@@ -1,0 +1,14 @@
+- id: home
+  path: /
+- id: people
+  path: /people/
+- id: publications
+  path: /publications/
+- id: projects
+  path: /projects/
+- id: teaching
+  path: /teaching/
+- id: dissemination
+  path: /dissemination/
+- id: resources
+  path: /resources/

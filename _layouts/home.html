@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{% assign locale = site.data.locales[page.lang] -%}
+<section class="hero">
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <h1>{{ page.title | escape }}</h1>
+      <p class="hero-summary">{{ page.lead | escape }}</p>
+      <a class="hero-link" href="https://www.ntnu.edu/ihb">{{ locale.affiliation }}</a>
+    </div>
+    <div class="hero-art" aria-hidden="true"></div>
+  </div>
+</section>
+<div class="wrap home-content">
+  <section aria-labelledby="research">
+    <h2 id="research">{{ locale.themes }}</h2>
+    <ul class="research-grid">
+      {% for topic in page.topics %}
+        <li>
+          <h3>{{ topic.title | escape }}</h3>
+          <p>{{ topic.description | escape }}</p>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+  <section class="team-section" aria-labelledby="team">
+    <div class="section-header">
+      <h2 id="team">{{ locale.team }}</h2>
+      <a href="{{ '/people/' | prepend: locale.prefix | relative_url }}">{{ locale.full_team }}</a>
+    </div>
+    <ul class="team-grid">
+      {% assign members = site.data.people.members | where: "featured", true %}
+      {% for person in members %}
+        <li class="team-member">
+          {% include thumbnail.html person=person %}
+          <div>
+            <a href="{{ person.links.ntnu | escape }}">{{ person.name | escape }}</a>
+            <p>{{ person.roles[page.lang] | escape }}</p>
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>

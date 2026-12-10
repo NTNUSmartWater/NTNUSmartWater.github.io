@@ -1,0 +1,131 @@
+en:
+  name: English
+  prefix: ""
+  skip: Skip to content
+  menu: Main navigation
+  languages: Languages
+  affiliation: Department of Ocean Operations and Civil Engineering
+  faculty: Faculty of Engineering
+  university: Norwegian University of Science and Technology
+  lab: Water and Environmental Engineering Laboratory
+  contact: Contact the group
+  themes: Research areas
+  team: Group members
+  full_team: Meet the group
+  all_projects: All projects
+  links:
+    ntnu: NTNU profile
+    scholar: Google Scholar
+    orcid: ORCID
+  works:
+    article: Articles
+    doctoral: Doctoral theses
+    masters: Master's theses
+    bachelors: Bachelor's theses
+  navigation:
+    home: Home
+    people: People
+    publications: Publications
+    projects: Projects
+    teaching: Teaching
+    dissemination: Dissemination
+    resources: Additional Resources
+  roles:
+    head: Head
+    faculty: Faculty
+    researchers: Researchers
+    postdocs: Postdoctoral fellows
+    engineers: Staff engineers
+    doctoral: PhD candidates
+    doctoral_alumni: PhD graduates
+    masters_alumni: Master's graduates
+    bachelors_alumni: Bachelor's graduates
+    former_members: Former members
+
+nb:
+  name: Norsk bokmål
+  prefix: /nb
+  skip: Hopp til innhold
+  menu: Hovedmeny
+  languages: Språk
+  affiliation: Institutt for havromsoperasjoner og byggteknikk
+  faculty: Fakultet for ingeniørvitenskap
+  university: Norges teknisk-naturvitenskapelige universitet
+  lab: Laboratoriet for vann- og miljøteknikk
+  contact: Kontakt forskningsgruppen
+  themes: Forskningsområder
+  team: Gruppemedlemmer
+  full_team: Se alle gruppemedlemmer
+  all_projects: Alle prosjekter
+  links:
+    ntnu: NTNU-profil
+    scholar: Google Scholar
+    orcid: ORCID
+  works:
+    article: Artikler
+    doctoral: Doktoravhandlinger
+    masters: Masteroppgaver
+    bachelors: Bacheloroppgaver
+  navigation:
+    home: Forside
+    people: Personer
+    publications: Publikasjoner
+    projects: Prosjekter
+    teaching: Undervisning
+    dissemination: Formidling
+    resources: Flere ressurser
+  roles:
+    head: Gruppeleder
+    faculty: Vitenskapelig ansatte
+    researchers: Forskere
+    postdocs: Postdoktorer
+    engineers: Ingeniører
+    doctoral: Doktorgradsstipendiater
+    doctoral_alumni: Tidligere doktorgradsstudenter
+    masters_alumni: Tidligere masterstudenter
+    bachelors_alumni: Tidligere bachelorstudenter
+    former_members: Tidligere medlemmer
+
+nn:
+  name: Norsk nynorsk
+  prefix: /nn
+  skip: Hopp til innhald
+  menu: Hovudmeny
+  languages: Språk
+  affiliation: Institutt for havromsoperasjonar og byggteknikk
+  faculty: Fakultet for ingeniørvitskap
+  university: Noregs teknisk-naturvitskaplege universitet
+  lab: Laboratoriet for vass- og miljøteknikk
+  contact: Kontakt forskingsgruppa
+  themes: Forskingsområde
+  team: Gruppemedlemmer
+  full_team: Sjå alle gruppemedlemmer
+  all_projects: Alle prosjekt
+  links:
+    ntnu: NTNU-profil
+    scholar: Google Scholar
+    orcid: ORCID
+  works:
+    article: Artiklar
+    doctoral: Doktoravhandlingar
+    masters: Masteroppgåver
+    bachelors: Bacheloroppgåver
+  navigation:
+    home: Framside
+    people: Personar
+    publications: Publikasjonar
+    projects: Prosjekt
+    teaching: Undervisning
+    dissemination: Formidling
+    resources: Fleire ressursar
+  roles:
+    head: Gruppeleiar
+    faculty: Vitskapleg tilsette
+    researchers: Forskarar
+    postdocs: Postdoktorar
+    engineers: Ingeniørar
+    doctoral: Doktorgradsstipendiatar
+    doctoral_alumni: Tidlegare doktorgradsstudentar
+    masters_alumni: Tidlegare masterstudentar
+    bachelors_alumni: Tidlegare bachelorstudentar
+    former_members: Tidlegare medlemmer

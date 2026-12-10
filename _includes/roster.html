@@ -1,0 +1,28 @@
+{% assign locale = site.data.locales[page.lang] %}
+{% for group in site.data.people.groups %}
+  {% assign members = site.data.people.members | where: "group", group %}
+  {% if members.size > 0 %}
+  <section class="roster-group">
+    <h2>{{ locale.roles[group] }}</h2>
+    <ul class="roster-grid">
+      {% for person in members %}
+        <li class="roster-card">
+          {% include thumbnail.html person=person %}
+          <div>
+            <h3>{{ person.name | escape }}</h3>
+            <p class="person-role">{{ person.roles[page.lang] | escape }}</p>
+            {% if person.bios[page.lang] %}<p>{{ person.bios[page.lang] | escape }}</p>{% endif %}
+            {% if person.links %}
+              <ul class="profile-links">
+                {% for link in person.links %}
+                  <li><a href="{{ link[1] | escape }}">{{ locale.links[link[0]] | default: link[0] | escape }}<span class="visually-hidden"> · {{ person.name | escape }}</span></a></li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+{% endfor %}

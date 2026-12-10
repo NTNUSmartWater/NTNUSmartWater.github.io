@@ -4,23 +4,37 @@
 {% if site.data.updater_publications %}
   {% assign publications = publications | concat: site.data.updater_publications | uniq: "url" %}
 {% endif %}
-{% for kind in kinds %}
-  {% assign entries = publications | where: "kind", kind | sort: "year" | reverse %}
-  {% if entries.size > 0 %}
-  <section class="bibliography">
-    <h2>{{ locale.works[kind] }}</h2>
-    <ul class="reference-list">
-      {% for entry in entries %}
-        <li>
-          <a href="{{ entry.url | escape }}"{% if entry.language and entry.language != "" %} lang="{{ entry.language | escape }}"{% endif %}>{{ entry.title | escape }}</a>
-          <p class="reference-meta">
-            {{ entry.authors | join: ", " | escape }}
-            {% if entry.year %} · {{ entry.year }}{% endif %}
-            {% if entry.venue and entry.venue != "" %} · <cite>{{ entry.venue | escape }}</cite>{% endif %}
-          </p>
-        </li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
-{% endfor %}
+<div class="publication-tabs" data-tabs>
+  <ul class="tab-list" aria-label="{{ locale.publication_types | escape }}">
+    {% for kind in kinds %}
+      {% assign entries = publications | where: "kind", kind %}
+      {% if entries.size > 0 %}
+        <li><a href="#{{ kind }}" id="tab-{{ kind }}">{{ locale.works[kind] }} <span class="tab-count">{{ entries.size }}</span></a></li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+  {% for kind in kinds %}
+    {% assign entries = publications | where: "kind", kind | sort: "year" | reverse %}
+    {% if entries.size > 0 %}
+    <section class="bibliography" id="{{ kind }}" aria-labelledby="heading-{{ kind }}">
+      <h2 id="heading-{{ kind }}">{{ locale.works[kind] }}</h2>
+      <ul class="reference-list dated">
+        {% for entry in entries %}
+          <li>
+            <span class="reference-year">{{ entry.year }}</span>
+            <div>
+              <a href="{{ entry.url | escape }}"{% if entry.language and entry.language != "" %} lang="{{ entry.language | escape }}"{% endif %}>{{ entry.title | normalize_whitespace | escape }}</a>
+              <p class="reference-meta">
+                {{ entry.authors | join: ", " | escape }}
+                {% if entry.year %}<span class="meta-year"> · {{ entry.year }}</span>{% endif %}
+                {% if entry.venue and entry.venue != "" %} · <cite>{{ entry.venue | escape }}</cite>{% endif %}
+              </p>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+  {% endfor %}
+</div>
+<script src="{{ '/assets/js/tabs.js' | relative_url }}" defer></script>

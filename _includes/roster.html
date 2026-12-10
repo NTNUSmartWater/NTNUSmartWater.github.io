@@ -3,7 +3,7 @@
   {% assign members = site.data.people.members | where: "group", group %}
   {% if members.size > 0 %}
   <section class="roster-group">
-    <h2>{{ locale.roles[group] }}</h2>
+    <h2>{{ locale.roles[group] | escape }}</h2>
     <ul class="roster-grid">
       {% for person in members %}
         <li class="roster-card">

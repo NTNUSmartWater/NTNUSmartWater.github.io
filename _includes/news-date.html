@@ -1,0 +1,3 @@
+{%- assign locale = site.data.locales[page.lang] -%}
+{%- assign month = include.date | date: "%-m" | plus: 0 | minus: 1 -%}
+<time datetime="{{ include.date | date: '%Y-%m-%d' }}">{{ include.date | date: "%-d" }}{{ locale.day_suffix }} {{ locale.months[month] }} {{ include.date | date: "%Y" }}</time>

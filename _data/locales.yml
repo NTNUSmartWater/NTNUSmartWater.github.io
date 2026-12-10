@@ -10,6 +10,18 @@ en:
   lab: Water and Environmental Engineering Laboratory
   all_projects: All projects
   project_grants: Project grants
+  publication_types: Publication types
+  archived_copy: archived copy
+  also_covered: "Also covered in:"
+  day_suffix: ""
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
+  language_notes:
+    en: ""
+    nb: in Norwegian
+    nn: in Norwegian
+  news_sections:
+    coverage: Media coverage
+    reports: Reports
   links:
     ntnu: NTNU profile
     scholar: Google Scholar
@@ -31,19 +43,15 @@ en:
     publications: Publications
     projects: Projects
     teaching: Teaching
-    dissemination: Dissemination
+    news: News & outreach
     resources: Additional resources
   roles:
-    head: Head
-    faculty: Faculty
-    researchers: Researchers
+    head: Group Leader
+    faculty_staff: Faculty & Staff
     postdocs: Postdoctoral fellows
-    engineers: Staff engineers
     doctoral: PhD candidates
-    doctoral_alumni: PhD graduates
-    masters_alumni: Master's graduates
-    bachelors_alumni: Bachelor's graduates
     former_members: Former members
+    masters_alumni: Master’s graduates
 
 nb:
   name: Norsk bokmål
@@ -57,6 +65,18 @@ nb:
   lab: Laboratoriet for vann- og miljøteknikk
   all_projects: Alle prosjekter
   project_grants: Prosjektbevilgninger
+  publication_types: Publikasjonstyper
+  archived_copy: arkivert kopi
+  also_covered: "Også omtalt i:"
+  day_suffix: "."
+  months: [januar, februar, mars, april, mai, juni, juli, august, september, oktober, november, desember]
+  language_notes:
+    en: på engelsk
+    nb: ""
+    nn: ""
+  news_sections:
+    coverage: Medieomtale
+    reports: Rapporter
   links:
     ntnu: NTNU-profil
     scholar: Google Scholar
@@ -78,19 +98,15 @@ nb:
     publications: Publikasjoner
     projects: Prosjekter
     teaching: Undervisning
-    dissemination: Formidling
+    news: Nyheter og omtale
     resources: Flere ressurser
   roles:
     head: Gruppeleder
-    faculty: Vitenskapelig ansatte
-    researchers: Forskere
+    faculty_staff: Faglig og teknisk ansatte
     postdocs: Postdoktorer
-    engineers: Ingeniører
     doctoral: Doktorgradsstipendiater
-    doctoral_alumni: Tidligere doktorgradsstudenter
-    masters_alumni: Uteksaminerte masterstudenter
-    bachelors_alumni: Tidligere bachelorstudenter
     former_members: Tidligere medlemmer
+    masters_alumni: Uteksaminerte masterstudenter
 
 nn:
   name: Norsk nynorsk
@@ -104,6 +120,18 @@ nn:
   lab: Laboratoriet for vass- og miljøteknikk
   all_projects: Alle prosjekt
   project_grants: Prosjektløyvingar
+  publication_types: Publikasjonstypar
+  archived_copy: arkivert kopi
+  also_covered: "Også omtalt i:"
+  day_suffix: "."
+  months: [januar, februar, mars, april, mai, juni, juli, august, september, oktober, november, desember]
+  language_notes:
+    en: på engelsk
+    nb: ""
+    nn: ""
+  news_sections:
+    coverage: Medieomtale
+    reports: Rapportar
   links:
     ntnu: NTNU-profil
     scholar: Google Scholar
@@ -125,16 +153,12 @@ nn:
     publications: Publikasjonar
     projects: Prosjekt
     teaching: Undervisning
-    dissemination: Formidling
+    news: Nyhende og omtale
     resources: Fleire ressursar
   roles:
     head: Gruppeleiar
-    faculty: Vitskapleg tilsette
-    researchers: Forskarar
+    faculty_staff: Fagleg og teknisk tilsette
     postdocs: Postdoktorar
-    engineers: Ingeniørar
     doctoral: Doktorgradsstipendiatar
-    doctoral_alumni: Tidlegare doktorgradsstudentar
-    masters_alumni: Uteksaminerte masterstudentar
-    bachelors_alumni: Tidlegare bachelorstudentar
     former_members: Tidlegare medlemmer
+    masters_alumni: Uteksaminerte masterstudentar

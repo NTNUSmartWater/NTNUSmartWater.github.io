@@ -55,7 +55,8 @@ h3 { font-size: 1.15rem; }
 }
 
 .visually-hidden,
-.skip-link:not(:focus) {
+.skip-link:not(:focus),
+.tabs-ready .bibliography > h2 {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -252,7 +253,8 @@ h3 { font-size: 1.15rem; }
 
 .back-link { margin-bottom: .85rem; }
 
-.page-body > :where(p, ul, ol, .bibliography, .project-list) { max-width: var(--measure); }
+/* Prose keeps a readable measure. Lists of titles use the full width on larger screens. */
+.page-body > :where(p, ul, ol) { max-width: var(--measure); }
 
 .page-body > :where(p, ul, ol) + :where(p, ul, ol) { margin-top: .85rem; }
 
@@ -275,7 +277,7 @@ h3 { font-size: 1.15rem; }
 .page-body > .project-list > li,
 .reference-list > li {
   margin: 0;
-  padding-block: 1rem;
+  padding-block: .85rem;
   border-top: 1px solid var(--line);
 }
 
@@ -287,8 +289,90 @@ h3 { font-size: 1.15rem; }
   font-size: .9rem;
 }
 
+.reference-note {
+  max-width: var(--measure);
+  margin-top: .35rem;
+}
+
+.reference-year {
+  display: none;
+  color: var(--muted);
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+
 .bibliography + .bibliography,
 .project-list + .bibliography { margin-top: 2rem; }
+
+/* Publication types become tabs once tabs.js runs. Without it, the list links to each section. */
+.tab-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.tab-list a {
+  display: inline-flex;
+  min-height: 2.5rem;
+  align-items: center;
+  gap: .5rem;
+  padding: .35rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: .2rem;
+  background: #fff;
+  color: var(--ink);
+  font-size: .93rem;
+  font-weight: 610;
+  text-decoration: none;
+}
+
+.tab-list a:hover { border-color: var(--link); color: var(--link); }
+
+.tab-list a[aria-selected="true"] {
+  border-color: var(--link);
+  background: var(--link);
+  color: #fff;
+}
+
+.tab-count {
+  color: var(--muted);
+  font-size: .8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tab-list a[aria-selected="true"] .tab-count { color: inherit; }
+
+.tabs-ready .bibliography + .bibliography { margin-top: 0; }
+
+@media print {
+  .tab-list { display: none; }
+  .tabs-ready .bibliography[hidden] { display: block; margin-top: 2rem; }
+}
+
+/* Larger screens: put the year in its own column so titles get the remaining width. */
+@media (min-width: 48rem) {
+  .reference-list.dated > li {
+    display: grid;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    column-gap: 1.25rem;
+    align-items: baseline;
+  }
+
+  .reference-list.dated .reference-year { display: block; }
+  .reference-list.dated .meta-year { display: none; }
+}
+
+/* Small screens: tighter navigation and spacing so content starts sooner. */
+@media (max-width: 40rem) {
+  .masthead { min-height: 0; }
+  .nav-list { column-gap: 1.1rem; }
+  .nav-list a { min-height: 2.5rem; padding-block: .55rem .45rem; font-size: .9rem; }
+  .lead { font-size: 1.06rem; }
+  .page-header { margin-bottom: 1.1rem; }
+}
 
 .site-footer {
   padding-block: 2rem;

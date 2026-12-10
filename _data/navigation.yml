@@ -8,7 +8,7 @@
   path: /projects/
 - id: teaching
   path: /teaching/
-- id: dissemination
-  path: /dissemination/
+- id: news
+  path: /news/
 - id: resources
   path: /resources/

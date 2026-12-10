@@ -1,14 +1,10 @@
 groups:
   - head
-  - faculty
-  - researchers
+  - faculty_staff
   - postdocs
-  - engineers
   - doctoral
-  - doctoral_alumni
   - former_members
   - masters_alumni
-  - bachelors_alumni
 
 members:
   - name: Razak Seidu
@@ -24,6 +20,30 @@ members:
       nn: Forskar på vass- og avløpsreinsing, smarte vassystem og modellering av helserisiko.
     links:
       ntnu: https://www.ntnu.edu/employees/rase
+
+  - name: Andreas Longva
+    initials: AL
+    group: faculty_staff
+    roles:
+      en: Staff engineer
+      nb: Overingeniør
+      nn: Overingeniør
+    bios:
+      en: A contact for the Water and Environmental Engineering Laboratory.
+      nb: Kontaktperson for laboratoriet for vann- og miljøteknikk.
+      nn: Kontaktperson for laboratoriet for vass- og miljøteknikk.
+    links:
+      ntnu: https://www.ntnu.edu/employees/andreas.longva
+
+  - name: Kristian Fjørtoft
+    initials: KF
+    group: faculty_staff
+    roles:
+      en: Assistant Professor
+      nb: Universitetslektor
+      nn: Universitetslektor
+    links:
+      ntnu: https://www.ntnu.edu/employees/krfj
 
   - name: Lam Van Nguyen
     initials: LN
@@ -50,20 +70,6 @@ members:
     links:
       ntnu: https://www.ntnu.edu/employees/cristian.m.mas
 
-  - name: Andreas Longva
-    initials: AL
-    group: engineers
-    roles:
-      en: Staff engineer
-      nb: Overingeniør
-      nn: Overingeniør
-    bios:
-      en: A contact for the Water and Environmental Engineering Laboratory.
-      nb: Kontaktperson for laboratoriet for vann- og miljøteknikk.
-      nn: Kontaktperson for laboratoriet for vass- og miljøteknikk.
-    links:
-      ntnu: https://www.ntnu.edu/employees/andreas.longva
-
   - name: Hadi Mohammed
     initials: HM
     group: former_members
@@ -72,6 +78,7 @@ members:
       nb: Fullført doktorgrad, fullført postdoktorperiode, tidligere vitenskapelig ansatt
       nn: Fullført doktorgrad, fullført postdoktorperiode, tidlegare vitskapleg tilsett
     links:
+      doctoral_thesis: https://nva.sikt.no/registration/0198cc53a3a6-90f7bcb6-3b78-46f2-a468-79a4639c2e46
       scholar: https://scholar.google.com/citations?user=0Ur6B6cAAAAJ&hl=en&inst=6717777939511026064
 
   - name: Hoese Michel Tornyeviadzi
@@ -96,11 +103,41 @@ members:
       doctoral_thesis: https://nva.sikt.no/registration/0198e6a3d8e8-a72703f8-5583-43a9-9d0a-e3e5b71ea744
       scholar: https://scholar.google.com/citations?user=lrMrHzgAAAAJ&hl=en&inst=6717777939511026064
 
+  - name: Michelle Adu
+    initials: MA
+    group: masters_alumni
+    links:
+      thesis: https://nva.sikt.no/registration/019a0abbae6a-2915dff2-1f4b-418c-9c92-ed1ec1e6dab2
+
+  - name: Justin Chen
+    initials: JC
+    group: masters_alumni
+    links:
+      thesis: https://nva.sikt.no/registration/0198eef9297b-c5ce172c-f990-4646-9d90-422e0d10dbb5
+
   - name: Fride Drønnen
     initials: FD
     group: masters_alumni
     links:
       thesis: https://nva.sikt.no/registration/0199c38a5087-d66fb150-f8cb-4921-9ae4-1dccb7efe176
+
+  - name: Nasser Berhanu Mohammed
+    initials: NM
+    group: masters_alumni
+    links:
+      thesis: https://nva.sikt.no/registration/019ae30353ce-29d6840d-2388-4a4d-a143-dfc00421dd04
+
+  - name: Rebecca Narvi
+    initials: RN
+    group: masters_alumni
+    links:
+      thesis: https://nva.sikt.no/registration/0198ef062267-d5c04341-7962-4c1a-8a89-aaa3208f2ceb
+
+  - name: Niklas Noem
+    initials: NN
+    group: masters_alumni
+    links:
+      thesis: https://nva.sikt.no/registration/0198efc7c0cd-f2969c53-1bab-4d5b-9d98-61d41a5b7f45
 
   - name: Robert Aass Osdal
     initials: RO
@@ -113,3 +150,9 @@ members:
     group: masters_alumni
     links:
       thesis: https://nva.sikt.no/registration/0198eef9fd88-f2cabf25-24ee-47f4-a986-a467e3323c04
+
+  - name: Simon Alexander Feet Völker
+    initials: SV
+    group: masters_alumni
+    links:
+      thesis: https://nva.sikt.no/registration/019b266fe490-c76e3b25-824c-4e34-ab8c-712769c9a441

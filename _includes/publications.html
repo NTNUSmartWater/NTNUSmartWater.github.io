@@ -1,15 +1,23 @@
 {% assign locale = site.data.locales[page.lang] %}
-{% assign kinds = "article,doctoral,masters,bachelors" | split: "," %}
+{% assign kinds = "article,book,chapter,conference,preprint,doctoral,masters,bachelors" | split: "," %}
+{% assign publications = site.data.publications %}
+{% if site.data.updater_publications %}
+  {% assign publications = publications | concat: site.data.updater_publications | uniq: "url" %}
+{% endif %}
 {% for kind in kinds %}
-  {% assign entries = site.data.publications | where: "kind", kind | sort: "year" | reverse %}
+  {% assign entries = publications | where: "kind", kind | sort: "year" | reverse %}
   {% if entries.size > 0 %}
   <section class="bibliography">
     <h2>{{ locale.works[kind] }}</h2>
     <ul class="reference-list">
       {% for entry in entries %}
         <li>
-          <a href="{{ entry.url | escape }}" lang="{{ entry.language | escape }}">{{ entry.title | escape }}</a>
-          <p class="reference-meta">{{ entry.authors | join: ", " | escape }} · {{ entry.year }}{% if entry.venue %} · <cite>{{ entry.venue | escape }}</cite>{% endif %}</p>
+          <a href="{{ entry.url | escape }}"{% if entry.language and entry.language != "" %} lang="{{ entry.language | escape }}"{% endif %}>{{ entry.title | escape }}</a>
+          <p class="reference-meta">
+            {{ entry.authors | join: ", " | escape }}
+            {% if entry.year %} · {{ entry.year }}{% endif %}
+            {% if entry.venue and entry.venue != "" %} · <cite>{{ entry.venue | escape }}</cite>{% endif %}
+          </p>
         </li>
       {% endfor %}
     </ul>

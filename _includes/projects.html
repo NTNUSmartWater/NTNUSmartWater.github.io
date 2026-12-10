@@ -10,3 +10,24 @@
     </li>
   {% endfor %}
 </ul>
+{% if site.data.project_grants.size > 0 %}
+  {% assign locale = site.data.locales[page.lang] %}
+  <section class="bibliography">
+    <h2>{{ locale.project_grants }}</h2>
+    <ul class="reference-list">
+      {% for grant in site.data.project_grants %}
+        <li>
+          <a href="{{ grant.url | escape }}"{% if grant.language and grant.language != "" %} lang="{{ grant.language | escape }}"{% endif %}>{{ grant.title | escape }}</a>
+          <p class="reference-meta">
+            {{ grant.funder | escape }}{% if grant.award and grant.award != "" %} · {{ grant.award | escape }}{% endif %}
+            {% if grant.start and grant.start != "" %}
+              {% assign start_year = grant.start | slice: 0, 4 %}
+              {% assign end_year = grant.end | slice: 0, 4 %}
+              · {{ start_year }}{% if end_year != "" and end_year != start_year %}–{{ end_year }}{% endif %}
+            {% endif %}
+          </p>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endif %}

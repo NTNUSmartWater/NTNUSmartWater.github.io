@@ -19,6 +19,7 @@ Open `http://localhost:4000`. To build without serving, run `bundle exec jekyll 
 - English pages are at the root, with Bokmål in `nb/` and Nynorsk in `nn/`. Use the same route in all three languages after the language prefix. The layout uses those matching routes for language links.
 - Update the roster in `_data/people.yml` and translated labels in `_data/locales.yml`. A profile can link to its NTNU page and other public profiles. Add a local photo path to a profile once permission and credit are recorded.
 - Add project details under `projects/` and the equivalent folder in each language. The Projects index uses each page's title, summary and order. Add funding and partner sources to the project's detail page.
-- Update `_data/publications.json` with authors, original title and language, year, kind, and a DOI or stable archive URL. Use `article`, `doctoral`, `masters` or `bachelors` for the kind.
+- Update `_data/publications.json` with authors, original title and language, year, kind, and a DOI or stable archive URL. The supported kinds are `article`, `book`, `chapter`, `conference`, `preprint`, `doctoral`, `masters` and `bachelors`.
+- The separate `publication-updater` repository exports reviewed records to `_data/updater_publications.json` and `_data/project_grants.json`. Jekyll includes those files when present. The curated bibliography and project pages can still be edited here.
 
 The site uses the [W3C Design System](https://design-system.w3.org/) as a reference for navigation, skip links and page structure. The lab's visual treatment and stylesheet are local to this repository.

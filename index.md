@@ -5,7 +5,7 @@ permalink: /
 description: "Research on water quality, treatment, hydraulics and digital water systems at NTNU in Ålesund."
 ---
 
-The smart water group at NTNU in Ålesund combines laboratory and field measurements with engineering models to improve how water is monitored, treated and managed.
+The Smart Water Group at NTNU in Ålesund combines laboratory and field measurements with engineering models to improve how water is monitored, treated and managed.
 
 ## Research areas
 

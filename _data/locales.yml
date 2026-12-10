@@ -9,6 +9,7 @@ en:
   university: Norwegian University of Science and Technology
   lab: Water and Environmental Engineering Laboratory
   all_projects: All projects
+  project_grants: Project grants
   links:
     ntnu: NTNU profile
     scholar: Google Scholar
@@ -16,6 +17,10 @@ en:
     thesis: Master's thesis
   works:
     article: Articles
+    book: Books
+    chapter: Book chapters
+    conference: Conference papers
+    preprint: Preprints
     doctoral: Doctoral theses
     masters: Master's theses
     bachelors: Bachelor's theses
@@ -50,6 +55,7 @@ nb:
   university: Norges teknisk-naturvitenskapelige universitet
   lab: Laboratoriet for vann- og miljøteknikk
   all_projects: Alle prosjekter
+  project_grants: Prosjektbevilgninger
   links:
     ntnu: NTNU-profil
     scholar: Google Scholar
@@ -57,6 +63,10 @@ nb:
     thesis: Masteroppgave
   works:
     article: Artikler
+    book: Bøker
+    chapter: Bokkapitler
+    conference: Konferanseartikler
+    preprint: Forhåndspublikasjoner
     doctoral: Doktoravhandlinger
     masters: Masteroppgaver
     bachelors: Bacheloroppgaver
@@ -91,6 +101,7 @@ nn:
   university: Noregs teknisk-naturvitskaplege universitet
   lab: Laboratoriet for vass- og miljøteknikk
   all_projects: Alle prosjekt
+  project_grants: Prosjektløyvingar
   links:
     ntnu: NTNU-profil
     scholar: Google Scholar
@@ -98,6 +109,10 @@ nn:
     thesis: Masteroppgåve
   works:
     article: Artiklar
+    book: Bøker
+    chapter: Bokkapittel
+    conference: Konferanseartiklar
+    preprint: Førehandsutgåver
     doctoral: Doktoravhandlingar
     masters: Masteroppgåver
     bachelors: Bacheloroppgåver

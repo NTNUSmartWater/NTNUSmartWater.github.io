@@ -287,7 +287,8 @@ h3 { font-size: 1.15rem; }
   font-size: .9rem;
 }
 
-.bibliography + .bibliography { margin-top: 2rem; }
+.bibliography + .bibliography,
+.project-list + .bibliography { margin-top: 2rem; }
 
 .site-footer {
   padding-block: 2rem;

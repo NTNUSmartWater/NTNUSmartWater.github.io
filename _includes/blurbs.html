@@ -14,10 +14,13 @@ Cards for the `blurbs` list in a page's front matter. Every card follows the sam
   `projects`, or a link that the page's introduction gives.
 A url that starts with "/" is a page on this site and gets the current language's prefix.
 Each card gets an id from its title (or `id`), so other pages can link to it.
+Set `sort_blurbs: true` in the page's front matter to show the cards in alphabetical order of title.
 {%- endcomment -%}
 {% assign blurb_locale = site.data.locales[page.lang] %}
+{% assign blurb_items = page.blurbs %}
+{% if page.sort_blurbs %}{% assign blurb_items = page.blurbs | sort_natural: "title" %}{% endif %}
 <ul class="blurb-list">
-  {% for item in page.blurbs %}
+  {% for item in blurb_items %}
     {% assign card_id = item.id | default: item.title | slugify %}
     <li class="blurb" id="{{ card_id }}">
       {% if item.url %}
@@ -32,7 +35,7 @@ Each card gets an id from its title (or `id`), so other pages can link to it.
       {% if item.maker or item.model or item.licence or item.projects or title_note != "" %}
         <p class="blurb-meta">
           {%- capture facts -%}
-            {%- if title_note != "" -%}<span>{{ title_note | capitalize }}</span>|{%- endif -%}
+            {%- if title_note != "" -%}<span>{{ title_note | slice: 0 | upcase }}{{ title_note | slice: 1, 200 }}</span>|{%- endif -%}
             {%- if item.maker -%}<span>{{ blurb_locale.manufacturer }}: {% if item.maker_url %}<a href="{{ item.maker_url | escape }}"{% if page.lang != "en" %} hreflang="en"{% endif %}>{{ item.maker | escape }}</a>{% else %}{{ item.maker | escape }}{% endif %}</span>|{%- endif -%}
             {%- if item.model -%}<span>{{ blurb_locale.model }}: {{ item.model | escape }}</span>|{%- endif -%}
             {%- if item.licence -%}<span>{{ blurb_locale.licence }}: {{ item.licence | escape }}</span>|{%- endif -%}

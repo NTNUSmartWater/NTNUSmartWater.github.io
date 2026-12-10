@@ -1,5 +1,5 @@
 ---
-title: "Environmental monitoring equipment"
+title: "Environmental monitoring systems"
 lang: en
 permalink: /resources/monitoring-equipment/
 parent: resources
@@ -60,8 +60,8 @@ blurbs:
         alt: "A researcher steering the SL40 by remote control from the shore in winter."
         credit: "Joseph Kwarko-Kyei, 2023"
       - file: oceanalpha-base-station
-        alt: "The SL40 on the grass beside its base station antennas and a trailer."
-        credit: "Joseph Kwarko-Kyei, 2023"
+        alt: "The SL40 on the lake, seen from the shore beside its base station: a laptop case and an antenna mast on a tripod."
+        credit: "Joseph Kwarko-Kyei, 2024"
 ---
 
 The group works with the water and wastewater department of Ålesund municipality to monitor environmental conditions and how they affect the urban water system in Ålesund. Much of this work centres on Brusdalsvatnet, the main drinking-water source for Ålesund and several neighbouring municipalities.

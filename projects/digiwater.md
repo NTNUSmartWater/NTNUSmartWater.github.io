@@ -23,7 +23,7 @@ publications:
 resources:
   - label: "DigiH2O-Platform"
     url: "/resources/digital-tools/#digih2o-platform"
-  - label: "Environmental monitoring equipment at Brusdalsvatnet"
+  - label: "Environmental monitoring systems at Brusdalsvatnet"
     url: "/resources/monitoring-equipment/"
 ---
 

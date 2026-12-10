@@ -4,12 +4,15 @@ Reads the original photos from resource_content/ (local only: git-ignored and ex
 the Jekyll build) and writes web copies to assets/images/resources/:
 - NAME.jpg, at most 1600 px on the long side (the panorama banner: 2400 px)
 - NAME-small.jpg, at most 720 px, shown in the cards
+A photo can be cropped first: give the box as fractions of the width and height
+(left, top, right, bottom).
 
 All metadata, including GPS location and camera details, is dropped. When the camera that
 took a photo is listed in CAMERAS, the photographer and the year the photo was taken are
 written into the copy's Artist and Copyright fields, and printed so that the same credit can
-be given as `credit` in the page's front matter. A photo from any other camera is exported
-without a credit; add one by hand if you know who took it.
+be given as `credit` in the page's front matter. If the photo records no date, the credit is
+the photographer's name alone. A photo from any other camera is exported without a credit.
+When you know who took a photo that the camera data cannot credit, give it in CREDITS.
 
 Usage, from the repository root (needs Pillow):
     python tools/export_photos.py
@@ -28,7 +31,7 @@ CAMERAS = {
     "Canon EOS M50": "Joseph Kwarko-Kyei",
 }
 
-# Source photo (relative to resource_content/) -> (output name, full-size edge, thumbnail edge or None).
+# Source photo (relative to resource_content/) -> (output name, full-size edge, thumbnail edge or None[, crop box]).
 PHOTOS = {
     "brusdalsvatnet/PXL_20240907_172618793.PANO.jpg": ("brusdalsvatnet-panorama", 2400, None),
     "profiler/Profiler_station.JPG": ("profiler-buoy", 1600, 720),
@@ -41,22 +44,32 @@ PHOTOS = {
     "mr_otter/PXL_20230920_101644681.jpg": ("otter-aml-sonde", 1600, 720),
     "OceanAlpha/PXL_20240321_101925185.MP.jpg": ("oceanalpha-sampler", 1600, 720),
     "OceanAlpha/Themba_OceanAlpha_manual_control.JPG": ("oceanalpha-remote-control", 1600, 720),
-    "OceanAlpha/OceanAlphaSetup+Trailer.JPG": ("oceanalpha-base-station", 1600, 720),
+    "OceanAlpha/OceanAlpha_SamplingDay1.JPG": ("oceanalpha-base-station", 1600, 720, (0.12, 0.2, 0.92, 1.0)),
+    "lab/Joseph_MembraneFiltrationBench.JPG": ("lab-membrane-filtration", 1600, 720),
+    "lab/Themba_Michelle_Lab.JPG": ("lab-pipetting", 1600, 720),
+    "lab/RoadSnowSamples_thawing_at_VannLab.JPG": ("lab-snow-samples", 1600, 720),
+    "lab/YSI_QuatroPro_multiparameter.jpg": ("lab-proquatro-meter", 1600, 720),
+}
+
+# Credits that the camera data cannot give (no date, or a camera not in CAMERAS): output name -> (photographer, year).
+CREDITS = {
+    "oceanalpha-base-station": ("Joseph Kwarko-Kyei", "2024"),
+    "lab-proquatro-meter": ("Joseph Kwarko-Kyei", "2024"),
 }
 
 ARTIST, COPYRIGHT, MODEL, DATETIME, EXIF_IFD, DATETIME_ORIGINAL = 0x013B, 0x8298, 0x0110, 0x0132, 0x8769, 0x9003
 
 
 def credit_for(image):
-    """Return (photographer, year) from the camera metadata, or None when it is unclear."""
+    """Return (photographer, year or None) from the camera metadata, or None when the photographer is unclear."""
     exif = image.getexif()
     model = str(exif.get(MODEL) or "")
     taken = str(exif.get_ifd(EXIF_IFD).get(DATETIME_ORIGINAL) or exif.get(DATETIME) or "")
     year = taken[:4]
     photographer = next((name for camera, name in CAMERAS.items() if camera in model), None)
-    if photographer and year.isdigit():
-        return photographer, year
-    return None
+    if not photographer:
+        return None
+    return photographer, (year if year.isdigit() else None)
 
 
 def save(image, edge, path, credit):
@@ -66,21 +79,28 @@ def save(image, edge, path, credit):
     if credit:
         exif = Image.Exif()
         exif[ARTIST] = credit[0]
-        exif[COPYRIGHT] = f"(c) {credit[1]} {credit[0]}"
+        exif[COPYRIGHT] = f"(c) {credit[1]} {credit[0]}" if credit[1] else f"(c) {credit[0]}"
         options["exif"] = exif
     copy.save(path, "JPEG", **options)
 
 
 def main():
     TARGET.mkdir(parents=True, exist_ok=True)
-    for source, (name, full, small) in PHOTOS.items():
+    for source, (name, full, small, *crop) in PHOTOS.items():
         original = Image.open(SOURCE / source)
-        credit = credit_for(original)
+        credit = CREDITS.get(name) or credit_for(original)
         image = ImageOps.exif_transpose(original).convert("RGB")
+        if crop:
+            left, top, right, bottom = crop[0]
+            width, height = image.size
+            image = image.crop((round(left * width), round(top * height), round(right * width), round(bottom * height)))
         save(image, full, TARGET / f"{name}.jpg", credit)
         if small:
             save(image, small, TARGET / f"{name}-small.jpg", credit)
-        print(f"{name}: " + (f'credit: "{credit[0]}, {credit[1]}"' if credit else "no credit (camera not in CAMERAS)"))
+        if credit:
+            print(f'{name}: credit: "{credit[0]}' + (f', {credit[1]}"' if credit[1] else '" (no date in the photo)'))
+        else:
+            print(f"{name}: no credit (camera not in CAMERAS)")
 
 
 if __name__ == "__main__":

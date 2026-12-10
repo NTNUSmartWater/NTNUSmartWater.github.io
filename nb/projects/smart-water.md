@@ -16,7 +16,7 @@ publications:
   - https://doi.org/10.3390/w15244232
   - https://doi.org/10.1109/access.2022.3222823
 resources:
-  - label: "Utstyr for miljøovervåking i Brusdalsvatnet"
+  - label: "Systemer for miljøovervåking i Brusdalsvatnet"
     url: "/resources/monitoring-equipment/"
 ---
 

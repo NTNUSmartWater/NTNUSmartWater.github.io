@@ -14,10 +14,6 @@ members:
       en: Professor
       nb: Professor
       nn: Professor
-    bios:
-      en: Researches water and wastewater treatment, smart water systems and health-risk modelling.
-      nb: Forsker på vann- og avløpsrensing, smarte vannsystemer og modellering av helserisiko.
-      nn: Forskar på vass- og avløpsreinsing, smarte vassystem og modellering av helserisiko.
     links:
       ntnu: https://www.ntnu.edu/employees/rase
 
@@ -28,10 +24,6 @@ members:
       en: Staff engineer
       nb: Overingeniør
       nn: Overingeniør
-    bios:
-      en: A contact for the Water and Environmental Engineering Laboratory.
-      nb: Kontaktperson for laboratoriet for vann- og miljøteknikk.
-      nn: Kontaktperson for laboratoriet for vass- og miljøteknikk.
     links:
       ntnu: https://www.ntnu.edu/employees/andreas.longva
 

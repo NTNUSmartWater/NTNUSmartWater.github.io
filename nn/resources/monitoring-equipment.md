@@ -1,5 +1,5 @@
 ---
-title: "Utstyr for miljøovervaking"
+title: "System for miljøovervaking"
 lang: nn
 permalink: /nn/resources/monitoring-equipment/
 parent: resources
@@ -60,8 +60,8 @@ blurbs:
         alt: "Ein forskar styrer SL40 med fjernkontroll frå land om vinteren."
         credit: "Joseph Kwarko-Kyei, 2023"
       - file: oceanalpha-base-station
-        alt: "SL40 i graset ved sida av antennene til basestasjonen og ein tilhengar."
-        credit: "Joseph Kwarko-Kyei, 2023"
+        alt: "SL40 på innsjøen, sett frå land ved sida av basestasjonen: ein berbar PC i koffert og ei antennemast på stativ."
+        credit: "Joseph Kwarko-Kyei, 2024"
 ---
 
 Gruppa samarbeider med vass- og avløpsavdelinga i Ålesund kommune om å overvake miljøtilhøva og korleis dei påverkar vassystemet i Ålesund. Mykje av arbeidet gjeld Brusdalsvatnet, den viktigaste drikkevasskjelda for Ålesund og fleire nabokommunar.

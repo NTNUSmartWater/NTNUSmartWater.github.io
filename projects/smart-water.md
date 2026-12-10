@@ -16,7 +16,7 @@ publications:
   - https://doi.org/10.3390/w15244232
   - https://doi.org/10.1109/access.2022.3222823
 resources:
-  - label: "Environmental monitoring equipment at Brusdalsvatnet"
+  - label: "Environmental monitoring systems at Brusdalsvatnet"
     url: "/resources/monitoring-equipment/"
 ---
 

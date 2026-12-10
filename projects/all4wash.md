@@ -2,7 +2,7 @@
 title: ALL4WASH
 lang: en
 permalink: /projects/all4wash/
-project_order: 1
+project_order: 2
 period: 2021-2026
 summary: "An international partnership for inclusive education and research in water supply, sanitation and hygiene."
 funding:

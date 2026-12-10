@@ -7,21 +7,17 @@ blurbs:
   - title: "DigiH2O-Platform"
     url: "https://github.com/NTNUSmartWater/DigiH2O-Platform"
     language: "en"
-    note: "Åpen kildekode, GPL-3.0"
-    text: "DigiH2O-Platform er utviklet i DigiWater-prosjektet i samarbeid med Ålesund kommune. Det er en nettbasert plattform, driftet fra en Windows-server, som gir ferdig oppsatt hydrodynamisk simulering og vannkvalitetssimulering basert på de åpne modellverktøyene Delft3D FM og wflow. Målet er å gjøre simuleringsbasert scenarioanalyse tilgjengelig for brukere som kommunale vannforsyningsledere, som kanskje mangler ressursene og kompetansen som trengs for å utvikle slike modeller og arbeidsflyter fra kildekoden alene. Den beslektede HydroAI Platform er en nettapplikasjon for flere brukere fra gruppen som i tillegg har modellkalibrering og nedbørfeltshydrologi."
+    licence: "GPL-3.0"
+    projects: ["/projects/digiwater/"]
+    text: "DigiH2O-Platform er utviklet i samarbeid med Ålesund kommune. Det er en nettbasert plattform, driftet fra en Windows-server, som gir ferdig oppsatt hydrodynamisk simulering og vannkvalitetssimulering basert på den åpne modellpakken Delft3D FM. Kobling til nedbørfeltsmodellen wflow er delvis implementert i en utviklingsgren. Målet er å gjøre simuleringsbasert scenarioanalyse tilgjengelig for brukere som kommunale vannforsyningsledere, som kanskje mangler ressursene og kompetansen som trengs for å utvikle slike modeller og arbeidsflyter fra kildekoden alene. Den beslektede HydroAI Platform er en nettapplikasjon for flere brukere fra gruppen som i tillegg har modellkalibrering og nedbørfeltshydrologi."
     links:
-      - label: "Kildekode på GitHub"
-        url: "https://github.com/NTNUSmartWater/DigiH2O-Platform"
-        language: en
-      - label: "DigiWater-prosjektet"
-        url: "/projects/digiwater/"
       - label: "Delft3D FM"
         url: "https://oss.deltares.nl/web/delft3dfm"
         language: en
       - label: "wflow"
         url: "https://deltares.github.io/Wflow.jl/"
         language: en
-      - label: "Beslektet: HydroAI Platform"
+      - label: "HydroAI Platform"
         url: "https://github.com/Lam-V-Nguyen/HydroAI-Platform"
         language: en
   - title: "HWQSS"

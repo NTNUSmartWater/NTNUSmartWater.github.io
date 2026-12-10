@@ -1,0 +1,64 @@
+{%- comment -%}
+The sections below a project's description, in a fixed order. Pass the project page as `project`.
+- funding, partners: see project-facts.html.
+- news: URLs of entries in _data/news.yml, shown as Media coverage.
+- publications: URLs (DOI links) of entries in the publication data, shown as Selected publications.
+- resources: links to related tools, equipment and sites, each with a label, url and the language of the linked page.
+  A url that starts with "/" is a page on this site and gets the language prefix.
+A section is shown only when it has entries. Each link appears once: do not repeat in the
+description a link that one of these sections already gives.
+{%- endcomment -%}
+{% assign sec_locale = site.data.locales[include.project.lang] %}
+<div class="project-sections">
+  {% include project-facts.html project=include.project heading="h2" %}
+
+  {% if include.project.news.size > 0 %}
+  <section>
+    <h2 class="section-label">{{ sec_locale.media_coverage }}</h2>
+    <ul class="reference-list compact">
+      {% for url in include.project.news %}
+        {% assign news_item = site.data.news | where: "url", url | first %}
+        {% if news_item %}{% include news-item.html item=news_item %}{% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if include.project.publications.size > 0 %}
+  {% assign all_publications = site.data.publications %}
+  {% if site.data.updater_publications %}{% assign all_publications = all_publications | concat: site.data.updater_publications %}{% endif %}
+  <section>
+    <h2 class="section-label">{{ sec_locale.selected_publications }}</h2>
+    <ul class="reference-list compact">
+      {% for url in include.project.publications %}
+        {% assign entry = all_publications | where: "url", url | first %}
+        {% if entry %}
+          <li>
+            <a href="{{ entry.url | escape }}"{% if entry.language and entry.language != "" %} lang="{{ entry.language | escape }}"{% endif %}>{{ entry.title | normalize_whitespace | escape }}</a>
+            <p class="reference-meta">
+              {{ entry.authors | join: ", " | escape }}{% if entry.year %} · {{ entry.year }}{% endif %}{% if entry.venue and entry.venue != "" %} · <cite>{{ entry.venue | escape }}</cite>{% endif %}
+            </p>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if include.project.resources.size > 0 %}
+  <section>
+    <h2 class="section-label">{{ sec_locale.additional_resources }}</h2>
+    <ul class="link-list">
+      {% for link in include.project.resources %}
+        {% assign first = link.url | slice: 0 %}
+        {% if first == "/" %}{% assign href = link.url | prepend: sec_locale.prefix | relative_url %}{% else %}{% assign href = link.url %}{% endif %}
+        <li>
+          <a href="{{ href | escape }}"{% if link.language and link.language != include.project.lang %} hreflang="{{ link.language | escape }}"{% endif %}>{{ link.label | escape }}</a>
+          {% assign link_note = "" %}{% if link.language %}{% assign link_note = sec_locale.language_notes[link.language] | default: "" %}{% endif %}
+          {% if link_note != "" %}<span class="link-note">({{ link_note }})</span>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</div>

@@ -6,21 +6,17 @@ parent: resources
 blurbs:
   - title: "DigiH2O-Platform"
     url: "https://github.com/NTNUSmartWater/DigiH2O-Platform"
-    note: "Open source, GPL-3.0"
-    text: "Developed in the DigiWater project in cooperation with Ålesund municipality, DigiH2O-Platform is a web-based platform, deployed from a Windows server, that provides turnkey hydrodynamic and water quality simulation built on the open-source modelling tools Delft3D FM and wflow. Its goal is to make simulation-based scenario analysis accessible to users such as municipal water supply managers, who may lack the resources and expertise to develop such models and workflows from source code alone. The related HydroAI Platform is a multi-user web application from the group that adds model calibration and catchment hydrology."
+    licence: "GPL-3.0"
+    projects: ["/projects/digiwater/"]
+    text: "Developed with Ålesund municipality, DigiH2O-Platform is a web-based platform, deployed from a Windows server, that provides turnkey hydrodynamic and water quality simulation built on the open-source modelling suite Delft3D FM. Coupling with the wflow catchment model is partly implemented on a development branch. Its goal is to make simulation-based scenario analysis accessible to users such as municipal water supply managers, who may lack the resources and expertise to develop such models and workflows from source code alone. The related HydroAI Platform is a multi-user web application from the group that adds model calibration and catchment hydrology."
     links:
-      - label: "Source code on GitHub"
-        url: "https://github.com/NTNUSmartWater/DigiH2O-Platform"
-        language: en
-      - label: "DigiWater project"
-        url: "/projects/digiwater/"
       - label: "Delft3D FM"
         url: "https://oss.deltares.nl/web/delft3dfm"
         language: en
       - label: "wflow"
         url: "https://deltares.github.io/Wflow.jl/"
         language: en
-      - label: "Related: HydroAI Platform"
+      - label: "HydroAI Platform"
         url: "https://github.com/Lam-V-Nguyen/HydroAI-Platform"
         language: en
   - title: "HWQSS"

@@ -4,13 +4,15 @@ A funding entry may name a `grant` id from _data/project_grants.json, which adds
 For an award that NVA does not hold, give `award` and optionally `award_url` instead.
 The project's own `period` gives the dates.
 Each list is shown only when the project has entries; funding and partners are never listed outside a project.
+Pass heading="h2" on a project's own page; cards on the Projects index use h3.
 {%- endcomment -%}
 {% assign facts_locale = site.data.locales[include.project.lang] %}
+{% assign facts_heading = include.heading | default: "h3" %}
 {% if include.project.funding.size > 0 or include.project.partners.size > 0 %}
 <div class="project-facts">
   {% if include.project.funding.size > 0 %}
   <section>
-    <h3>{{ facts_locale.external_funding }}</h3>
+    <{{ facts_heading }} class="section-label">{{ facts_locale.external_funding }}</{{ facts_heading }}>
     <ul>
       {% for source in include.project.funding %}
         {% assign grant = nil %}
@@ -31,7 +33,7 @@ Each list is shown only when the project has entries; funding and partners are n
   {% endif %}
   {% if include.project.partners.size > 0 %}
   <section>
-    <h3>{{ facts_locale.partners }}</h3>
+    <{{ facts_heading }} class="section-label">{{ facts_locale.partners }}</{{ facts_heading }}>
     <ul>
       {% for partner in include.project.partners %}
         <li>

@@ -13,18 +13,20 @@ funding:
 partners:
   - name: Ålesund municipality
     url: https://alesund.kommune.no/
+news:
+  - https://www.ntnu.no/aktuelt/skulstad-mottek-heider-for-innsats-i-vatn-og-miljofag-av-ntnu
+  - https://web.archive.org/web/20260211100100/https://nyheter.ntnu.no/kopling-som-har-gitt-ny-og-nyttig-kunnskap/
+  - https://www.universitetsavisa.no/brusdalsvatnet-drikkevann-forureining/digital-tvilling-skal-sikre-reint-drikkevatn-i-alesund/388929
+publications:
+  - https://doi.org/10.3390/s26196175
+  - https://doi.org/10.1109/iciea61579.2024.10665254
+resources:
+  - label: "DigiH2O-Platform"
+    url: "/resources/digital-tools/#digih2o-platform"
+  - label: "Environmental monitoring equipment at Brusdalsvatnet"
+    url: "/resources/monitoring-equipment/"
 ---
 
 The project used field observations and hydrodynamic modelling to improve understanding of how water quality changes in Brusdalsvatnet. The teams developed a digital twin to bring measurements and model results together for source-water management.
 
-DigiWater continued the monitoring established in [Smart Water]({{ '/projects/smart-water/' | relative_url }}). It assessed the short- and long-term impacts of the E39 road on the lake under a changing climate, and developed data-driven optimisation of water treatment to protect public health and reduce costs. Staff from Ålesund and Sula municipalities were trained on the digital twin platform, which the group has published as [DigiH2O-Platform]({{ '/resources/digital-tools/' | relative_url }}).
-
-The project began in 2023 with a planned duration of about three years.
-
-- [Project launch in Universitetsavisa](https://www.universitetsavisa.no/brusdalsvatnet-drikkevann-forureining/digital-tvilling-skal-sikre-reint-drikkevatn-i-alesund/388929) (in Norwegian, 2023)
-- [Review of the partnership from NTNU News](https://web.archive.org/web/20260211100100/https://nyheter.ntnu.no/kopling-som-har-gitt-ny-og-nyttig-kunnskap/) (in Norwegian, archived copy)
-
-Selected publications:
-
-- [A Digital Twin Prototype for Protecting Surface Source Waters](https://doi.org/10.3390/s26196175) (Sensors, 2026)
-- [Towards a Digital Twin for a Drinking Water Source in Norway](https://doi.org/10.1109/iciea61579.2024.10665254) (IEEE ICIEA, 2024)
+DigiWater continued the monitoring established in [Smart Water]({{ '/projects/smart-water/' | relative_url }}). It assessed the short- and long-term impacts of the E39 road on the lake under a changing climate, and developed data-driven optimisation of water treatment to protect public health and reduce costs. Staff from Ålesund and Sula municipalities were trained on the digital twin platform, which the group has published as open-source software.

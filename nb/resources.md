@@ -7,7 +7,6 @@ blurbs:
   - title: "Laboratoriet for vann- og miljøteknikk"
     url: "https://www.ntnu.edu/ihb/water-and-environmental-engineering-lab"
     language: "en"
-    note: "På engelsk"
     text: "Laboratoriefasiliteter og utstyr for vannkvalitet, rensing, hydraulikk og simulering ved NTNU i Ålesund."
   - title: "Fjordlab Ålesund"
     url: "https://www.ntnu.no/norskhavteknologisenter/fjordlab/alesund"

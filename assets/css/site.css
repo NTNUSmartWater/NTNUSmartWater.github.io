@@ -368,6 +368,11 @@ main { flex: 1 0 auto; }
 
 .blurb > p:not(.blurb-meta) { margin-top: .6rem; }
 
+.link-note {
+  color: var(--muted);
+  font-size: .9em;
+}
+
 .blurb-links {
   display: flex;
   flex-wrap: wrap;
@@ -388,20 +393,22 @@ main { flex: 1 0 auto; }
   margin-top: 1rem;
 }
 
-.project-facts h3 {
+.section-label {
   color: var(--muted);
   font-size: .8rem;
   letter-spacing: .06em;
   text-transform: uppercase;
 }
 
-.project-facts ul {
+.project-facts ul,
+.link-list {
   margin: .35rem 0 0;
   padding: 0;
   list-style: none;
 }
 
-.project-facts li + li { margin-top: .3rem; }
+.project-facts li + li,
+.link-list li + li { margin-top: .3rem; }
 
 .fact-note {
   color: var(--muted);
@@ -409,11 +416,20 @@ main { flex: 1 0 auto; }
   white-space: nowrap;
 }
 
-.page-body > .project-facts {
+/* A project's own page: each section below the description is separated by a rule. */
+.project-sections > * {
   margin-top: 2rem;
   padding-top: 1.25rem;
   border-top: 1px solid var(--line);
 }
+
+.project-sections .project-facts { margin-top: 2rem; }
+
+.reference-list.compact { margin: .35rem 0 0; }
+
+.reference-list.compact > li { padding-block: .6rem; }
+
+.reference-list.compact > li:first-child { border-top: 0; padding-top: .2rem; }
 
 /* Publication types become tabs once tabs.js runs. Without it, the list links to each section. */
 .tab-list {

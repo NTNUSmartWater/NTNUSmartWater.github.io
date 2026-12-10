@@ -22,9 +22,12 @@ partners:
   - name: École Nationale d'Ingénieurs Abderhamane Baba Touré (ENI-ABT)
     url: https://eni-abt.ml/
     note: Mali
+news:
+  - https://hkdir.no/en/project-examples/how-partnerships-and-student-mobility-help-with-reaching-the-sdg-for-sustainable-water-supply
+resources:
+  - label: "ALL4WASH project site"
+    url: "https://www.all4wash.com/"
+    language: en
 ---
 
 The North–South Alliance for Inclusive Water, Sanitation and Hygiene brings NTNU and partner universities in Africa together through joint teaching, student and staff exchanges, and collaborative research. Professor Razak Seidu leads the alliance.
-
-- [ALL4WASH project site](https://www.all4wash.com/)
-- [HK-dir funding programme case study](https://hkdir.no/en/project-examples/how-partnerships-and-student-mobility-help-with-reaching-the-sdg-for-sustainable-water-supply)

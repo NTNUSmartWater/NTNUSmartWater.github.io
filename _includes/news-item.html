@@ -1,0 +1,20 @@
+{%- comment -%} One News & outreach entry. Pass `item`; set `summary=true` to show its summary in the page's language. {%- endcomment -%}
+{% assign item_locale = site.data.locales[page.lang] %}
+<li>
+  <a href="{{ include.item.url | escape }}"{% if include.item.language != page.lang %} lang="{{ include.item.language | escape }}"{% endif %}>{{ include.item.title | escape }}</a>
+  <p class="reference-meta">
+    {{ include.item.outlet | escape }}
+    {% if include.item.date %} · {% include news-date.html date=include.item.date %}{% elsif include.item.year %} · {{ include.item.year }}{% endif %}
+    {% assign note = item_locale.language_notes[include.item.language] %}{% if note and note != "" %} · {{ note }}{% endif %}
+    {% if include.item.archived %} · {{ item_locale.archived_copy }}{% endif %}
+  </p>
+  {% if include.summary and include.item.summary[page.lang] %}<p class="reference-note">{{ include.item.summary[page.lang] | escape }}</p>{% endif %}
+  {% if include.item.also %}
+    <p class="reference-meta">{{ item_locale.also_covered }}
+      {% for other in include.item.also %}
+        <a href="{{ other.url | escape }}"{% if other.language != page.lang %} lang="{{ other.language | escape }}"{% endif %}>{{ other.title | escape }}</a>
+        · {{ other.outlet | escape }}{% if other.date %} · {% include news-date.html date=other.date %}{% endif %}{% unless forloop.last %};{% endunless %}
+      {% endfor %}
+    </p>
+  {% endif %}
+</li>

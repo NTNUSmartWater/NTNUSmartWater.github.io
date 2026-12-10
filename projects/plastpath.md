@@ -17,11 +17,14 @@ partners:
   - name: University of Barcelona
   - name: VEAS
   - name: VIVA IKS
+publications:
+  - https://nva.sikt.no/registration/01a22333176b-81c9b590-4a4e-41de-a145-5f656593d199
+resources:
+  - label: "PLASTPATH at NMBU"
+    url: "https://www.nmbu.no/forskning/prosjekter/plastpath"
+    language: en
 ---
 
 PLASTPATH (*Microplastic as an emerging vector for foodborne pathogens in the food chain*) studied whether bacteria and viruses that attach to microplastics travel further and survive longer than free-living microbes. The project characterised microbial communities on microplastics from two wastewater treatment plants and a river, followed how they develop in laboratory and microfluidic experiments, and tested their survival through models of the digestive system.
 
 The Faculty of Veterinary Medicine at NMBU led the project. Professor Razak Seidu took part from NTNU Ålesund, together with members of the group.
-
-- [PLASTPATH at NMBU](https://www.nmbu.no/forskning/prosjekter/plastpath)
-- [Project record in NVA](https://nva.sikt.no/projects/2500620)

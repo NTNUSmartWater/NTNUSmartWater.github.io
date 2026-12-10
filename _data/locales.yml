@@ -16,6 +16,13 @@ en:
   external_funding: External funding
   partners: Partners
   award: project no.
+  media_coverage: Media coverage
+  selected_publications: Selected publications
+  additional_resources: Additional resources
+  manufacturer: Manufacturer
+  licence: Licence
+  project_label: Project
+  projects_label: Projects
   publication_types: Publication types
   archived_copy: archived copy
   also_covered: "Also covered in:"
@@ -74,6 +81,13 @@ nb:
   external_funding: Ekstern finansiering
   partners: Partnere
   award: prosjektnr.
+  media_coverage: Medieomtale
+  selected_publications: Utvalgte publikasjoner
+  additional_resources: Flere ressurser
+  manufacturer: Produsent
+  licence: Lisens
+  project_label: Prosjekt
+  projects_label: Prosjekter
   publication_types: Publikasjonstyper
   archived_copy: arkivert kopi
   also_covered: "Også omtalt i:"
@@ -132,6 +146,13 @@ nn:
   external_funding: Ekstern finansiering
   partners: Partnarar
   award: prosjektnr.
+  media_coverage: Medieomtale
+  selected_publications: Utvalde publikasjonar
+  additional_resources: Fleire ressursar
+  manufacturer: Produsent
+  licence: Lisens
+  project_label: Prosjekt
+  projects_label: Prosjekt
   publication_types: Publikasjonstypar
   archived_copy: arkivert kopi
   also_covered: "Også omtalt i:"

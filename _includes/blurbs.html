@@ -1,10 +1,30 @@
-{%- comment -%} Cards for the `blurbs` list in a page's front matter: title, url, the linked page's language, an optional note and text. {%- endcomment -%}
+{%- comment -%}
+Cards for the `blurbs` list in a page's front matter. Each card has a title, an optional url and
+`language` of the linked page, an optional note, a short text and optional `links` (label, url, language).
+A url that starts with "/" is a page on this site and gets the current language's prefix.
+{%- endcomment -%}
+{% assign blurb_locale = site.data.locales[page.lang] %}
 <ul class="blurb-list">
   {% for item in page.blurbs %}
     <li class="blurb">
-      <h2><a href="{{ item.url | escape }}"{% if item.language and item.language != page.lang %} hreflang="{{ item.language | escape }}"{% endif %}>{{ item.title | escape }}</a></h2>
+      {% if item.url %}
+        {% assign first = item.url | slice: 0 %}
+        {% if first == "/" %}{% assign href = item.url | prepend: blurb_locale.prefix | relative_url %}{% else %}{% assign href = item.url %}{% endif %}
+        <h2><a href="{{ href | escape }}"{% if item.language and item.language != page.lang %} hreflang="{{ item.language | escape }}"{% endif %}>{{ item.title | escape }}</a></h2>
+      {% else %}
+        <h2>{{ item.title | escape }}</h2>
+      {% endif %}
       {% if item.note %}<p class="blurb-meta">{{ item.note | escape }}</p>{% endif %}
       <p>{{ item.text | escape }}</p>
+      {% if item.links %}
+        <ul class="blurb-links">
+          {% for link in item.links %}
+            {% assign first = link.url | slice: 0 %}
+            {% if first == "/" %}{% assign href = link.url | prepend: blurb_locale.prefix | relative_url %}{% else %}{% assign href = link.url %}{% endif %}
+            <li><a href="{{ href | escape }}"{% if link.language and link.language != page.lang %} hreflang="{{ link.language | escape }}"{% endif %}>{{ link.label | escape }}</a></li>
+          {% endfor %}
+        </ul>
+      {% endif %}
     </li>
   {% endfor %}
 </ul>

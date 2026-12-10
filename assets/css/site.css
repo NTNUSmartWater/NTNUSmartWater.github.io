@@ -368,6 +368,19 @@ main { flex: 1 0 auto; }
 
 .blurb > p:not(.blurb-meta) { margin-top: .6rem; }
 
+.blurb-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1.25rem;
+  margin: .7rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: .93rem;
+}
+
+.page-body > p + .blurb-list,
+.page-body > p + .roster-group { margin-top: 1.5rem; }
+
 .project-facts {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));

@@ -2,7 +2,7 @@
 title: "Publikasjonar"
 lang: nn
 permalink: /nn/publications/
-lead: "Utvalde forskingspublikasjonar frå medlemmene i gruppa."
+lead: "Utvald forsking frå medlemmene i gruppa og rettleidde studentarbeid."
 ---
 
 {% include publications.html %}

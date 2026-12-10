@@ -3,7 +3,7 @@ groups:
   - faculty_staff
   - postdocs
   - doctoral
-  - former_members
+  - phd_graduates
   - masters_alumni
 
 members:
@@ -72,33 +72,21 @@ members:
 
   - name: Hadi Mohammed
     initials: HM
-    group: former_members
-    roles:
-      en: PhD graduate, completed postdoctoral fellowship, former faculty member
-      nb: Fullført doktorgrad, fullført postdoktorperiode, tidligere vitenskapelig ansatt
-      nn: Fullført doktorgrad, fullført postdoktorperiode, tidlegare vitskapleg tilsett
+    group: phd_graduates
     links:
       doctoral_thesis: https://nva.sikt.no/registration/0198cc53a3a6-90f7bcb6-3b78-46f2-a468-79a4639c2e46
       scholar: https://scholar.google.com/citations?user=0Ur6B6cAAAAJ&hl=en&inst=6717777939511026064
 
   - name: Hoese Michel Tornyeviadzi
     initials: HT
-    group: former_members
-    roles:
-      en: PhD graduate
-      nb: Fullført doktorgrad
-      nn: Fullført doktorgrad
+    group: phd_graduates
     links:
       doctoral_thesis: https://nva.sikt.no/registration/0198cc94b0e1-31b252c3-4e2d-45cd-b76e-3a6561eb3c25
       scholar: https://scholar.google.com/citations?user=n4zzu2UAAAAJ&hl=en&inst=6717777939511026064
 
   - name: Fabrice Abunde Neba
     initials: FN
-    group: former_members
-    roles:
-      en: PhD graduate, research consultant
-      nb: Fullført doktorgrad, forskningskonsulent
-      nn: Fullført doktorgrad, forskingskonsulent
+    group: phd_graduates
     links:
       doctoral_thesis: https://nva.sikt.no/registration/0198e6a3d8e8-a72703f8-5583-43a9-9d0a-e3e5b71ea744
       scholar: https://scholar.google.com/citations?user=lrMrHzgAAAAJ&hl=en&inst=6717777939511026064

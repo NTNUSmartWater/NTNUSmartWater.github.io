@@ -12,6 +12,7 @@ en:
   license_text: Text on this site is licensed under
   license_url: https://creativecommons.org/licenses/by/4.0/
   all_projects: All projects
+  all_resources: All resources
   external_funding: External funding
   partners: Partners
   award: project no.
@@ -46,13 +47,13 @@ en:
     projects: Projects
     teaching: Teaching
     news: News & outreach
-    resources: Additional resources
+    resources: Resources
   roles:
     head: Group Leader
     faculty_staff: Faculty & Staff
     postdocs: Postdoctoral fellows
     doctoral: PhD candidates
-    former_members: Former members
+    phd_graduates: PhD graduates
     masters_alumni: Master’s graduates
 
 nb:
@@ -69,6 +70,7 @@ nb:
   license_text: Teksten på nettstedet er lisensiert under
   license_url: https://creativecommons.org/licenses/by/4.0/deed.no
   all_projects: Alle prosjekter
+  all_resources: Alle ressurser
   external_funding: Ekstern finansiering
   partners: Partnere
   award: prosjektnr.
@@ -103,13 +105,13 @@ nb:
     projects: Prosjekter
     teaching: Undervisning
     news: Nyheter og omtale
-    resources: Flere ressurser
+    resources: Ressurser
   roles:
     head: Gruppeleder
     faculty_staff: Faglig og teknisk ansatte
     postdocs: Postdoktorer
     doctoral: Doktorgradsstipendiater
-    former_members: Tidligere medlemmer
+    phd_graduates: Disputerte doktorgradskandidater
     masters_alumni: Uteksaminerte masterstudenter
 
 nn:
@@ -126,6 +128,7 @@ nn:
   license_text: Teksten på nettstaden er lisensiert under
   license_url: https://creativecommons.org/licenses/by/4.0/deed.no
   all_projects: Alle prosjekt
+  all_resources: Alle ressursar
   external_funding: Ekstern finansiering
   partners: Partnarar
   award: prosjektnr.
@@ -160,11 +163,11 @@ nn:
     projects: Prosjekt
     teaching: Undervisning
     news: Nyhende og omtale
-    resources: Fleire ressursar
+    resources: Ressursar
   roles:
     head: Gruppeleiar
     faculty_staff: Fagleg og teknisk tilsette
     postdocs: Postdoktorar
     doctoral: Doktorgradsstipendiatar
-    former_members: Tidlegare medlemmer
+    phd_graduates: Disputerte doktorgradskandidatar
     masters_alumni: Uteksaminerte masterstudentar

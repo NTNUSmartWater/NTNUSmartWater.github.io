@@ -2,7 +2,7 @@
 title: "Publikasjoner"
 lang: nb
 permalink: /nb/publications/
-lead: "Utvalgte forskningspublikasjoner fra gruppens medlemmer."
+lead: "Utvalgt forskning fra gruppens medlemmer og veiledede studentarbeider."
 ---
 
 {% include publications.html %}

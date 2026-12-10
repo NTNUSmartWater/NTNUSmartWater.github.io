@@ -6,6 +6,8 @@ layout: default
   <header class="page-header">
     {% if page.project_order %}
       <p class="back-link"><a href="{{ '/projects/' | prepend: locale.prefix | relative_url }}">{{ locale.all_projects }}</a></p>
+    {% elsif page.parent == "resources" %}
+      <p class="back-link"><a href="{{ '/resources/' | prepend: locale.prefix | relative_url }}">{{ locale.all_resources }}</a></p>
     {% endif %}
     <h1>{{ page.title | escape }}</h1>
     {% if page.project_order and page.period %}<p class="blurb-meta">{{ page.period | escape }}</p>{% endif %}

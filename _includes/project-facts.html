@@ -1,0 +1,46 @@
+{%- comment -%}
+External funding and partners of one project. Pass the project page as `project`.
+A funding entry may name a `grant` id from _data/project_grants.json, which adds the project number and its NVA record link.
+For an award that NVA does not hold, give `award` and optionally `award_url` instead.
+The project's own `period` gives the dates.
+Each list is shown only when the project has entries; funding and partners are never listed outside a project.
+{%- endcomment -%}
+{% assign facts_locale = site.data.locales[include.project.lang] %}
+{% if include.project.funding.size > 0 or include.project.partners.size > 0 %}
+<div class="project-facts">
+  {% if include.project.funding.size > 0 %}
+  <section>
+    <h3>{{ facts_locale.external_funding }}</h3>
+    <ul>
+      {% for source in include.project.funding %}
+        {% assign grant = nil %}
+        {% if source.grant %}{% assign grant = site.data.project_grants | where: "id", source.grant | first %}{% endif %}
+        <li>
+          {% if source.url %}<a href="{{ source.url | escape }}">{{ source.funder | escape }}</a>{% else %}{{ source.funder | escape }}{% endif %}
+          {% if grant %}
+            <span class="fact-note">· <a href="{{ grant.url | escape }}">{{ facts_locale.award }} {{ grant.award | escape }}</a></span>
+          {% elsif source.award %}
+            <span class="fact-note">· {% if source.award_url %}<a href="{{ source.award_url | escape }}">{{ facts_locale.award }} {{ source.award | escape }}</a>{% else %}{{ facts_locale.award }} {{ source.award | escape }}{% endif %}</span>
+          {% elsif source.note %}
+            <span class="fact-note">· {{ source.note | escape }}</span>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% if include.project.partners.size > 0 %}
+  <section>
+    <h3>{{ facts_locale.partners }}</h3>
+    <ul>
+      {% for partner in include.project.partners %}
+        <li>
+          {% if partner.url %}<a href="{{ partner.url | escape }}">{{ partner.name | escape }}</a>{% else %}{{ partner.name | escape }}{% endif %}
+          {% if partner.note %}<span class="fact-note">· {{ partner.note | escape }}</span>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</div>
+{% endif %}

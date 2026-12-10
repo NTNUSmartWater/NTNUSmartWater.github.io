@@ -16,3 +16,4 @@ Text written for this website is licensed under the [Creative Commons Attributio
 - Bibliographic records of publications, theses and grants. They describe works by their authors and publishers, and the linked works keep their own licences.
 - Headlines and other material from news articles, reports and websites the site links to.
 - Photographs and other images, unless a file says otherwise.
+- The Open Sans font files in `assets/fonts/`, which are licensed under the SIL Open Font License 1.1 in `assets/fonts/OFL.txt`.

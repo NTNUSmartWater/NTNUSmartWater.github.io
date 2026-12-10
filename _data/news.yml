@@ -1,15 +1,13 @@
 # News & outreach items, shown on /news/ in every language.
-# Add one entry per story, newest first within each section. Link the original
+# Add one entry per story or event announcement, newest first. Link the original
 # publisher's public page. Put reposts and other outlets' versions of the same
 # story under `also` rather than as separate entries. If the original page is
 # removed, link an archived copy and set `archived: true`.
 #
-#   section: coverage | reports
 #   date:    YYYY-MM-DD, or `year:` when only the year is known
 #   language: language of the linked page (en, nb or nn)
 
-- section: coverage
-  title: Heider for innsats i vatn- og miljøfag
+- title: Heider for innsats i vatn- og miljøfag
   url: https://www.ntnu.no/aktuelt/skulstad-mottek-heider-for-innsats-i-vatn-og-miljofag-av-ntnu
   outlet: NTNU
   date: 2026-05-29
@@ -19,8 +17,7 @@
     nb: NTNU hedret Bjørn Skulstad fra Ålesund kommune for innsatsen innen vann- og miljøfag og for å knytte kommunen og NTNU sammen. Razak Seidu takket ham på vegne av gruppen for samarbeidet i blant annet DigiWater.
     nn: NTNU heidra Bjørn Skulstad frå Ålesund kommune for innsatsen innan vatn- og miljøfag og for å knyte kommunen og NTNU saman. Razak Seidu takka han på vegner av gruppa for samarbeidet i mellom anna DigiWater.
 
-- section: coverage
-  title: Millionstøtte til NTNU-prosjekt
+- title: Millionstøtte til NTNU-prosjekt
   url: https://nett.no/nyheter/millionst%C3%B8tte-til-ntnu-prosjekt
   outlet: NETT NO
   date: 2026-03-31
@@ -30,8 +27,18 @@
     nb: NeoVest, et oppstartsselskap grunnlagt av Mohammad Hosseini som vokste ut av forskning ved NTNU i Ålesund, fikk 1 million kroner fra Innovasjon Norges ordning for studententreprenørskap til å utvikle KI-basert overvåking og styring av vann- og avløpssystemer.
     nn: NeoVest, eit oppstartsselskap grunnlagt av Mohammad Hosseini som voks fram frå forsking ved NTNU i Ålesund, fekk 1 million kroner frå ordninga for studententreprenørskap i Innovasjon Norge til å utvikle KI-basert overvaking og styring av vass- og avløpssystem.
 
-- section: coverage
-  title: Kopling som har gitt ny og nyttig kunnskap
+- title: «Vannkrise er kvinnekrise» på programmet
+  url: https://web.archive.org/web/20260316112620/https://alesund.kommune.no/aktuelt/siste-nytt/vannkrise-er-kvinnekrise-pa-programmet.70452.aspx
+  archived: true
+  outlet: Ålesund kommune
+  year: 2026
+  language: nb
+  summary:
+    en: Ålesund municipality announced a joint, open event with NTNU Ålesund to mark World Water Day, at NTNU in Ålesund on 23 March 2026. Speakers from NTNU, the municipality and international partners were to give talks and join a panel discussion on water, sanitation and gender equality, the theme of the day.
+    nb: Ålesund kommune annonserte et felles, åpent arrangement med NTNU i Ålesund for å markere verdens vanndag, 23. mars 2026 ved NTNU i Ålesund. Programmet hadde foredrag og paneldebatt om vann, sanitær og likestilling, som var dagens tema, med innledere fra NTNU, kommunen og internasjonale partnere.
+    nn: Ålesund kommune kunngjorde eit felles, ope arrangement med NTNU i Ålesund for å markere verdas vassdag, 23. mars 2026 ved NTNU i Ålesund. Programmet hadde føredrag og paneldebatt om vatn, sanitær og likestilling, som var tema for dagen, med innleiarar frå NTNU, kommunen og internasjonale partnarar.
+
+- title: Kopling som har gitt ny og nyttig kunnskap
   url: https://web.archive.org/web/20260211100100/https://nyheter.ntnu.no/kopling-som-har-gitt-ny-og-nyttig-kunnskap/
   archived: true
   outlet: NTNU Nyheter
@@ -42,8 +49,7 @@
     nb: NTNU og Ålesund kommune ser tilbake på samarbeidet om drikkevann siden 2016, blant annet DigiWater-studien av Brusdalsvatnet.
     nn: NTNU og Ålesund kommune ser attende på samarbeidet om drikkevatn sidan 2016, mellom anna DigiWater-studien av Brusdalsvatnet.
 
-- section: coverage
-  title: How partnerships and student mobility help with reaching the SDG for sustainable water supply
+- title: How partnerships and student mobility help with reaching the SDG for sustainable water supply
   url: https://hkdir.no/en/project-examples/how-partnerships-and-student-mobility-help-with-reaching-the-sdg-for-sustainable-water-supply
   outlet: HK-dir
   language: en
@@ -52,8 +58,7 @@
     nb: Direktoratet for høyere utdanning og kompetanse presenterer ALL4WASH, ledet av Razak Seidu, som eksempel på hvordan akademiske partnerskap og studentmobilitet bidrar til bærekraftig vannforsyning.
     nn: Direktoratet for høgare utdanning og kompetanse presenterer ALL4WASH, leidd av Razak Seidu, som døme på korleis akademiske partnarskap og studentmobilitet bidreg til berekraftig vassforsyning.
 
-- section: coverage
-  title: Digital tvilling skal sikre reint drikkevatn i Ålesund
+- title: Digital tvilling skal sikre reint drikkevatn i Ålesund
   url: https://www.universitetsavisa.no/brusdalsvatnet-drikkevann-forureining/digital-tvilling-skal-sikre-reint-drikkevatn-i-alesund/388929
   outlet: Universitetsavisa
   date: 2023-10-15
@@ -68,14 +73,3 @@
       outlet: Anlegg & Transport
       date: 2023-10-18
       language: nb
-
-- section: reports
-  title: ALL4WASH summer school reports
-  url: https://www.all4wash.com/publications/
-  outlet: ALL4WASH
-  year: 2022–2026
-  language: en
-  summary:
-    en: Reports from the annual ALL4WASH summer schools, including the 2024 school on climate-resilient on-site sanitation for towns and cities in sub-Saharan Africa.
-    nb: Rapporter fra de årlige sommerskolene i ALL4WASH, blant annet sommerskolen i 2024 om klimatilpassede lokale sanitærløsninger for byer og tettsteder sør for Sahara.
-    nn: Rapportar frå dei årlege sommarskulane i ALL4WASH, mellom anna sommarskulen i 2024 om klimatilpassa lokale sanitærløysingar for byar og tettstader sør for Sahara.

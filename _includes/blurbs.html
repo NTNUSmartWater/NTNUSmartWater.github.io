@@ -1,0 +1,10 @@
+{%- comment -%} Cards for the `blurbs` list in a page's front matter: title, url, the linked page's language, an optional note and text. {%- endcomment -%}
+<ul class="blurb-list">
+  {% for item in page.blurbs %}
+    <li class="blurb">
+      <h2><a href="{{ item.url | escape }}"{% if item.language and item.language != page.lang %} hreflang="{{ item.language | escape }}"{% endif %}>{{ item.title | escape }}</a></h2>
+      {% if item.note %}<p class="blurb-meta">{{ item.note | escape }}</p>{% endif %}
+      <p>{{ item.text | escape }}</p>
+    </li>
+  {% endfor %}
+</ul>

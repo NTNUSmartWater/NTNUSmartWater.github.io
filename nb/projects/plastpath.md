@@ -1,0 +1,27 @@
+---
+title: PLASTPATH
+lang: nb
+permalink: /nb/projects/plastpath/
+project_order: 3
+period: 2020–2024
+summary: "En studie av om mikroplast fører med seg mat- og vannbårne sykdomsfremkallende mikrober gjennom avløpsvann, ferskvann og matkjeden."
+funding:
+  - funder: Norges forskningsråd
+    grant: "grant:nva:2500620:nfr:302996"
+partners:
+  - name: Norges miljø- og biovitenskapelige universitet (NMBU)
+    url: https://www.nmbu.no/en
+    note: prosjektansvarlig
+  - name: Nofima
+    url: https://nofima.com/
+  - name: Universitetet i Barcelona
+  - name: VEAS
+  - name: VIVA IKS
+---
+
+PLASTPATH (*Microplastic as an emerging vector for foodborne pathogens in the food chain*) undersøkte om bakterier og virus som fester seg til mikroplast, sprer seg lenger og overlever bedre enn frittlevende mikrober. Prosjektet kartla mikrobesamfunn på mikroplast fra to avløpsrenseanlegg og en elv, fulgte utviklingen av dem i laboratorie- og mikrofluidikkforsøk og testet hvordan de overlever i modeller av fordøyelsessystemet.
+
+Veterinærhøgskolen ved NMBU ledet prosjektet. Professor Razak Seidu deltok fra NTNU i Ålesund sammen med medlemmer av gruppen.
+
+- [PLASTPATH hos NMBU](https://www.nmbu.no/forskning/prosjekter/plastpath) (på engelsk)
+- [Prosjektet i NVA](https://nva.sikt.no/projects/2500620)

@@ -7,13 +7,14 @@ en:
   affiliation: Department of Ocean Operations and Civil Engineering
   faculty: Faculty of Engineering
   university: Norwegian University of Science and Technology
-  lab: Water and Environmental Engineering Laboratory
   contact: Contact
   contact_title: Professor
   license_text: Text on this site is licensed under
   license_url: https://creativecommons.org/licenses/by/4.0/
   all_projects: All projects
-  project_grants: Project grants
+  external_funding: External funding
+  partners: Partners
+  award: project no.
   publication_types: Publication types
   archived_copy: archived copy
   also_covered: "Also covered in:"
@@ -23,9 +24,6 @@ en:
     en: ""
     nb: in Norwegian
     nn: in Norwegian
-  news_sections:
-    coverage: Media coverage
-    reports: Reports
   links:
     ntnu: NTNU profile
     scholar: Google Scholar
@@ -66,13 +64,14 @@ nb:
   affiliation: Institutt for havromsoperasjoner og byggteknikk
   faculty: Fakultet for ingeniørvitenskap
   university: Norges teknisk-naturvitenskapelige universitet
-  lab: Laboratoriet for vann- og miljøteknikk
   contact: Kontakt
   contact_title: professor i vann- og miljøteknikk
   license_text: Teksten på nettstedet er lisensiert under
   license_url: https://creativecommons.org/licenses/by/4.0/deed.no
   all_projects: Alle prosjekter
-  project_grants: Prosjektbevilgninger
+  external_funding: Ekstern finansiering
+  partners: Partnere
+  award: prosjektnr.
   publication_types: Publikasjonstyper
   archived_copy: arkivert kopi
   also_covered: "Også omtalt i:"
@@ -82,9 +81,6 @@ nb:
     en: på engelsk
     nb: ""
     nn: ""
-  news_sections:
-    coverage: Medieomtale
-    reports: Rapporter
   links:
     ntnu: NTNU-profil
     scholar: Google Scholar
@@ -125,13 +121,14 @@ nn:
   affiliation: Institutt for havromsoperasjonar og byggteknikk
   faculty: Fakultet for ingeniørvitskap
   university: Noregs teknisk-naturvitskaplege universitet
-  lab: Laboratoriet for vass- og miljøteknikk
   contact: Kontakt
   contact_title: professor i vass- og miljøteknikk
   license_text: Teksten på nettstaden er lisensiert under
   license_url: https://creativecommons.org/licenses/by/4.0/deed.no
   all_projects: Alle prosjekt
-  project_grants: Prosjektløyvingar
+  external_funding: Ekstern finansiering
+  partners: Partnarar
+  award: prosjektnr.
   publication_types: Publikasjonstypar
   archived_copy: arkivert kopi
   also_covered: "Også omtalt i:"
@@ -141,9 +138,6 @@ nn:
     en: på engelsk
     nb: ""
     nn: ""
-  news_sections:
-    coverage: Medieomtale
-    reports: Rapportar
   links:
     ntnu: NTNU-profil
     scholar: Google Scholar

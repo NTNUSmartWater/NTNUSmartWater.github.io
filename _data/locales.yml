@@ -8,15 +8,12 @@ en:
   faculty: Faculty of Engineering
   university: Norwegian University of Science and Technology
   lab: Water and Environmental Engineering Laboratory
-  contact: Contact the group
-  themes: Research areas
-  team: Group members
-  full_team: Meet the group
   all_projects: All projects
   links:
     ntnu: NTNU profile
     scholar: Google Scholar
     orcid: ORCID
+    thesis: Master's thesis
   works:
     article: Articles
     doctoral: Doctoral theses
@@ -52,15 +49,12 @@ nb:
   faculty: Fakultet for ingeniørvitenskap
   university: Norges teknisk-naturvitenskapelige universitet
   lab: Laboratoriet for vann- og miljøteknikk
-  contact: Kontakt forskningsgruppen
-  themes: Forskningsområder
-  team: Gruppemedlemmer
-  full_team: Se alle gruppemedlemmer
   all_projects: Alle prosjekter
   links:
     ntnu: NTNU-profil
     scholar: Google Scholar
     orcid: ORCID
+    thesis: Masteroppgave
   works:
     article: Artikler
     doctoral: Doktoravhandlinger
@@ -82,7 +76,7 @@ nb:
     engineers: Ingeniører
     doctoral: Doktorgradsstipendiater
     doctoral_alumni: Tidligere doktorgradsstudenter
-    masters_alumni: Tidligere masterstudenter
+    masters_alumni: Uteksaminerte masterstudenter
     bachelors_alumni: Tidligere bachelorstudenter
     former_members: Tidligere medlemmer
 
@@ -96,15 +90,12 @@ nn:
   faculty: Fakultet for ingeniørvitskap
   university: Noregs teknisk-naturvitskaplege universitet
   lab: Laboratoriet for vass- og miljøteknikk
-  contact: Kontakt forskingsgruppa
-  themes: Forskingsområde
-  team: Gruppemedlemmer
-  full_team: Sjå alle gruppemedlemmer
   all_projects: Alle prosjekt
   links:
     ntnu: NTNU-profil
     scholar: Google Scholar
     orcid: ORCID
+    thesis: Masteroppgåve
   works:
     article: Artiklar
     doctoral: Doktoravhandlingar
@@ -126,6 +117,6 @@ nn:
     engineers: Ingeniørar
     doctoral: Doktorgradsstipendiatar
     doctoral_alumni: Tidlegare doktorgradsstudentar
-    masters_alumni: Tidlegare masterstudentar
+    masters_alumni: Uteksaminerte masterstudentar
     bachelors_alumni: Tidlegare bachelorstudentar
     former_members: Tidlegare medlemmer

@@ -14,11 +14,10 @@ members:
   - name: Razak Seidu
     initials: RS
     group: head
-    featured: true
     roles:
-      en: Professor and group head
-      nb: Professor og gruppeleder
-      nn: Professor og gruppeleiar
+      en: Professor
+      nb: Professor
+      nn: Professor
     bios:
       en: Researches water and wastewater treatment, smart water systems and health-risk modelling.
       nb: Forsker på vann- og avløpsrensing, smarte vannsystemer og modellering av helserisiko.
@@ -29,30 +28,31 @@ members:
   - name: Lam Van Nguyen
     initials: LN
     group: postdocs
-    featured: true
-    roles:
-      en: Postdoctoral fellow
-      nb: Postdoktor
-      nn: Postdoktor
     links:
       ntnu: https://www.ntnu.edu/employees/lam.v.nguyen
 
   - name: Joseph Kwarko-Kyei
     initials: JK
     group: doctoral
-    featured: true
-    roles:
-      en: PhD candidate
-      nb: Doktorgradsstipendiat
-      nn: Doktorgradsstipendiat
     links:
       ntnu: https://www.ntnu.edu/employees/joseph.kwarko-kyei
       orcid: https://orcid.org/0009-0006-6024-8229
 
+  - name: Themba Baloyi
+    initials: TB
+    group: doctoral
+    links:
+      ntnu: https://www.ntnu.no/ansatte/themba.baloyi
+
+  - name: Cristian Muñoz Mas
+    initials: CM
+    group: doctoral
+    links:
+      ntnu: https://www.ntnu.edu/employees/cristian.m.mas
+
   - name: Andreas Longva
     initials: AL
     group: engineers
-    featured: true
     roles:
       en: Staff engineer
       nb: Overingeniør
@@ -64,22 +64,32 @@ members:
     links:
       ntnu: https://www.ntnu.edu/employees/andreas.longva
 
+  - name: Fride Drønnen
+    initials: FD
+    group: masters_alumni
+    links:
+      thesis: https://nva.sikt.no/registration/0199c38a5087-d66fb150-f8cb-4921-9ae4-1dccb7efe176
+
+  - name: Robert Aass Osdal
+    initials: RO
+    group: masters_alumni
+    links:
+      thesis: https://nva.sikt.no/registration/0198ef0a5cda-76888fba-fee6-4d0a-967e-fe2a4d138479
+
+  - name: Russell Primeau
+    initials: RP
+    group: masters_alumni
+    links:
+      thesis: https://nva.sikt.no/registration/0198eef9fd88-f2cabf25-24ee-47f4-a986-a467e3323c04
+
   - name: Hoese Michel Tornyeviadzi
     initials: HT
     group: former_members
-    roles:
-      en: Former group member
-      nb: Tidligere gruppemedlem
-      nn: Tidlegare gruppemedlem
     links:
       scholar: https://scholar.google.com/citations?user=n4zzu2UAAAAJ&hl=en&inst=6717777939511026064
 
   - name: Fabrice Abunde Neba
     initials: FN
     group: former_members
-    roles:
-      en: Former group member
-      nb: Tidligere gruppemedlem
-      nn: Tidlegare gruppemedlem
     links:
       scholar: https://scholar.google.com/citations?user=lrMrHzgAAAAJ&hl=en&inst=6717777939511026064

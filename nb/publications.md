@@ -2,7 +2,7 @@
 title: "Publikasjoner"
 lang: nb
 permalink: /nb/publications/
-lead: "Et utvalg forskningspublikasjoner fra medlemmer i Smart Water Group."
+lead: "Utvalgte forskningspublikasjoner fra gruppens medlemmer."
 ---
 
 {% include publications.html %}

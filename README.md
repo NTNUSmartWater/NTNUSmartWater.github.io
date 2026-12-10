@@ -1,6 +1,6 @@
-# Smart Water Group
+# Smart Water Lab
 
-Source for the Smart Water Group website at NTNU in Ålesund. Jekyll builds static HTML for GitHub Pages using Markdown, Liquid and a local stylesheet.
+Source for the Smart Water Lab website at NTNU in Ålesund. Jekyll builds static HTML for GitHub Pages using Markdown, Liquid and a local stylesheet.
 
 ## Preview locally
 

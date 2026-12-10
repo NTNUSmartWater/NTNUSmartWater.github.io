@@ -10,7 +10,7 @@
           {% include thumbnail.html person=person %}
           <div>
             <h3>{{ person.name | escape }}</h3>
-            <p class="person-role">{{ person.roles[page.lang] | escape }}</p>
+            {% if person.roles[page.lang] %}<p class="person-role">{{ person.roles[page.lang] | escape }}</p>{% endif %}
             {% if person.bios[page.lang] %}<p>{{ person.bios[page.lang] | escape }}</p>{% endif %}
             {% if person.links %}
               <ul class="profile-links">

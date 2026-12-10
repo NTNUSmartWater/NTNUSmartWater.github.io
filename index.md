@@ -1,16 +1,15 @@
 ---
-title: "Smart Water Group"
+title: "Smart Water Lab"
 lang: en
 permalink: /
-lead: "We study how to monitor, treat and manage water in a changing environment. At NTNU in Ålesund, we combine laboratory and field measurements with engineering models and digital tools."
-layout: home
-topics:
-  - title: "Water quality"
-    description: "We measure and model water quality in drinking-water sources, distribution networks and wastewater systems."
-  - title: "Water and wastewater treatment"
-    description: "We evaluate treatment processes and study how to improve the operation of water and wastewater facilities."
-  - title: "Hydraulics and stormwater"
-    description: "We study how water moves through pipes and catchments and how infrastructure can handle changing flows."
-  - title: "Digital water systems"
-    description: "We use sensors, simulation and data analysis to help operators understand and manage water systems."
+description: "Research on water quality, treatment, hydraulics and digital water systems at NTNU in Ålesund."
 ---
+
+The smart water group at NTNU in Ålesund combines laboratory and field measurements with engineering models to improve how water is monitored, treated and managed.
+
+## Research areas
+
+- Water quality in drinking-water sources, distribution networks and wastewater systems.
+- Treatment processes for drinking water and wastewater.
+- Pipe hydraulics and stormwater management.
+- Sensors, simulation and data analysis for operating water systems.

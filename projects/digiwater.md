@@ -2,7 +2,7 @@
 title: DigiWater
 lang: en
 permalink: /projects/digiwater/
-project_order: 2
+project_order: 1
 period: 2023–2026
 summary: "NTNU and Ålesund municipality collaborated on monitoring and digital modelling at Brusdalsvatnet, a drinking-water source for Ålesund."
 funding:

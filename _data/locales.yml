@@ -37,6 +37,7 @@ en:
     ntnu: NTNU profile
     scholar: Google Scholar
     orcid: ORCID
+    nva: NVA profile
     thesis: Master's thesis
     doctoral_thesis: Doctoral thesis
   works:
@@ -103,6 +104,7 @@ nb:
     ntnu: NTNU-profil
     scholar: Google Scholar
     orcid: ORCID
+    nva: NVA-profil
     thesis: Masteroppgave
     doctoral_thesis: Doktoravhandling
   works:
@@ -169,6 +171,7 @@ nn:
     ntnu: NTNU-profil
     scholar: Google Scholar
     orcid: ORCID
+    nva: NVA-profil
     thesis: Masteroppgåve
     doctoral_thesis: Doktoravhandling
   works:

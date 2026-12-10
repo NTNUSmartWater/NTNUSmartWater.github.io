@@ -16,6 +16,8 @@ members:
       nn: Professor
     links:
       ntnu: https://www.ntnu.edu/employees/rase
+      orcid: https://orcid.org/0000-0002-3137-0915
+      nva: https://nva.sikt.no/research-profile/317817
 
   - name: Andreas Longva
     initials: AL
@@ -26,6 +28,7 @@ members:
       nn: Overingeniør
     links:
       ntnu: https://www.ntnu.edu/employees/andreas.longva
+      nva: https://nva.sikt.no/research-profile/810898
 
   - name: Kristian Fjørtoft
     initials: KF
@@ -36,12 +39,15 @@ members:
       nn: Universitetslektor
     links:
       ntnu: https://www.ntnu.edu/employees/krfj
+      nva: https://nva.sikt.no/research-profile/317407
 
   - name: Lam Van Nguyen
     initials: LN
     group: postdocs
     links:
       ntnu: https://www.ntnu.edu/employees/lam.v.nguyen
+      orcid: https://orcid.org/0000-0003-0475-1365
+      nva: https://nva.sikt.no/research-profile/1210368
 
   - name: Joseph Kwarko-Kyei
     initials: JK
@@ -49,24 +55,30 @@ members:
     links:
       ntnu: https://www.ntnu.edu/employees/joseph.kwarko-kyei
       orcid: https://orcid.org/0009-0006-6024-8229
+      nva: https://nva.sikt.no/research-profile/1516805
 
   - name: Themba Baloyi
     initials: TB
     group: doctoral
     links:
       ntnu: https://www.ntnu.no/ansatte/themba.baloyi
+      orcid: https://orcid.org/0000-0002-8861-7667
+      nva: https://nva.sikt.no/research-profile/1813689
 
   - name: Cristian Muñoz Mas
     initials: CM
     group: doctoral
     links:
       ntnu: https://www.ntnu.edu/employees/cristian.m.mas
+      orcid: https://orcid.org/0000-0002-0931-129X
+      nva: https://nva.sikt.no/research-profile/1824063
 
   - name: Hadi Mohammed
     initials: HM
     group: phd_graduates
     links:
       doctoral_thesis: https://nva.sikt.no/registration/0198cc53a3a6-90f7bcb6-3b78-46f2-a468-79a4639c2e46
+      nva: https://nva.sikt.no/research-profile/904531
       scholar: https://scholar.google.com/citations?user=0Ur6B6cAAAAJ&hl=en&inst=6717777939511026064
 
   - name: Hoese Michel Tornyeviadzi
@@ -74,6 +86,8 @@ members:
     group: phd_graduates
     links:
       doctoral_thesis: https://nva.sikt.no/registration/0198cc94b0e1-31b252c3-4e2d-45cd-b76e-3a6561eb3c25
+      orcid: https://orcid.org/0000-0002-1144-0859
+      nva: https://nva.sikt.no/research-profile/1179005
       scholar: https://scholar.google.com/citations?user=n4zzu2UAAAAJ&hl=en&inst=6717777939511026064
 
   - name: Fabrice Abunde Neba
@@ -81,6 +95,8 @@ members:
     group: phd_graduates
     links:
       doctoral_thesis: https://nva.sikt.no/registration/0198e6a3d8e8-a72703f8-5583-43a9-9d0a-e3e5b71ea744
+      orcid: https://orcid.org/0000-0002-3568-7274
+      nva: https://nva.sikt.no/research-profile/904469
       scholar: https://scholar.google.com/citations?user=lrMrHzgAAAAJ&hl=en&inst=6717777939511026064
 
   - name: Michelle Adu
@@ -124,12 +140,15 @@ members:
     group: masters_alumni
     links:
       thesis: https://nva.sikt.no/registration/0198ef0a5cda-76888fba-fee6-4d0a-967e-fe2a4d138479
+      nva: https://nva.sikt.no/research-profile/1049020
 
   - name: Russell Primeau
     initials: RP
     group: masters_alumni
     links:
       thesis: https://nva.sikt.no/registration/0198eef9fd88-f2cabf25-24ee-47f4-a986-a467e3323c04
+      orcid: https://orcid.org/0009-0003-7277-3504
+      nva: https://nva.sikt.no/research-profile/1771643
 
   - name: Simon Alexander Feet Völker
     initials: SV

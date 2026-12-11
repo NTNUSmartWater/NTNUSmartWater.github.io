@@ -7,6 +7,7 @@ period: 2021–2026
 summary: "An international partnership for inclusive education and research in water supply, sanitation and hygiene."
 funding:
   - funder: Norwegian Partnership Programme for Global Academic Cooperation (NORPART)
+    url: https://hkdir.no/en/project-examples/how-partnerships-and-student-mobility-help-with-reaching-the-sdg-for-sustainable-water-supply
 partners:
   - name: Addis Ababa University
     url: https://www.aau.edu.et/
@@ -14,6 +15,9 @@ partners:
   - name: École Nationale d'Ingénieurs Abderhamane Baba Touré (ENI-ABT)
     url: https://eni-abt.ml/
     note: Mali
+  - name: Kampala International University
+    url: https://kiu.ac.ug/
+    note: Uganda
   - name: Kwame Nkrumah University of Science and Technology
     url: https://www.knust.edu.gh/
     note: Ghana

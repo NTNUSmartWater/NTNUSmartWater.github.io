@@ -5,7 +5,8 @@ the Jekyll build) and writes web copies to assets/images/resources/:
 - NAME.jpg, at most 1600 px on the long side (the panorama banner: 2400 px)
 - NAME-small.jpg, at most 720 px, shown in the cards
 A photo can be cropped first: give the box as fractions of the width and height
-(left, top, right, bottom).
+(left, top, right, bottom). A full size given as (width, height) is exact: the photo is
+cropped from its centre to that shape, as for the link-preview image (1200 x 630).
 
 All metadata, including GPS location and camera details, is dropped. When the camera that
 took a photo is listed in CAMERAS, the photographer and the year the photo was taken are
@@ -15,8 +16,10 @@ the photographer's name alone. A photo from any other camera is exported without
 When you know who took a photo that the camera data cannot credit, give it in CREDITS.
 
 Usage, from the repository root (needs Pillow):
-    python tools/export_photos.py
+    python tools/export_photos.py            # every photo
+    python tools/export_photos.py NAME ...   # only these output names
 """
+import sys
 from pathlib import Path
 
 from PIL import Image, ImageOps
@@ -32,8 +35,11 @@ CAMERAS = {
 }
 
 # Source photo (relative to resource_content/) -> (output name, full-size edge, thumbnail edge or None[, crop box]).
+# A source can be listed more than once with " #" and a note after its path, for a second copy.
 PHOTOS = {
     "brusdalsvatnet/PXL_20240907_172618793.PANO.jpg": ("brusdalsvatnet-panorama", 2400, None),
+    # The og:image of every page, in _layouts/default.html.
+    "brusdalsvatnet/PXL_20240907_172618793.PANO.jpg #preview": ("brusdalsvatnet-preview", (1200, 630), None, (0.42, 0.0, 0.90, 1.0)),
     "profiler/Profiler_station.JPG": ("profiler-buoy", 1600, 720),
     "profiler/Profiler_YSI_EXO2.JPG": ("profiler-exo2-sonde", 1600, 720),
     "profiler/PXL_20250530_124719569.jpg": ("profiler-buoy-moored", 1600, 720),
@@ -73,8 +79,11 @@ def credit_for(image):
 
 
 def save(image, edge, path, credit):
-    copy = image.copy()
-    copy.thumbnail((edge, edge), Image.LANCZOS)
+    if isinstance(edge, tuple):
+        copy = ImageOps.fit(image, edge, Image.LANCZOS)
+    else:
+        copy = image.copy()
+        copy.thumbnail((edge, edge), Image.LANCZOS)
     options = {"quality": 80, "optimize": True, "progressive": True}
     if credit:
         exif = Image.Exif()
@@ -86,8 +95,14 @@ def save(image, edge, path, credit):
 
 def main():
     TARGET.mkdir(parents=True, exist_ok=True)
+    wanted = set(sys.argv[1:])
+    unknown = wanted - {entry[0] for entry in PHOTOS.values()}
+    if unknown:
+        sys.exit(f"No photo named {', '.join(sorted(unknown))}")
     for source, (name, full, small, *crop) in PHOTOS.items():
-        original = Image.open(SOURCE / source)
+        if wanted and name not in wanted:
+            continue
+        original = Image.open(SOURCE / source.split(" #")[0])
         credit = CREDITS.get(name) or credit_for(original)
         image = ImageOps.exif_transpose(original).convert("RGB")
         if crop:

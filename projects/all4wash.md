@@ -8,7 +8,7 @@ summary: "An international partnership for inclusive education and research in w
 funding:
   - funder: Norwegian Partnership Programme for Global Academic Cooperation (NORPART)
     award: "NORPART-2021/10027"
-    award_url: "https://espressoprojects.hkdir.no/?0&project=NORPART-2021/10027"
+    award_url: "https://espressoprojects.hkdir.no/?project=NORPART-2021/10027"
 partners:
   - name: Addis Ababa University
     url: https://www.aau.edu.et/

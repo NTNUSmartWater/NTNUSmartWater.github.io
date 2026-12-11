@@ -3,6 +3,8 @@ title: "Digitale verktøy og programvareutvikling"
 lang: nb
 permalink: /nb/resources/digital-tools/
 parent: resources
+# Cards are shown in alphabetical order of title.
+sort_blurbs: true
 blurbs:
   - title: "DigiH2O-Platform"
     url: "https://github.com/NTNUSmartWater/DigiH2O-Platform"

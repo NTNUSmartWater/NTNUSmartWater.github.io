@@ -14,7 +14,9 @@
     {% endfor %}
   </ul>
   {% for kind in kinds %}
-    {% assign entries = publications | where: "kind", kind | sort: "year" | reverse %}
+    {% assign kind_entries = publications | where: "kind", kind %}
+    {% include sort-publications.html entries=kind_entries %}
+    {% assign entries = sorted_publications %}
     {% if entries.size > 0 %}
     <section class="bibliography" id="{{ kind }}" aria-labelledby="heading-{{ kind }}">
       <h2 id="heading-{{ kind }}">{{ locale.works[kind] }}</h2>

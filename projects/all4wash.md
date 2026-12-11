@@ -3,26 +3,26 @@ title: ALL4WASH
 lang: en
 permalink: /projects/all4wash/
 project_order: 2
-period: 2021-2026
+period: 2021–2026
 summary: "An international partnership for inclusive education and research in water supply, sanitation and hygiene."
 funding:
   - funder: Norwegian Partnership Programme for Global Academic Cooperation (NORPART)
 partners:
-  - name: University of Venda
-    url: https://www.univen.ac.za/
-    note: South Africa
-  - name: Nelson Mandela African Institution of Science and Technology
-    url: https://nm-aist.ac.tz/
-    note: Tanzania
   - name: Addis Ababa University
     url: https://www.aau.edu.et/
     note: Ethiopia
-  - name: Kwame Nkrumah University of Science and Technology
-    url: https://www.knust.edu.gh/
-    note: Ghana
   - name: École Nationale d'Ingénieurs Abderhamane Baba Touré (ENI-ABT)
     url: https://eni-abt.ml/
     note: Mali
+  - name: Kwame Nkrumah University of Science and Technology
+    url: https://www.knust.edu.gh/
+    note: Ghana
+  - name: Nelson Mandela African Institution of Science and Technology
+    url: https://nm-aist.ac.tz/
+    note: Tanzania
+  - name: University of Venda
+    url: https://www.univen.ac.za/
+    note: South Africa
 news:
   - https://hkdir.no/en/project-examples/how-partnerships-and-student-mobility-help-with-reaching-the-sdg-for-sustainable-water-supply
 resources:

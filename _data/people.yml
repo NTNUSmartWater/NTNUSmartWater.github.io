@@ -19,17 +19,6 @@ members:
       orcid: https://orcid.org/0000-0002-3137-0915
       nva: https://nva.sikt.no/research-profile/317817
 
-  - name: Andreas Longva
-    initials: AL
-    group: faculty_staff
-    roles:
-      en: Staff engineer
-      nb: Overingeniør
-      nn: Overingeniør
-    links:
-      ntnu: https://www.ntnu.edu/employees/andreas.longva
-      nva: https://nva.sikt.no/research-profile/810898
-
   - name: Kristian Fjørtoft
     initials: KF
     group: faculty_staff
@@ -41,6 +30,17 @@ members:
       ntnu: https://www.ntnu.edu/employees/krfj
       nva: https://nva.sikt.no/research-profile/317407
 
+  - name: Andreas Longva
+    initials: AL
+    group: faculty_staff
+    roles:
+      en: Staff engineer
+      nb: Overingeniør
+      nn: Overingeniør
+    links:
+      ntnu: https://www.ntnu.edu/employees/andreas.longva
+      nva: https://nva.sikt.no/research-profile/810898
+
   - name: Lam Van Nguyen
     initials: LN
     group: postdocs
@@ -49,14 +49,6 @@ members:
       orcid: https://orcid.org/0000-0003-0475-1365
       nva: https://nva.sikt.no/research-profile/1210368
 
-  - name: Joseph Kwarko-Kyei
-    initials: JK
-    group: doctoral
-    links:
-      ntnu: https://www.ntnu.edu/employees/joseph.kwarko-kyei
-      orcid: https://orcid.org/0009-0006-6024-8229
-      nva: https://nva.sikt.no/research-profile/1516805
-
   - name: Themba Baloyi
     initials: TB
     group: doctoral
@@ -64,6 +56,14 @@ members:
       ntnu: https://www.ntnu.no/ansatte/themba.baloyi
       orcid: https://orcid.org/0000-0002-8861-7667
       nva: https://nva.sikt.no/research-profile/1813689
+
+  - name: Joseph Kwarko-Kyei
+    initials: JK
+    group: doctoral
+    links:
+      ntnu: https://www.ntnu.edu/employees/joseph.kwarko-kyei
+      orcid: https://orcid.org/0009-0006-6024-8229
+      nva: https://nva.sikt.no/research-profile/1516805
 
   - name: Cristian Muñoz Mas
     initials: CM
@@ -81,15 +81,6 @@ members:
       nva: https://nva.sikt.no/research-profile/904531
       scholar: https://scholar.google.com/citations?user=0Ur6B6cAAAAJ&hl=en&inst=6717777939511026064
 
-  - name: Hoese Michel Tornyeviadzi
-    initials: HT
-    group: phd_graduates
-    links:
-      doctoral_thesis: https://nva.sikt.no/registration/0198cc94b0e1-31b252c3-4e2d-45cd-b76e-3a6561eb3c25
-      orcid: https://orcid.org/0000-0002-1144-0859
-      nva: https://nva.sikt.no/research-profile/1179005
-      scholar: https://scholar.google.com/citations?user=n4zzu2UAAAAJ&hl=en&inst=6717777939511026064
-
   - name: Fabrice Abunde Neba
     initials: FN
     group: phd_graduates
@@ -98,6 +89,15 @@ members:
       orcid: https://orcid.org/0000-0002-3568-7274
       nva: https://nva.sikt.no/research-profile/904469
       scholar: https://scholar.google.com/citations?user=lrMrHzgAAAAJ&hl=en&inst=6717777939511026064
+
+  - name: Hoese Michel Tornyeviadzi
+    initials: HT
+    group: phd_graduates
+    links:
+      doctoral_thesis: https://nva.sikt.no/registration/0198cc94b0e1-31b252c3-4e2d-45cd-b76e-3a6561eb3c25
+      orcid: https://orcid.org/0000-0002-1144-0859
+      nva: https://nva.sikt.no/research-profile/1179005
+      scholar: https://scholar.google.com/citations?user=n4zzu2UAAAAJ&hl=en&inst=6717777939511026064
 
   - name: Michelle Adu
     initials: MA

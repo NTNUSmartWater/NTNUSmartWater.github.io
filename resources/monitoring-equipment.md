@@ -7,6 +7,8 @@ banner:
   file: brusdalsvatnet-panorama
   alt: "Panorama of Brusdalsvatnet on a calm day, with the wooded shore reflected in the water."
   credit: "Russell Primeau, 2024"
+# Fixed stations come before vehicles. In each group, the one that measures water quality
+# directly comes first. Keep the same order in every language.
 blurbs:
   - title: "Brusdalsvatnet profiler buoy"
     maker: "YSI"

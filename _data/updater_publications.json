@@ -5,6 +5,7 @@
     "url": "https://nva.sikt.no/registration/01a22333176b-81c9b590-4a4e-41de-a145-5f656593d199",
     "language": "en",
     "venue": "Science of the Total Environment",
+    "date": "2026-12-20",
     "year": 2026,
     "authors": [
       "Themba Baloyi",
@@ -18,6 +19,7 @@
     "url": "https://doi.org/10.3390/s26196175",
     "language": "en",
     "venue": "Sensors",
+    "date": "2026-09-29",
     "year": 2026,
     "authors": [
       "Russell Primeau",
@@ -33,6 +35,7 @@
     "url": "https://doi.org/10.1016/j.rineng.2026.113102",
     "language": "en",
     "venue": "Results in Engineering",
+    "date": "2026-09-19",
     "year": 2026,
     "authors": [
       "N. K. Bonso",
@@ -50,6 +53,7 @@
     "url": "https://doi.org/10.1109/access.2026.3710071",
     "language": "en",
     "venue": "IEEE Access",
+    "date": "2026-07-03",
     "year": 2026,
     "authors": [
       "Joseph Kwarko-Kyei",
@@ -63,6 +67,7 @@
     "url": "https://nva.sikt.no/registration/01a08f44e010-a0b231e3-0e24-462d-8099-cd17ce1c041f",
     "language": "en",
     "venue": "",
+    "date": "2026-06-01",
     "year": 2026,
     "authors": [
       "Andreas Longva"
@@ -74,6 +79,7 @@
     "url": "https://nva.sikt.no/registration/019a0abbae6a-2915dff2-1f4b-418c-9c92-ed1ec1e6dab2",
     "language": "en",
     "venue": "",
+    "date": "2025-06-06",
     "year": 2025,
     "authors": [
       "Michelle Adu"
@@ -85,6 +91,7 @@
     "url": "https://nva.sikt.no/registration/019b266fe490-c76e3b25-824c-4e34-ab8c-712769c9a441",
     "language": "en",
     "venue": "",
+    "date": "2025-06-06",
     "year": 2025,
     "authors": [
       "SImon Alexander Feet Völker"
@@ -96,69 +103,10 @@
     "url": "https://nva.sikt.no/registration/0199c38a5087-d66fb150-f8cb-4921-9ae4-1dccb7efe176",
     "language": "en",
     "venue": "",
+    "date": "2025-06-06",
     "year": 2025,
     "authors": [
       "Fride Drønnen"
-    ]
-  },
-  {
-    "kind": "masters",
-    "title": "Optimisation of Water Treatment Process using Machine Learning",
-    "url": "https://nva.sikt.no/registration/019ae30353ce-29d6840d-2388-4a4d-a143-dfc00421dd04",
-    "language": "en",
-    "venue": "",
-    "year": 2025,
-    "authors": [
-      "Nasser Berhanu Mohammed"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Working Towards Carbon Neutrality with Biogas from the Kongshaugen Wastewater Treatment Plant",
-    "url": "https://nva.sikt.no/registration/0198eef8879d-aeb818fc-c3c7-45f4-8298-6c2d080b0344",
-    "language": "en",
-    "venue": "",
-    "year": 2025,
-    "authors": [
-      "Lillian Ellefsen Valla",
-      "Petrine Ystebakk Sjåstad"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Ledningsfornyelse i Heltnevegen, Volda kommune",
-    "url": "https://nva.sikt.no/registration/0198eefe5991-788303a4-9299-4cfa-b4d1-721e7420a0e1",
-    "language": "nb",
-    "venue": "",
-    "year": 2025,
-    "authors": [
-      "Emil Berre",
-      "Jakob Myhra",
-      "Even Rudsengen"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "INVESTIGATION OF A POTENTIAL RECYCLING SYSTEM FOR GREYWATER",
-    "url": "https://nva.sikt.no/registration/0198ef043c01-c7a4d067-fe9d-4412-ac7a-fe0681115d26",
-    "language": "en",
-    "venue": "",
-    "year": 2025,
-    "authors": [
-      "Anne Marie Piao Grüner"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Hvordan utarbeide en VA-rammeplan som er retningsgivende for videre detaljprosjektering og som sikrer tilfredsstillende funksjonsevne og lave drifts- og vedlikeholdskostnader",
-    "url": "https://nva.sikt.no/registration/0198ef050f63-139ace39-de5e-493a-a177-a945f5f20592",
-    "language": "nb",
-    "venue": "",
-    "year": 2025,
-    "authors": [
-      "Angelina Pitora",
-      "Cecilie Nilsen",
-      "Anders Sætherbø"
     ]
   },
   {
@@ -167,6 +115,7 @@
     "url": "https://doi.org/10.1016/j.envres.2025.121319",
     "language": "en",
     "venue": "Environmental Research",
+    "date": "2025-06",
     "year": 2025,
     "authors": [
       "Hong Giang Hoang",
@@ -180,11 +129,93 @@
     ]
   },
   {
+    "kind": "masters",
+    "title": "Optimisation of Water Treatment Process using Machine Learning",
+    "url": "https://nva.sikt.no/registration/019ae30353ce-29d6840d-2388-4a4d-a143-dfc00421dd04",
+    "language": "en",
+    "venue": "",
+    "date": "2025-02-07",
+    "year": 2025,
+    "authors": [
+      "Nasser Berhanu Mohammed"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Working Towards Carbon Neutrality with Biogas from the Kongshaugen Wastewater Treatment Plant",
+    "url": "https://nva.sikt.no/registration/0198eef8879d-aeb818fc-c3c7-45f4-8298-6c2d080b0344",
+    "language": "en",
+    "venue": "",
+    "date": "2025",
+    "year": 2025,
+    "authors": [
+      "Lillian Ellefsen Valla",
+      "Petrine Ystebakk Sjåstad"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Ledningsfornyelse i Heltnevegen, Volda kommune",
+    "url": "https://nva.sikt.no/registration/0198eefe5991-788303a4-9299-4cfa-b4d1-721e7420a0e1",
+    "language": "nb",
+    "venue": "",
+    "date": "2025",
+    "year": 2025,
+    "authors": [
+      "Emil Berre",
+      "Jakob Myhra",
+      "Even Rudsengen"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "INVESTIGATION OF A POTENTIAL RECYCLING SYSTEM FOR GREYWATER",
+    "url": "https://nva.sikt.no/registration/0198ef043c01-c7a4d067-fe9d-4412-ac7a-fe0681115d26",
+    "language": "en",
+    "venue": "",
+    "date": "2025",
+    "year": 2025,
+    "authors": [
+      "Anne Marie Piao Grüner"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Hvordan utarbeide en VA-rammeplan som er retningsgivende for videre detaljprosjektering og som sikrer tilfredsstillende funksjonsevne og lave drifts- og vedlikeholdskostnader",
+    "url": "https://nva.sikt.no/registration/0198ef050f63-139ace39-de5e-493a-a177-a945f5f20592",
+    "language": "nb",
+    "venue": "",
+    "date": "2025",
+    "year": 2025,
+    "authors": [
+      "Angelina Pitora",
+      "Cecilie Nilsen",
+      "Anders Sætherbø"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Microbiological quality of drinking water from three flood-prone communities along the Odaw River in Accra, Ghana",
+    "url": "https://doi.org/10.2166/wcc.2024.668",
+    "language": "en",
+    "venue": "Journal of Water and Climate Change",
+    "date": "2024-11-11",
+    "year": 2024,
+    "authors": [
+      "Abigail Abena Baffoe",
+      "Razak Seidu",
+      "Serwaa Akoto Bawua",
+      "Julius Fobil",
+      "John Arko-Mensah"
+    ]
+  },
+  {
     "kind": "conference",
     "title": "Towards a Digital Twin for a Drinking Water Source in Norway",
     "url": "https://doi.org/10.1109/iciea61579.2024.10665254",
     "language": "en",
     "venue": "2024 IEEE 19th Conference on Industrial Electronics and Applications (ICIEA)",
+    "date": "2024-08-05",
     "year": 2024,
     "authors": [
       "Russell Burch Primeau",
@@ -193,46 +224,12 @@
     ]
   },
   {
-    "kind": "masters",
-    "title": "Towards Carbon Neutrality: Mitigating greenhouse gas emissions in a wastewater treatment plant in Kumasi, Ghana",
-    "url": "https://nva.sikt.no/registration/0198ef062267-d5c04341-7962-4c1a-8a89-aaa3208f2ceb",
-    "language": "en",
-    "venue": "",
-    "year": 2024,
-    "authors": [
-      "Rebecca Narvi"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Spatial heterogeneity of low flow hydrological alterations in response to climate and land use within the Upper Mississippi River basin",
-    "url": "https://doi.org/10.1016/j.jhydrol.2024.130872",
-    "language": "en",
-    "venue": "Journal of Hydrology",
-    "year": 2024,
-    "authors": [
-      "Hadi Mohammed",
-      "Amy T. Hansen"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Rehabiliteringsmetode for asbestledninger ved Slinningen, Hessa",
-    "url": "https://nva.sikt.no/registration/0198ef08952a-8af3a9e8-6374-4b2d-867c-804762f8277a",
-    "language": "nb",
-    "venue": "",
-    "year": 2024,
-    "authors": [
-      "Christian Asbjørnsen",
-      "Jonas Klingen"
-    ]
-  },
-  {
     "kind": "article",
     "title": "Node search space reduction for optimal placement of pressure sensors in water distribution networks for leakage detection",
     "url": "https://doi.org/10.1016/j.aej.2024.03.037",
     "language": "en",
     "venue": "Alexandria Engineering Journal",
+    "date": "2024-05",
     "year": 2024,
     "authors": [
       "Hoese Michel Tornyeviadzi",
@@ -242,11 +239,65 @@
     ]
   },
   {
+    "kind": "article",
+    "title": "A Novel Method for Anomaly Detection and Signal Calibration in Water Quality Monitoring of an Urban Water Supply System",
+    "url": "https://doi.org/10.3390/w16091238",
+    "language": "en",
+    "venue": "Water",
+    "date": "2024-04-26",
+    "year": 2024,
+    "authors": [
+      "Jincheng Liu",
+      "Di Wu",
+      "Hadi Mohammed",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Spatial heterogeneity of low flow hydrological alterations in response to climate and land use within the Upper Mississippi River basin",
+    "url": "https://doi.org/10.1016/j.jhydrol.2024.130872",
+    "language": "en",
+    "venue": "Journal of Hydrology",
+    "date": "2024-03",
+    "year": 2024,
+    "authors": [
+      "Hadi Mohammed",
+      "Amy T. Hansen"
+    ]
+  },
+  {
+    "kind": "masters",
+    "title": "Towards Carbon Neutrality: Mitigating greenhouse gas emissions in a wastewater treatment plant in Kumasi, Ghana",
+    "url": "https://nva.sikt.no/registration/0198ef062267-d5c04341-7962-4c1a-8a89-aaa3208f2ceb",
+    "language": "en",
+    "venue": "",
+    "date": "2024",
+    "year": 2024,
+    "authors": [
+      "Rebecca Narvi"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Rehabiliteringsmetode for asbestledninger ved Slinningen, Hessa",
+    "url": "https://nva.sikt.no/registration/0198ef08952a-8af3a9e8-6374-4b2d-867c-804762f8277a",
+    "language": "nb",
+    "venue": "",
+    "date": "2024",
+    "year": 2024,
+    "authors": [
+      "Christian Asbjørnsen",
+      "Jonas Klingen"
+    ]
+  },
+  {
     "kind": "bachelors",
     "title": "Mot en digital tvilling for overvåkning av forurensninger i Brusdalsvatnet",
     "url": "https://nva.sikt.no/registration/0198eef949c7-afa384d5-5b8a-49b5-b484-7ec898859512",
     "language": "nb",
     "venue": "",
+    "date": "2024",
     "year": 2024,
     "authors": [
       "Asvar Olsen",
@@ -260,24 +311,10 @@
     "url": "https://nva.sikt.no/registration/0198ef0a5cda-76888fba-fee6-4d0a-967e-fe2a4d138479",
     "language": "en",
     "venue": "",
+    "date": "2024",
     "year": 2024,
     "authors": [
       "Robert Aass Osdal"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Microbiological quality of drinking water from three flood-prone communities along the Odaw River in Accra, Ghana",
-    "url": "https://doi.org/10.2166/wcc.2024.668",
-    "language": "en",
-    "venue": "Journal of Water and Climate Change",
-    "year": 2024,
-    "authors": [
-      "Abigail Abena Baffoe",
-      "Razak Seidu",
-      "Serwaa Akoto Bawua",
-      "Julius Fobil",
-      "John Arko-Mensah"
     ]
   },
   {
@@ -286,6 +323,7 @@
     "url": "https://nva.sikt.no/registration/0198cc55af5e-d99095cb-0443-498e-8f91-5411e1752b87",
     "language": "en",
     "venue": "",
+    "date": "2024",
     "year": 2024,
     "authors": [
       "Lam Nguyen Van"
@@ -297,6 +335,7 @@
     "url": "https://nva.sikt.no/registration/0198eef9fd88-f2cabf25-24ee-47f4-a986-a467e3323c04",
     "language": "en",
     "venue": "",
+    "date": "2024",
     "year": 2024,
     "authors": [
       "Russell Burch Primeau"
@@ -308,6 +347,7 @@
     "url": "https://nva.sikt.no/registration/0198eef94fb4-191053ac-85e4-48b7-ac01-f32b8cc3bbe9",
     "language": "nb",
     "venue": "",
+    "date": "2024",
     "year": 2024,
     "authors": [
       "Mathusan Selladurai"
@@ -319,6 +359,7 @@
     "url": "https://nva.sikt.no/registration/0198cc94b0e1-31b252c3-4e2d-45cd-b76e-3a6561eb3c25",
     "language": "en",
     "venue": "",
+    "date": "2024",
     "year": 2024,
     "authors": [
       "Hoese Michel Tornyeviadzi"
@@ -330,6 +371,7 @@
     "url": "https://nva.sikt.no/registration/0198eefa9934-aa952b39-a163-467e-b339-1a4d40d78f20",
     "language": "nb",
     "venue": "",
+    "date": "2024",
     "year": 2024,
     "authors": [
       "Mathilde Sofie Kjellsbøl Hole",
@@ -339,24 +381,11 @@
   },
   {
     "kind": "article",
-    "title": "A Novel Method for Anomaly Detection and Signal Calibration in Water Quality Monitoring of an Urban Water Supply System",
-    "url": "https://doi.org/10.3390/w16091238",
-    "language": "en",
-    "venue": "Water",
-    "year": 2024,
-    "authors": [
-      "Jincheng Liu",
-      "Di Wu",
-      "Hadi Mohammed",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "article",
     "title": "Utilization of Augmented Reality Technique for Sewer Condition Visualization",
     "url": "https://doi.org/10.3390/w15244232",
     "language": "en",
     "venue": "Water",
+    "date": "2023-12-08",
     "year": 2023,
     "authors": [
       "Lam Nguyen Van",
@@ -370,158 +399,12 @@
     "url": "https://doi.org/10.1016/j.mlwa.2023.100501",
     "language": "en",
     "venue": "Machine Learning with Applications",
+    "date": "2023-12",
     "year": 2023,
     "authors": [
       "Hoese Michel Tornyeviadzi",
       "Hadi Mohammed",
       "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Seafloor depth mapping of central Vietnam's sea area and its surrounding using gravity anomaly data and gravity geological method",
-    "url": "https://doi.org/10.1016/j.asr.2023.04.033",
-    "language": "en",
-    "venue": "Advances in Space Research",
-    "year": 2023,
-    "authors": [
-      "Sang Nguyen Van",
-      "Long Khuong Van",
-      "Dung Tran Tuan",
-      "Lam Nguyen Van",
-      "Bui Cong Que",
-      "Do Van Mong",
-      "Bui Dang Quang",
-      "Ole Baltazar Andersen",
-      "Rene Forsberg",
-      "Dieu Tien Bui"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Robust night flow analysis in water distribution networks: A BiLSTM deep autoencoder approach",
-    "url": "https://doi.org/10.1016/j.aei.2023.102135",
-    "language": "en",
-    "venue": "Advanced Engineering Informatics",
-    "year": 2023,
-    "authors": [
-      "Hoese Michel Tornyeviadzi",
-      "Hadi Mohammed",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Prosjektering og dimensjonering av pumpestasjon med undervanns pumpeledning",
-    "url": "https://nva.sikt.no/registration/0198ef07a0a6-6433cd32-85f5-49c6-adf8-c9e93c68c9ee",
-    "language": "nb",
-    "venue": "",
-    "year": 2023,
-    "authors": [
-      "Nahor Natnael Eyasu",
-      "Inger Elisabeth Wolstad",
-      "Anette Olin Ødegård"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Predicting sewer structural condition using hybrid machine learning algorithms",
-    "url": "https://doi.org/10.1080/1573062x.2023.2217430",
-    "language": "en",
-    "venue": "Urban Water Journal",
-    "year": 2023,
-    "authors": [
-      "Lam Nguyen Van",
-      "Seidu Razak"
-    ]
-  },
-  {
-    "kind": "masters",
-    "title": "Optimizing Coagulation in Wastewater Treatment: An Application of LSTM Machine Learning and Sensor Adjustments at Åse WWTP in Ålesund",
-    "url": "https://nva.sikt.no/registration/0198eef9297b-c5ce172c-f990-4646-9d90-422e0d10dbb5",
-    "language": "en",
-    "venue": "",
-    "year": 2023,
-    "authors": [
-      "Justin Chen"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Machine learning approaches for predicting microplastic pollution in peatland areas",
-    "url": "https://doi.org/10.1016/j.marpolbul.2023.115417",
-    "language": "en",
-    "venue": "Marine Pollution Bulletin",
-    "year": 2023,
-    "authors": [
-      "Huu-Tuan Tran",
-      "Hadi Mohammed",
-      "Thi Thu Hang Nguyen",
-      "Hong Giang Hoang",
-      "Minh-Ky Nguyen",
-      "Khoi Nghia Nguyen",
-      "Dai-Viet N. Vo"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Leakage detection in water distribution networks via 1D CNN deep autoencoder for multivariate SCADA data",
-    "url": "https://doi.org/10.1016/j.engappai.2023.106062",
-    "language": "en",
-    "venue": "Engineering Applications of Artificial Intelligence",
-    "year": 2023,
-    "authors": [
-      "Hoese Michel Tornyeviadzi",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Kartlegging av forurensning og rensegrad ved Aspøya renseanlegg",
-    "url": "https://nva.sikt.no/registration/0198eefe4c29-784becdc-13ee-402a-bf14-dc8d0850df17",
-    "language": "nb",
-    "venue": "",
-    "year": 2023,
-    "authors": [
-      "Andreas Stensås",
-      "Fride Drønnen",
-      "Simon F. Völker"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "KILDEOPPSØKING AV FREMMEDVANN PÅ GYSSETAND",
-    "url": "https://nva.sikt.no/registration/0198ef07baa4-b22e8b78-4e4c-4307-9975-f161977a4134",
-    "language": "nb",
-    "venue": "",
-    "year": 2023,
-    "authors": [
-      "Hamed Asefi",
-      "Bilal Shengeb Nesraldin"
-    ]
-  },
-  {
-    "kind": "masters",
-    "title": "Geo-romlig analyse av overvannsavrenning fra en motorvei i nedbørsfeltet til Brusdalsvatnet i Ålesund",
-    "url": "https://nva.sikt.no/registration/019913dca178-691ac660-3ed2-4968-a89f-f60cb356106f",
-    "language": "en",
-    "venue": "",
-    "year": 2023,
-    "authors": [
-      "Luis Baldeon Franco"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Forprosjekt for infrastruktur ved Breen hyttefelt",
-    "url": "https://nva.sikt.no/registration/0198eefc6ba6-5795c112-65e1-45d7-a292-3e19062b31e6",
-    "language": "nb",
-    "venue": "",
-    "year": 2023,
-    "authors": [
-      "Emil Olsen Rotset",
-      "Felicia Nalbant Nordpoll",
-      "Grete Høiem Mathiassen"
     ]
   },
   {
@@ -530,6 +413,7 @@
     "url": "https://doi.org/10.1016/j.scitotenv.2023.166649",
     "language": "en",
     "venue": "Science of The Total Environment",
+    "date": "2023-12",
     "year": 2023,
     "authors": [
       "Van-Giang Le",
@@ -547,11 +431,170 @@
     ]
   },
   {
+    "kind": "article",
+    "title": "Robust night flow analysis in water distribution networks: A BiLSTM deep autoencoder approach",
+    "url": "https://doi.org/10.1016/j.aei.2023.102135",
+    "language": "en",
+    "venue": "Advanced Engineering Informatics",
+    "date": "2023-10",
+    "year": 2023,
+    "authors": [
+      "Hoese Michel Tornyeviadzi",
+      "Hadi Mohammed",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Seafloor depth mapping of central Vietnam's sea area and its surrounding using gravity anomaly data and gravity geological method",
+    "url": "https://doi.org/10.1016/j.asr.2023.04.033",
+    "language": "en",
+    "venue": "Advances in Space Research",
+    "date": "2023-09",
+    "year": 2023,
+    "authors": [
+      "Sang Nguyen Van",
+      "Long Khuong Van",
+      "Dung Tran Tuan",
+      "Lam Nguyen Van",
+      "Bui Cong Que",
+      "Do Van Mong",
+      "Bui Dang Quang",
+      "Ole Baltazar Andersen",
+      "Rene Forsberg",
+      "Dieu Tien Bui"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Machine learning approaches for predicting microplastic pollution in peatland areas",
+    "url": "https://doi.org/10.1016/j.marpolbul.2023.115417",
+    "language": "en",
+    "venue": "Marine Pollution Bulletin",
+    "date": "2023-09",
+    "year": 2023,
+    "authors": [
+      "Huu-Tuan Tran",
+      "Hadi Mohammed",
+      "Thi Thu Hang Nguyen",
+      "Hong Giang Hoang",
+      "Minh-Ky Nguyen",
+      "Khoi Nghia Nguyen",
+      "Dai-Viet N. Vo"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Leakage detection in water distribution networks via 1D CNN deep autoencoder for multivariate SCADA data",
+    "url": "https://doi.org/10.1016/j.engappai.2023.106062",
+    "language": "en",
+    "venue": "Engineering Applications of Artificial Intelligence",
+    "date": "2023-06",
+    "year": 2023,
+    "authors": [
+      "Hoese Michel Tornyeviadzi",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Predicting sewer structural condition using hybrid machine learning algorithms",
+    "url": "https://doi.org/10.1080/1573062x.2023.2217430",
+    "language": "en",
+    "venue": "Urban Water Journal",
+    "date": "2023-05-30",
+    "year": 2023,
+    "authors": [
+      "Lam Nguyen Van",
+      "Seidu Razak"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Prosjektering og dimensjonering av pumpestasjon med undervanns pumpeledning",
+    "url": "https://nva.sikt.no/registration/0198ef07a0a6-6433cd32-85f5-49c6-adf8-c9e93c68c9ee",
+    "language": "nb",
+    "venue": "",
+    "date": "2023",
+    "year": 2023,
+    "authors": [
+      "Nahor Natnael Eyasu",
+      "Inger Elisabeth Wolstad",
+      "Anette Olin Ødegård"
+    ]
+  },
+  {
+    "kind": "masters",
+    "title": "Optimizing Coagulation in Wastewater Treatment: An Application of LSTM Machine Learning and Sensor Adjustments at Åse WWTP in Ålesund",
+    "url": "https://nva.sikt.no/registration/0198eef9297b-c5ce172c-f990-4646-9d90-422e0d10dbb5",
+    "language": "en",
+    "venue": "",
+    "date": "2023",
+    "year": 2023,
+    "authors": [
+      "Justin Chen"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Kartlegging av forurensning og rensegrad ved Aspøya renseanlegg",
+    "url": "https://nva.sikt.no/registration/0198eefe4c29-784becdc-13ee-402a-bf14-dc8d0850df17",
+    "language": "nb",
+    "venue": "",
+    "date": "2023",
+    "year": 2023,
+    "authors": [
+      "Andreas Stensås",
+      "Fride Drønnen",
+      "Simon F. Völker"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "KILDEOPPSØKING AV FREMMEDVANN PÅ GYSSETAND",
+    "url": "https://nva.sikt.no/registration/0198ef07baa4-b22e8b78-4e4c-4307-9975-f161977a4134",
+    "language": "nb",
+    "venue": "",
+    "date": "2023",
+    "year": 2023,
+    "authors": [
+      "Hamed Asefi",
+      "Bilal Shengeb Nesraldin"
+    ]
+  },
+  {
+    "kind": "masters",
+    "title": "Geo-romlig analyse av overvannsavrenning fra en motorvei i nedbørsfeltet til Brusdalsvatnet i Ålesund",
+    "url": "https://nva.sikt.no/registration/019913dca178-691ac660-3ed2-4968-a89f-f60cb356106f",
+    "language": "en",
+    "venue": "",
+    "date": "2023",
+    "year": 2023,
+    "authors": [
+      "Luis Baldeon Franco"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Forprosjekt for infrastruktur ved Breen hyttefelt",
+    "url": "https://nva.sikt.no/registration/0198eefc6ba6-5795c112-65e1-45d7-a292-3e19062b31e6",
+    "language": "nb",
+    "venue": "",
+    "date": "2023",
+    "year": 2023,
+    "authors": [
+      "Emil Olsen Rotset",
+      "Felicia Nalbant Nordpoll",
+      "Grete Høiem Mathiassen"
+    ]
+  },
+  {
     "kind": "chapter",
     "title": "A Comparative Flood Susceptibility Assessment in a Norwegian Coastal City Using Feature Selection Methods and Machine Learning Algorithms",
     "url": "https://doi.org/10.1007/978-3-031-17808-5_36",
     "language": "en",
     "venue": "Environmental Science and Engineering",
+    "date": "2023",
     "year": 2023,
     "authors": [
       "Lam Nguyen Van",
@@ -561,30 +604,15 @@
   },
   {
     "kind": "article",
-    "title": "Scattering of kinks in noncanonical sine-Gordon Model",
-    "url": "https://doi.org/10.55730/1300-0101.2690",
-    "language": "en",
-    "venue": "Turkish Journal of Physics",
-    "year": 2022,
-    "authors": [
-      "Ishmael Takyi",
-      "Benedict Barnes",
-      "Hoese Michel Tornyeviadzi",
-      "Joseph Ackora-Prah"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Predicting Discharges in Sewer Pipes Using an Integrated Long Short-Term Memory and Entropy A-TOPSIS Modeling Framework",
-    "url": "https://doi.org/10.3390/w14030300",
+    "title": "Application of Regression-Based Machine Learning Algorithms in Sewer Condition Assessment for Ålesund City, Norway",
+    "url": "https://doi.org/10.3390/w14243993",
     "language": "en",
     "venue": "Water",
+    "date": "2022-12-07",
     "year": 2022,
     "authors": [
       "Lam Nguyen Van",
-      "Hoese Michel Tornyeviadzi",
-      "Dieu Tien Bui",
-      "Razak Seidu"
+      "Seidu Razak"
     ]
   },
   {
@@ -593,6 +621,7 @@
     "url": "https://doi.org/10.1016/j.chemosphere.2022.136455",
     "language": "en",
     "venue": "Chemosphere",
+    "date": "2022-12",
     "year": 2022,
     "authors": [
       "Minh Ky Nguyen",
@@ -606,16 +635,17 @@
     ]
   },
   {
-    "kind": "bachelors",
-    "title": "Freebac som desinfeksjonskjemikalie",
-    "url": "https://nva.sikt.no/registration/0198ef038b24-ed4dd0a1-4edb-49be-a4d8-9e096b55b559",
-    "language": "nb",
-    "venue": "",
+    "kind": "article",
+    "title": "Dynamic segment criticality analysis: A precursor to scheduling of maintenance routines in water distribution networks",
+    "url": "https://doi.org/10.1016/j.aej.2022.03.012",
+    "language": "en",
+    "venue": "Alexandria Engineering Journal",
+    "date": "2022-12",
     "year": 2022,
     "authors": [
-      "Torje Skutvik",
-      "Håvard Strand",
-      "Astrid Kolsrud"
+      "Hoese Michel Tornyeviadzi",
+      "Hadi Mohammed",
+      "Razak Seidu"
     ]
   },
   {
@@ -624,6 +654,7 @@
     "url": "https://doi.org/10.1016/j.jhydrol.2022.127675",
     "language": "en",
     "venue": "Journal of Hydrology",
+    "date": "2022-06",
     "year": 2022,
     "authors": [
       "Hadi Mohammed",
@@ -633,15 +664,46 @@
   },
   {
     "kind": "article",
-    "title": "Dynamic segment criticality analysis: A precursor to scheduling of maintenance routines in water distribution networks",
-    "url": "https://doi.org/10.1016/j.aej.2022.03.012",
+    "title": "Predicting Discharges in Sewer Pipes Using an Integrated Long Short-Term Memory and Entropy A-TOPSIS Modeling Framework",
+    "url": "https://doi.org/10.3390/w14030300",
     "language": "en",
-    "venue": "Alexandria Engineering Journal",
+    "venue": "Water",
+    "date": "2022-01-19",
     "year": 2022,
     "authors": [
+      "Lam Nguyen Van",
       "Hoese Michel Tornyeviadzi",
-      "Hadi Mohammed",
+      "Dieu Tien Bui",
       "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Scattering of kinks in noncanonical sine-Gordon Model",
+    "url": "https://doi.org/10.55730/1300-0101.2690",
+    "language": "en",
+    "venue": "Turkish Journal of Physics",
+    "date": "2022-01-01",
+    "year": 2022,
+    "authors": [
+      "Ishmael Takyi",
+      "Benedict Barnes",
+      "Hoese Michel Tornyeviadzi",
+      "Joseph Ackora-Prah"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Freebac som desinfeksjonskjemikalie",
+    "url": "https://nva.sikt.no/registration/0198ef038b24-ed4dd0a1-4edb-49be-a4d8-9e096b55b559",
+    "language": "nb",
+    "venue": "",
+    "date": "2022",
+    "year": 2022,
+    "authors": [
+      "Torje Skutvik",
+      "Håvard Strand",
+      "Astrid Kolsrud"
     ]
   },
   {
@@ -650,6 +712,7 @@
     "url": "https://nva.sikt.no/registration/0198cc8c9f09-a45487fc-9e6f-4765-9f73-bfb9e6088712",
     "language": "en",
     "venue": "",
+    "date": "2022",
     "year": 2022,
     "authors": [
       "Di Wu"
@@ -661,6 +724,7 @@
     "url": "https://doi.org/10.1109/access.2022.3222823",
     "language": "en",
     "venue": "IEEE Access",
+    "date": "2022",
     "year": 2022,
     "authors": [
       "Lam Van Nguyen",
@@ -670,26 +734,17 @@
   },
   {
     "kind": "article",
-    "title": "Application of Regression-Based Machine Learning Algorithms in Sewer Condition Assessment for Ålesund City, Norway",
-    "url": "https://doi.org/10.3390/w14243993",
+    "title": "Nodal vulnerability assessment of water distribution networks: An integrated Fuzzy AHP-TOPSIS approach",
+    "url": "https://doi.org/10.1016/j.ijcip.2021.100434",
     "language": "en",
-    "venue": "Water",
-    "year": 2022,
-    "authors": [
-      "Lam Nguyen Van",
-      "Seidu Razak"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Detaljprosjektering av VA-anlegg for Vegsundrabben",
-    "url": "https://nva.sikt.no/registration/0198ef000bd1-2f4637fa-350c-49c3-b3be-24c75494c611",
-    "language": "nb",
-    "venue": "",
+    "venue": "International Journal of Critical Infrastructure Protection",
+    "date": "2021-09",
     "year": 2021,
     "authors": [
-      "Stephan R. Solnes",
-      "Veronica Rafteseth"
+      "Hoese Michel Tornyeviadzi",
+      "Fabrice Abunde Neba",
+      "Hadi Mohammed",
+      "Razak Seidu"
     ]
   },
   {
@@ -698,6 +753,7 @@
     "url": "https://doi.org/10.1007/s42452-021-04771-6",
     "language": "en",
     "venue": "SN Applied Sciences",
+    "date": "2021-08-26",
     "year": 2021,
     "authors": [
       "Peter P. Bamaalabong",
@@ -709,35 +765,11 @@
   },
   {
     "kind": "article",
-    "title": "Nodal vulnerability assessment of water distribution networks: An integrated Fuzzy AHP-TOPSIS approach",
-    "url": "https://doi.org/10.1016/j.ijcip.2021.100434",
-    "language": "en",
-    "venue": "International Journal of Critical Infrastructure Protection",
-    "year": 2021,
-    "authors": [
-      "Hoese Michel Tornyeviadzi",
-      "Fabrice Abunde Neba",
-      "Hadi Mohammed",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Mulighetsstudie for avløpshåndtering i Velsvika, Volda kommune",
-    "url": "https://nva.sikt.no/registration/0198ef045cf3-c84027b1-a505-4ad8-b193-31242ed5adf0",
-    "language": "nb",
-    "venue": "",
-    "year": 2021,
-    "authors": [
-      "Fkadu Araya Teklemariam"
-    ]
-  },
-  {
-    "kind": "article",
     "title": "Modelling the performance potential of forced and natural-draft biomass cookstoves using a hybrid Entropy-TOPSIS approach",
     "url": "https://doi.org/10.1016/j.biombioe.2021.106106",
     "language": "en",
     "venue": "Biomass and Bioenergy",
+    "date": "2021-07",
     "year": 2021,
     "authors": [
       "Gloria Boafo-Mensah",
@@ -749,11 +781,25 @@
     ]
   },
   {
+    "kind": "bachelors",
+    "title": "Detaljprosjektering av VA-anlegg for Vegsundrabben",
+    "url": "https://nva.sikt.no/registration/0198ef000bd1-2f4637fa-350c-49c3-b3be-24c75494c611",
+    "language": "nb",
+    "venue": "",
+    "date": "2021-05-01",
+    "year": 2021,
+    "authors": [
+      "Stephan R. Solnes",
+      "Veronica Rafteseth"
+    ]
+  },
+  {
     "kind": "article",
     "title": "Modelling the impact of weather parameters on the microbial quality of water in distribution systems",
     "url": "https://doi.org/10.1016/j.jenvman.2021.111997",
     "language": "en",
     "venue": "Journal of Environmental Management",
+    "date": "2021-04",
     "year": 2021,
     "authors": [
       "Hadi Mohammed",
@@ -767,6 +813,7 @@
     "url": "https://doi.org/10.2166/wpt.2021.002",
     "language": "en",
     "venue": "Water Practice and Technology",
+    "date": "2021-01-20",
     "year": 2021,
     "authors": [
       "Hadi Mohammed",
@@ -776,10 +823,23 @@
   },
   {
     "kind": "bachelors",
+    "title": "Mulighetsstudie for avløpshåndtering i Velsvika, Volda kommune",
+    "url": "https://nva.sikt.no/registration/0198ef045cf3-c84027b1-a505-4ad8-b193-31242ed5adf0",
+    "language": "nb",
+    "venue": "",
+    "date": "2021",
+    "year": 2021,
+    "authors": [
+      "Fkadu Araya Teklemariam"
+    ]
+  },
+  {
+    "kind": "bachelors",
     "title": "Lekkasjereduserende tiltak i ledningsnettet i Ålesund kommune",
     "url": "https://nva.sikt.no/registration/0198eeffefb2-2be6b44f-27b4-44fc-bdb7-ae78ac9858d5",
     "language": "nb",
     "venue": "",
+    "date": "2021",
     "year": 2021,
     "authors": [
       "Digge Tesfamhret Kibreab"
@@ -791,6 +851,7 @@
     "url": "https://doi.org/10.1007/978-3-030-60269-7_5",
     "language": "en",
     "venue": "Lecture Notes in Civil Engineering",
+    "date": "2021",
     "year": 2021,
     "authors": [
       "Lam Nguyen Van",
@@ -804,6 +865,7 @@
     "url": "https://nva.sikt.no/registration/0198ef08e4c4-c435c78a-3798-4f50-889e-c7ee4d4de038",
     "language": "nb",
     "venue": "",
+    "date": "2021",
     "year": 2021,
     "authors": [
       "Andrianantenaina Herinjandry Rasamizafimanantsoa",
@@ -817,6 +879,7 @@
     "url": "https://nva.sikt.no/registration/0198ef0741a3-5c6127ad-548c-4588-aec4-0db287c73fdd",
     "language": "nb",
     "venue": "",
+    "date": "2021",
     "year": 2021,
     "authors": [
       "Lars Marius Mikalsen",
@@ -829,6 +892,7 @@
     "url": "https://nva.sikt.no/registration/0198eefb76c6-7f36e2d0-753e-4cf6-8bb1-fd3a3823ff70",
     "language": "nb",
     "venue": "",
+    "date": "2021",
     "year": 2021,
     "authors": [
       "Kimiya Mo",
@@ -841,6 +905,7 @@
     "url": "https://doi.org/10.1016/j.ress.2021.108217",
     "language": "en",
     "venue": "Reliability Engineering & System Safety",
+    "date": "2021",
     "year": 2021,
     "authors": [
       "Hoese Michel Tornyeviadzi",
@@ -851,174 +916,11 @@
   },
   {
     "kind": "article",
-    "title": "Smart data driven quality prediction for urban water source management",
-    "url": "https://doi.org/10.1016/j.future.2020.02.022",
-    "language": "en",
-    "venue": "Future Generation Computer Systems",
-    "year": 2020,
-    "authors": [
-      "Di Wu",
-      "Hao Wang",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Simplex Lattice Strength Optimization of Lime-micro Silica Stabilized Coir Fiber-reinforced Soil",
-    "url": "https://doi.org/10.1080/15440478.2020.1807445",
-    "language": "en",
-    "venue": "Journal of Natural Fibers",
-    "year": 2020,
-    "authors": [
-      "Endene Emmanuel",
-      "Nicholas Fogne Appiah",
-      "Prince Agyemang",
-      "Fabrice Abunde Neba",
-      "Yong Sebastian Nyam",
-      "Galvin Ndip",
-      "David Ndam"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Self-optimizing attainable regions of the anaerobic treatment process: Modelling performance targets under kinetic uncertainty",
-    "url": "https://doi.org/10.1016/j.watres.2019.115377",
-    "language": "en",
-    "venue": "Water Research",
-    "year": 2020,
-    "authors": [
-      "Fabrice Abunde Neba",
-      "Hoese Michel Tornyeviadzi",
-      "Stein Wold Østerhus",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Prosjektering av stolpebygg til landbruksformål, vurderinger av ulike konstruksjonsløsninger og oppretting av saksdokumenter til søknad om byggetillatelse",
-    "url": "https://nva.sikt.no/registration/0198ef0470b8-c4ac373f-43c4-43eb-bd55-2f88cae1ce2b",
-    "language": "",
-    "venue": "",
-    "year": 2020,
-    "authors": [
-      "Anders Christian Sæther Magnusson"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Overvannshåndtering fra veianlegg",
-    "url": "https://nva.sikt.no/registration/0198eef7ba1f-3b906752-af9c-4431-8650-1b82a9ba0186",
-    "language": "",
-    "venue": "",
-    "year": 2020,
-    "authors": [
-      "Glenn Ove Stranden",
-      "Nasser Berhanu Mohammed"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Modeling, optimization and kinetic analysis of the hydrolysis process of waste cocoa pod husk to reducing sugars",
-    "url": "https://doi.org/10.1007/s42452-020-2966-y",
-    "language": "en",
-    "venue": "SN Applied Sciences",
-    "year": 2020,
-    "authors": [
-      "Mary Mensah",
-      "Nana Yaw Asiedu",
-      "Fabrice Abunde Neba",
-      "Prince Nana Amaniampong",
-      "Patrick Boakye",
-      "Ahmad Addo"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Marine gravity anomaly mapping for the Gulf of Tonkin area (Vietnam) using Cryosat-2 and Saral/AltiKa satellite altimetry data",
-    "url": "https://doi.org/10.1016/j.asr.2020.04.051",
-    "language": "en",
-    "venue": "Advances in Space Research",
-    "year": 2020,
-    "authors": [
-      "Van-Sang Nguyen",
-      "Van-Tuyen Pham",
-      "Lam Nguyen Van",
-      "Ole Baltazar Andersen",
-      "Rene Forsberg",
-      "Dieu Tien Bui"
-    ]
-  },
-  {
-    "kind": "doctoral",
-    "title": "Integrated Model-Based Frameworks for Synthesis of Anaerobic Treatment Process: Optimizing Operation Using Reactor Networks",
-    "url": "https://nva.sikt.no/registration/0198e6a3d8e8-a72703f8-5583-43a9-9d0a-e3e5b71ea744",
-    "language": "en",
-    "venue": "",
-    "year": 2020,
-    "authors": [
-      "Fabrice Abunde Neba"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Geometry, kinetics and reactor network synthesis: Attainable limits for minimizing residence time in biomethane digesters",
-    "url": "https://doi.org/10.1016/j.compchemeng.2020.106816",
-    "language": "en",
-    "venue": "Computers & Chemical Engineering",
-    "year": 2020,
-    "authors": [
-      "Fabrice Abunde Neba",
-      "Hoese Michel Tornyeviadzi",
-      "Addo Ahmad",
-      "Aseidu Nana",
-      "John Morken",
-      "Stein Wold Østerhus",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Evaluering av SCALGO Live og MIKE URBAN for kartlegging av overvann",
-    "url": "https://nva.sikt.no/registration/0198ef09ed64-600f8737-d91f-4143-bbc0-73410c4d8427",
-    "language": "",
-    "venue": "",
-    "year": 2020,
-    "authors": [
-      "Simen Hatlen"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Dynamic Behavior, Simulations, and Kinetic Analysis of Two-Dimensional Substrate-Product Inhibitions in Batch Fermentation Processes",
-    "url": "https://doi.org/10.1021/acs.iecr.0c01176",
-    "language": "en",
-    "venue": "Industrial & Engineering Chemistry Research",
-    "year": 2020,
-    "authors": [
-      "Peter P. Bamaalabong",
-      "Nana Y. Asiedu",
-      "Fabrice Abunde Neba",
-      "Ahmad Addo"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Design av elektroflokkuleringsreaktor",
-    "url": "https://nva.sikt.no/registration/0198ef077eff-98613879-4776-4aa3-b90e-3f8013b01c54",
-    "language": "",
-    "venue": "",
-    "year": 2020,
-    "authors": [
-      "Haakon André Fivelstad Tennås",
-      "Jørgen Nystad"
-    ]
-  },
-  {
-    "kind": "article",
     "title": "Can the operating limits of biogas plants operated under non-isothermal conditions be defined with certainty? Modeling self-optimizing attainable regions",
     "url": "https://doi.org/10.1016/j.compchemeng.2020.107001",
     "language": "en",
     "venue": "Computers & Chemical Engineering",
+    "date": "2020-10",
     "year": 2020,
     "authors": [
       "Fabrice Abunde Neba",
@@ -1032,10 +934,158 @@
   },
   {
     "kind": "article",
+    "title": "Simplex Lattice Strength Optimization of Lime-micro Silica Stabilized Coir Fiber-reinforced Soil",
+    "url": "https://doi.org/10.1080/15440478.2020.1807445",
+    "language": "en",
+    "venue": "Journal of Natural Fibers",
+    "date": "2020-08-21",
+    "year": 2020,
+    "authors": [
+      "Endene Emmanuel",
+      "Nicholas Fogne Appiah",
+      "Prince Agyemang",
+      "Fabrice Abunde Neba",
+      "Yong Sebastian Nyam",
+      "Galvin Ndip",
+      "David Ndam"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Marine gravity anomaly mapping for the Gulf of Tonkin area (Vietnam) using Cryosat-2 and Saral/AltiKa satellite altimetry data",
+    "url": "https://doi.org/10.1016/j.asr.2020.04.051",
+    "language": "en",
+    "venue": "Advances in Space Research",
+    "date": "2020-08",
+    "year": 2020,
+    "authors": [
+      "Van-Sang Nguyen",
+      "Van-Tuyen Pham",
+      "Lam Nguyen Van",
+      "Ole Baltazar Andersen",
+      "Rene Forsberg",
+      "Dieu Tien Bui"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Modeling, optimization and kinetic analysis of the hydrolysis process of waste cocoa pod husk to reducing sugars",
+    "url": "https://doi.org/10.1007/s42452-020-2966-y",
+    "language": "en",
+    "venue": "SN Applied Sciences",
+    "date": "2020-06-03",
+    "year": 2020,
+    "authors": [
+      "Mary Mensah",
+      "Nana Yaw Asiedu",
+      "Fabrice Abunde Neba",
+      "Prince Nana Amaniampong",
+      "Patrick Boakye",
+      "Ahmad Addo"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Smart data driven quality prediction for urban water source management",
+    "url": "https://doi.org/10.1016/j.future.2020.02.022",
+    "language": "en",
+    "venue": "Future Generation Computer Systems",
+    "date": "2020-06",
+    "year": 2020,
+    "authors": [
+      "Di Wu",
+      "Hao Wang",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Dynamic Behavior, Simulations, and Kinetic Analysis of Two-Dimensional Substrate-Product Inhibitions in Batch Fermentation Processes",
+    "url": "https://doi.org/10.1021/acs.iecr.0c01176",
+    "language": "en",
+    "venue": "Industrial & Engineering Chemistry Research",
+    "date": "2020-05-08",
+    "year": 2020,
+    "authors": [
+      "Peter P. Bamaalabong",
+      "Nana Y. Asiedu",
+      "Fabrice Abunde Neba",
+      "Ahmad Addo"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Geometry, kinetics and reactor network synthesis: Attainable limits for minimizing residence time in biomethane digesters",
+    "url": "https://doi.org/10.1016/j.compchemeng.2020.106816",
+    "language": "en",
+    "venue": "Computers & Chemical Engineering",
+    "date": "2020-05",
+    "year": 2020,
+    "authors": [
+      "Fabrice Abunde Neba",
+      "Hoese Michel Tornyeviadzi",
+      "Addo Ahmad",
+      "Aseidu Nana",
+      "John Morken",
+      "Stein Wold Østerhus",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "A coupled modeling of design and investment parameters for optimal operation of methane bioreactors: Attainable region concept approach",
+    "url": "https://doi.org/10.1016/j.renene.2019.10.089",
+    "language": "en",
+    "venue": "Renewable Energy",
+    "date": "2020-04",
+    "year": 2020,
+    "authors": [
+      "Fabrice Abunde Neba",
+      "Nana Yaw Asiedu",
+      "Ahmad Addo",
+      "John Morken",
+      "Stein Wold Østerhus",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Self-optimizing attainable regions of the anaerobic treatment process: Modelling performance targets under kinetic uncertainty",
+    "url": "https://doi.org/10.1016/j.watres.2019.115377",
+    "language": "en",
+    "venue": "Water Research",
+    "date": "2020-03",
+    "year": 2020,
+    "authors": [
+      "Fabrice Abunde Neba",
+      "Hoese Michel Tornyeviadzi",
+      "Stein Wold Østerhus",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "A novel simulation model, BK_BiogaSim for design of onsite anaerobic digesters using two-stage biochemical kinetics: Codigestion of blackwater and organic waste",
+    "url": "https://doi.org/10.1016/j.sciaf.2019.e00233",
+    "language": "en",
+    "venue": "Scientific African",
+    "date": "2020-03",
+    "year": 2020,
+    "authors": [
+      "Fabrice Abunde Neba",
+      "Nana Yaw Asiedu",
+      "John Morken",
+      "Addo Ahmad",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
     "title": "Biodigester Rapid Analysis and Design System (B-RADeS): A candidate attainable region-based simulator for the synthesis of biogas reactor structures",
     "url": "https://doi.org/10.1016/j.compchemeng.2019.106607",
     "language": "en",
     "venue": "Computers & Chemical Engineering",
+    "date": "2020-01",
     "year": 2020,
     "authors": [
       "Fabrice Abunde Neba",
@@ -1052,83 +1102,89 @@
     "url": "https://doi.org/10.1016/j.biortech.2019.122273",
     "language": "en",
     "venue": "Bioresource Technology",
+    "date": "2020-01",
     "year": 2020,
     "authors": [
       "Fabrice Abunde Neba",
       "Nana Yaw Asiedu",
       "Ahmad Addo",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "A novel simulation model, BK_BiogaSim for design of onsite anaerobic digesters using two-stage biochemical kinetics: Codigestion of blackwater and organic waste",
-    "url": "https://doi.org/10.1016/j.sciaf.2019.e00233",
-    "language": "en",
-    "venue": "Scientific African",
-    "year": 2020,
-    "authors": [
-      "Fabrice Abunde Neba",
-      "Nana Yaw Asiedu",
-      "John Morken",
-      "Addo Ahmad",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "A coupled modeling of design and investment parameters for optimal operation of methane bioreactors: Attainable region concept approach",
-    "url": "https://doi.org/10.1016/j.renene.2019.10.089",
-    "language": "en",
-    "venue": "Renewable Energy",
-    "year": 2020,
-    "authors": [
-      "Fabrice Abunde Neba",
-      "Nana Yaw Asiedu",
-      "Ahmad Addo",
-      "John Morken",
-      "Stein Wold Østerhus",
       "Razak Seidu"
     ]
   },
   {
     "kind": "bachelors",
-    "title": "Vurdering av renseeffekten til en kationisk koagulant (N-SEP) i kombinasjon med mekanisk rensing",
-    "url": "https://nva.sikt.no/registration/0198ef0365ba-0ce8b68a-ab31-444f-aa98-ecf5574df876",
-    "language": "nb",
+    "title": "Prosjektering av stolpebygg til landbruksformål, vurderinger av ulike konstruksjonsløsninger og oppretting av saksdokumenter til søknad om byggetillatelse",
+    "url": "https://nva.sikt.no/registration/0198ef0470b8-c4ac373f-43c4-43eb-bd55-2f88cae1ce2b",
+    "language": "",
     "venue": "",
-    "year": 2019,
+    "date": "2020",
+    "year": 2020,
     "authors": [
-      "Maria Bugge Kjær"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Use of attainable regions for synthesis and optimization of multistage anaerobic digesters",
-    "url": "https://doi.org/10.1016/j.apenergy.2019.03.095",
-    "language": "en",
-    "venue": "Applied Energy",
-    "year": 2019,
-    "authors": [
-      "Fabrice Abunde Neba",
-      "Nana Yaw Asiedu",
-      "Ahmad Addo",
-      "John Morken",
-      "Stein Wold Østerhus",
-      "Razak Seidu"
+      "Anders Christian Sæther Magnusson"
     ]
   },
   {
     "kind": "bachelors",
-    "title": "Tiltak for overvasshandtering på Aspøya, Ålesund",
-    "url": "https://nva.sikt.no/registration/0198ef031def-01817c9a-33ca-4168-bdfc-de959ba75f34",
-    "language": "nn",
+    "title": "Overvannshåndtering fra veianlegg",
+    "url": "https://nva.sikt.no/registration/0198eef7ba1f-3b906752-af9c-4431-8650-1b82a9ba0186",
+    "language": "",
     "venue": "",
+    "date": "2020",
+    "year": 2020,
+    "authors": [
+      "Glenn Ove Stranden",
+      "Nasser Berhanu Mohammed"
+    ]
+  },
+  {
+    "kind": "doctoral",
+    "title": "Integrated Model-Based Frameworks for Synthesis of Anaerobic Treatment Process: Optimizing Operation Using Reactor Networks",
+    "url": "https://nva.sikt.no/registration/0198e6a3d8e8-a72703f8-5583-43a9-9d0a-e3e5b71ea744",
+    "language": "en",
+    "venue": "",
+    "date": "2020",
+    "year": 2020,
+    "authors": [
+      "Fabrice Abunde Neba"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Evaluering av SCALGO Live og MIKE URBAN for kartlegging av overvann",
+    "url": "https://nva.sikt.no/registration/0198ef09ed64-600f8737-d91f-4143-bbc0-73410c4d8427",
+    "language": "",
+    "venue": "",
+    "date": "2020",
+    "year": 2020,
+    "authors": [
+      "Simen Hatlen"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Design av elektroflokkuleringsreaktor",
+    "url": "https://nva.sikt.no/registration/0198ef077eff-98613879-4776-4aa3-b90e-3f8013b01c54",
+    "language": "",
+    "venue": "",
+    "date": "2020",
+    "year": 2020,
+    "authors": [
+      "Haakon André Fivelstad Tennås",
+      "Jørgen Nystad"
+    ]
+  },
+  {
+    "kind": "conference",
+    "title": "Collaborative Analysis for Computational Risk in Urban Water Supply Systems",
+    "url": "https://doi.org/10.1145/3357384.3358133",
+    "language": "en",
+    "venue": "Proceedings of the 28th ACM International Conference on Information and Knowledge Management",
+    "date": "2019-11-03",
     "year": 2019,
     "authors": [
-      "Eline Einbu Alvestad",
-      "Morten Bergman",
-      "Even Molland"
+      "Di Wu",
+      "Hao Wang",
+      "Razak Seidu"
     ]
   },
   {
@@ -1137,6 +1193,7 @@
     "url": "https://doi.org/10.1016/j.watres.2019.114891",
     "language": "en",
     "venue": "Water Research",
+    "date": "2019-10",
     "year": 2019,
     "authors": [
       "Fabrice Abunde Neba",
@@ -1148,11 +1205,169 @@
     ]
   },
   {
+    "kind": "article",
+    "title": "Modeling the attainable regions for catalytic oxidation of renewable biomass to specialty chemicals: Waste biomass to carboxylic acids",
+    "url": "https://doi.org/10.1016/j.sajce.2019.07.003",
+    "language": "en",
+    "venue": "South African Journal of Chemical Engineering",
+    "date": "2019-10",
+    "year": 2019,
+    "authors": [
+      "Nana Y. Asiedu",
+      "Fabrice Abunde Neba",
+      "Ahmad Addo"
+    ]
+  },
+  {
+    "kind": "conference",
+    "title": "A Tensor Model for Quality Analysis in Industrial Drinking Water Supply System",
+    "url": "https://doi.org/10.1109/dasc/picom/cbdcom/cyberscitech.2019.00196",
+    "language": "en",
+    "venue": "2019 IEEE Intl Conf on Dependable, Autonomic and Secure Computing, Intl Conf on Pervasive Intelligence and Computing, Intl Conf on Cloud and Big Data Computing, Intl Conf on Cyber Science and Technology Congress (DASC/PiCom/CBDCom/CyberSciTech)",
+    "date": "2019-08",
+    "year": 2019,
+    "authors": [
+      "Di Wu",
+      "Hao Wang",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Modelling the impact of climate change on flow and E. coli concentration in the catchment of an ungauged drinking water source in Norway",
+    "url": "https://doi.org/10.1016/j.jhydrol.2019.04.021",
+    "language": "en",
+    "venue": "Journal of Hydrology",
+    "date": "2019-06",
+    "year": 2019,
+    "authors": [
+      "Hadi Mohammed",
+      "Ann-Kristin Tveten",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Use of attainable regions for synthesis and optimization of multistage anaerobic digesters",
+    "url": "https://doi.org/10.1016/j.apenergy.2019.03.095",
+    "language": "en",
+    "venue": "Applied Energy",
+    "date": "2019-05",
+    "year": 2019,
+    "authors": [
+      "Fabrice Abunde Neba",
+      "Nana Yaw Asiedu",
+      "Ahmad Addo",
+      "John Morken",
+      "Stein Wold Østerhus",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Pre-treatment methods for straw for farm-scale biogas plants",
+    "url": "https://doi.org/10.1016/j.biombioe.2019.03.018",
+    "language": "en",
+    "venue": "Biomass and Bioenergy",
+    "date": "2019-05",
+    "year": 2019,
+    "authors": [
+      "Kristian Fjørtoft",
+      "John Morken",
+      "Jon Fredrik Hanssen",
+      "Tormod Briseid"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Climate-driven QMRA model for selected water supply systems in Norway accounting for raw water sources and treatment processes",
+    "url": "https://doi.org/10.1016/j.scitotenv.2018.12.460",
+    "language": "en",
+    "venue": "Science of The Total Environment",
+    "date": "2019-04",
+    "year": 2019,
+    "authors": [
+      "Hadi Mohammed",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Impact of Climate Forecasts on the Microbial Quality of a Drinking Water Source in Norway Using Hydrodynamic Modeling",
+    "url": "https://doi.org/10.3390/w11030527",
+    "language": "en",
+    "venue": "Water",
+    "date": "2019-03-14",
+    "year": 2019,
+    "authors": [
+      "Hadi Mohammed",
+      "Andreas Longva",
+      "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Dengue-like illness surveillance: a two-year longitudinal survey in suburban and rural communities in the Lao People's Democratic Republic and in Thailand",
+    "url": "https://doi.org/10.5365/wpsar.2017.8.4.001",
+    "language": "en",
+    "venue": "Western Pacific Surveillance and Response Journal",
+    "date": "2019-02-19",
+    "year": 2019,
+    "authors": [
+      "Nanthasane Vannavong",
+      "Razak Seidu",
+      "Thor Axel Stenström",
+      "Nsa Dada",
+      "Hans Jørgen Overgaard"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Modeling, simulation and optimal control strategy for batch fermentation processes",
+    "url": "https://doi.org/10.1007/s40090-019-0172-9",
+    "language": "en",
+    "venue": "International Journal of Industrial Chemistry",
+    "date": "2019-02-18",
+    "year": 2019,
+    "authors": [
+      "Fabrice Abunde Neba",
+      "Nana Yaw Asiedu",
+      "Ahmad Addo"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Vurdering av renseeffekten til en kationisk koagulant (N-SEP) i kombinasjon med mekanisk rensing",
+    "url": "https://nva.sikt.no/registration/0198ef0365ba-0ce8b68a-ab31-444f-aa98-ecf5574df876",
+    "language": "nb",
+    "venue": "",
+    "date": "2019",
+    "year": 2019,
+    "authors": [
+      "Maria Bugge Kjær"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Tiltak for overvasshandtering på Aspøya, Ålesund",
+    "url": "https://nva.sikt.no/registration/0198ef031def-01817c9a-33ca-4168-bdfc-de959ba75f34",
+    "language": "nn",
+    "venue": "",
+    "date": "2019",
+    "year": 2019,
+    "authors": [
+      "Eline Einbu Alvestad",
+      "Morten Bergman",
+      "Even Molland"
+    ]
+  },
+  {
     "kind": "bachelors",
     "title": "Sammenligning av DiVA og Powel Ledningsfornyelseprogram for Ålesund kommune",
     "url": "https://nva.sikt.no/registration/0198eefe6f18-f9d304f9-82d0-4b3a-8263-7efb815c5866",
     "language": "nb",
     "venue": "",
+    "date": "2019",
     "year": 2019,
     "authors": [
       "Erling Nielsen Herfindal",
@@ -1165,6 +1380,7 @@
     "url": "https://nva.sikt.no/registration/0198ef099082-eaa2cfc3-c98c-4b89-bbbc-fa8565289a0b",
     "language": "nb",
     "venue": "",
+    "date": "2019",
     "year": 2019,
     "authors": [
       "Erlend Brunstad",
@@ -1177,6 +1393,7 @@
     "url": "https://doi.org/10.1109/tsusc.2019.2929953",
     "language": "en",
     "venue": "IEEE Transactions on Sustainable Computing",
+    "date": "2019",
     "year": 2019,
     "authors": [
       "Di Wu",
@@ -1191,23 +1408,10 @@
     "url": "https://nva.sikt.no/registration/0198eefbfa40-ebe57d93-575e-4e7e-b355-fefb2e6865dc",
     "language": "nn",
     "venue": "",
+    "date": "2019",
     "year": 2019,
     "authors": [
       "Stig Ronny Kragseth"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Pre-treatment methods for straw for farm-scale biogas plants",
-    "url": "https://doi.org/10.1016/j.biombioe.2019.03.018",
-    "language": "en",
-    "venue": "Biomass and Bioenergy",
-    "year": 2019,
-    "authors": [
-      "Kristian Fjørtoft",
-      "John Morken",
-      "Jon Fredrik Hanssen",
-      "Tormod Briseid"
     ]
   },
   {
@@ -1216,6 +1420,7 @@
     "url": "https://nva.sikt.no/registration/0198ef0a4d94-bd1b8f19-e6d9-498b-92a8-caa69d08b8ed",
     "language": "nb",
     "venue": "",
+    "date": "2019",
     "year": 2019,
     "authors": [
       "Serianne Rowland Sjåvåg",
@@ -1228,48 +1433,10 @@
     "url": "https://nva.sikt.no/registration/0198ef048bdc-6688f598-9504-45a7-84a2-87501de3a817",
     "language": "nn",
     "venue": "",
+    "date": "2019",
     "year": 2019,
     "authors": [
       "Jens Erik - Wigestrand Årsvold Lied"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Modelling the impact of climate change on flow and E. coli concentration in the catchment of an ungauged drinking water source in Norway",
-    "url": "https://doi.org/10.1016/j.jhydrol.2019.04.021",
-    "language": "en",
-    "venue": "Journal of Hydrology",
-    "year": 2019,
-    "authors": [
-      "Hadi Mohammed",
-      "Ann-Kristin Tveten",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Modeling, simulation and optimal control strategy for batch fermentation processes",
-    "url": "https://doi.org/10.1007/s40090-019-0172-9",
-    "language": "en",
-    "venue": "International Journal of Industrial Chemistry",
-    "year": 2019,
-    "authors": [
-      "Fabrice Abunde Neba",
-      "Nana Yaw Asiedu",
-      "Ahmad Addo"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Modeling the attainable regions for catalytic oxidation of renewable biomass to specialty chemicals: Waste biomass to carboxylic acids",
-    "url": "https://doi.org/10.1016/j.sajce.2019.07.003",
-    "language": "en",
-    "venue": "South African Journal of Chemical Engineering",
-    "year": 2019,
-    "authors": [
-      "Nana Y. Asiedu",
-      "Fabrice Abunde Neba",
-      "Ahmad Addo"
     ]
   },
   {
@@ -1278,6 +1445,7 @@
     "url": "https://nva.sikt.no/registration/0198eef9d876-b819c9c9-8957-48f2-ad76-51686d709e95",
     "language": "nb",
     "venue": "",
+    "date": "2019",
     "year": 2019,
     "authors": [
       "Jesper Andreas Oveland Vimme",
@@ -1286,24 +1454,12 @@
     ]
   },
   {
-    "kind": "article",
-    "title": "Impact of Climate Forecasts on the Microbial Quality of a Drinking Water Source in Norway Using Hydrodynamic Modeling",
-    "url": "https://doi.org/10.3390/w11030527",
-    "language": "en",
-    "venue": "Water",
-    "year": 2019,
-    "authors": [
-      "Hadi Mohammed",
-      "Andreas Longva",
-      "Razak Seidu"
-    ]
-  },
-  {
     "kind": "chapter",
     "title": "Detection of Water Safety Conditions in Distribution Systems Based on Artificial Neural Network and Support Vector Machine",
     "url": "https://doi.org/10.1007/978-3-319-99010-1_52",
     "language": "en",
     "venue": "Advances in Intelligent Systems and Computing",
+    "date": "2019",
     "year": 2019,
     "authors": [
       "Hadi Mohammed",
@@ -1313,67 +1469,16 @@
   },
   {
     "kind": "article",
-    "title": "Dengue-like illness surveillance: a two-year longitudinal survey in suburban and rural communities in the Lao People's Democratic Republic and in Thailand",
-    "url": "https://doi.org/10.5365/wpsar.2017.8.4.001",
-    "language": "en",
-    "venue": "Western Pacific Surveillance and Response Journal",
-    "year": 2019,
-    "authors": [
-      "Nanthasane Vannavong",
-      "Razak Seidu",
-      "Thor Axel Stenström",
-      "Nsa Dada",
-      "Hans Jørgen Overgaard"
-    ]
-  },
-  {
-    "kind": "conference",
-    "title": "Collaborative Analysis for Computational Risk in Urban Water Supply Systems",
-    "url": "https://doi.org/10.1145/3357384.3358133",
-    "language": "en",
-    "venue": "Proceedings of the 28th ACM International Conference on Information and Knowledge Management",
-    "year": 2019,
-    "authors": [
-      "Di Wu",
-      "Hao Wang",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Climate-driven QMRA model for selected water supply systems in Norway accounting for raw water sources and treatment processes",
-    "url": "https://doi.org/10.1016/j.scitotenv.2018.12.460",
+    "title": "Comparative predictive modelling of the occurrence of faecal indicator bacteria in a drinking water source in Norway",
+    "url": "https://doi.org/10.1016/j.scitotenv.2018.02.140",
     "language": "en",
     "venue": "Science of The Total Environment",
-    "year": 2019,
-    "authors": [
-      "Hadi Mohammed",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "conference",
-    "title": "A Tensor Model for Quality Analysis in Industrial Drinking Water Supply System",
-    "url": "https://doi.org/10.1109/dasc/picom/cbdcom/cyberscitech.2019.00196",
-    "language": "en",
-    "venue": "2019 IEEE Intl Conf on Dependable, Autonomic and Secure Computing, Intl Conf on Pervasive Intelligence and Computing, Intl Conf on Cloud and Big Data Computing, Intl Conf on Cyber Science and Technology Congress (DASC/PiCom/CBDCom/CyberSciTech)",
-    "year": 2019,
-    "authors": [
-      "Di Wu",
-      "Hao Wang",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "masters",
-    "title": "Wastewater Management in Ålesund Kommune: Status, performance,impacts and suggested secondary wastewater treatment processes",
-    "url": "https://nva.sikt.no/registration/0198cc520a64-16ccb05c-3033-46d2-a4b8-23638f8d3dfd",
-    "language": "no",
-    "venue": "",
+    "date": "2018-07",
     "year": 2018,
     "authors": [
-      "Razak Seidu",
-      "Andreas Longva"
+      "Hadi Mohammed",
+      "Ibrahim A. Hameed",
+      "Razak Seidu"
     ]
   },
   {
@@ -1382,6 +1487,7 @@
     "url": "https://doi.org/10.1016/j.tsf.2018.03.042",
     "language": "en",
     "venue": "Thin Solid Films",
+    "date": "2018-05",
     "year": 2018,
     "authors": [
       "Jolanta Raudoniene",
@@ -1402,6 +1508,7 @@
     "url": "https://doi.org/10.1007/s11356-018-1503-7",
     "language": "en",
     "venue": "Environmental Science and Pollution Research",
+    "date": "2018-02-24",
     "year": 2018,
     "authors": [
       "Isaac Dennis Amoah",
@@ -1416,6 +1523,7 @@
     "url": "https://doi.org/10.1016/j.jenvman.2017.12.003",
     "language": "en",
     "venue": "Journal of Environmental Management",
+    "date": "2018-01",
     "year": 2018,
     "authors": [
       "Isaac Amoah Dennis",
@@ -1425,16 +1533,16 @@
     ]
   },
   {
-    "kind": "article",
-    "title": "Comparative predictive modelling of the occurrence of faecal indicator bacteria in a drinking water source in Norway",
-    "url": "https://doi.org/10.1016/j.scitotenv.2018.02.140",
-    "language": "en",
-    "venue": "Science of The Total Environment",
+    "kind": "masters",
+    "title": "Wastewater Management in Ålesund Kommune: Status, performance,impacts and suggested secondary wastewater treatment processes",
+    "url": "https://nva.sikt.no/registration/0198cc520a64-16ccb05c-3033-46d2-a4b8-23638f8d3dfd",
+    "language": "no",
+    "venue": "",
+    "date": "2018",
     "year": 2018,
     "authors": [
-      "Hadi Mohammed",
-      "Ibrahim A. Hameed",
-      "Razak Seidu"
+      "Razak Seidu",
+      "Andreas Longva"
     ]
   },
   {
@@ -1443,23 +1551,10 @@
     "url": "https://nva.sikt.no/registration/0198efc7c0cd-f2969c53-1bab-4d5b-9d98-61d41a5b7f45",
     "language": "en",
     "venue": "",
+    "date": "2018",
     "year": 2018,
     "authors": [
       "Niklas Noem"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Simulering av mikrobeforurensning i ledningsnettet",
-    "url": "https://nva.sikt.no/registration/0198ef049e11-617404cb-3394-403d-af2f-e60460c66fe3",
-    "language": "nb",
-    "venue": "",
-    "year": 2017,
-    "authors": [
-      "Anders Hemningsbye",
-      "Henrik Wærnes Schnell",
-      "Preben Akerø Malmedal",
-      "Even Bjørstad Kipperberg"
     ]
   },
   {
@@ -1468,60 +1563,7 @@
     "url": "https://doi.org/10.1109/besc.2017.8256398",
     "language": "en",
     "venue": "2017 International Conference on Behavioral, Economic, Socio-cultural Computing (BESC)",
-    "year": 2017,
-    "authors": [
-      "Hadi Mohammed",
-      "Ibrahim A. Hameed",
-      "Razak Seidu"
-    ]
-  },
-  {
-    "kind": "bachelors",
-    "title": "Evaluering av foreslåtte vannbehandlingsanlegg ved mikrobiell påvirkning fra spillvann og overvann",
-    "url": "https://nva.sikt.no/registration/0198ef069f51-405be0cf-b7c3-4b83-a9c1-97835cc9b70c",
-    "language": "nb",
-    "venue": "",
-    "year": 2017,
-    "authors": [
-      "Sindre Holm Giske",
-      "Henrik Grevsnes Brekken",
-      "Robert Almaas Giskegjerde"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Effects of socio-demographic characteristics and household water management on Aedes aegypti production in suburban and rural villages in Laos and Thailand",
-    "url": "https://doi.org/10.1186/s13071-017-2107-7",
-    "language": "en",
-    "venue": "Parasites & Vectors",
-    "year": 2017,
-    "authors": [
-      "Nanthasane Vannavong",
-      "Razak Seidu",
-      "Thor-Axel Stenström",
-      "Nsa Dada",
-      "Hans Jørgen Overgaard"
-    ]
-  },
-  {
-    "kind": "article",
-    "title": "Determination of kinetic constants from the co-digestion of dairy cow slurry and municipal food waste at increasing organic loading rates",
-    "url": "https://doi.org/10.1016/j.renene.2017.09.081",
-    "language": "en",
-    "venue": "Renewable Energy",
-    "year": 2017,
-    "authors": [
-      "John Morken",
-      "Magnus Olimstad Gjetmundsen",
-      "Kristian Fjørtoft"
-    ]
-  },
-  {
-    "kind": "chapter",
-    "title": "Comparison of Adaptive Neuro-Fuzzy Inference System (ANFIS) and Gaussian Process for Machine Learning (GPML) Algorithms for the Prediction of Norovirus Concentration in Drinking Water Supply",
-    "url": "https://doi.org/10.1007/978-3-662-56121-8_4",
-    "language": "en",
-    "venue": "Lecture Notes in Computer Science",
+    "date": "2017-10",
     "year": 2017,
     "authors": [
       "Hadi Mohammed",
@@ -1535,6 +1577,7 @@
     "url": "https://doi.org/10.2166/ws.2017.133",
     "language": "en",
     "venue": "Water Supply",
+    "date": "2017-08-11",
     "year": 2017,
     "authors": [
       "Nanthasane Vannavong",
@@ -1548,11 +1591,28 @@
     ]
   },
   {
+    "kind": "article",
+    "title": "Effects of socio-demographic characteristics and household water management on Aedes aegypti production in suburban and rural villages in Laos and Thailand",
+    "url": "https://doi.org/10.1186/s13071-017-2107-7",
+    "language": "en",
+    "venue": "Parasites & Vectors",
+    "date": "2017-04-04",
+    "year": 2017,
+    "authors": [
+      "Nanthasane Vannavong",
+      "Razak Seidu",
+      "Thor-Axel Stenström",
+      "Nsa Dada",
+      "Hans Jørgen Overgaard"
+    ]
+  },
+  {
     "kind": "conference",
     "title": "Adaptive neuro-fuzzy inference system for predicting norovirus in drinking water supply",
     "url": "https://doi.org/10.1109/iciht.2017.7899134",
     "language": "en",
     "venue": "2017 International Conference on Informatics, Health & Technology (ICIHT)",
+    "date": "2017-02",
     "year": 2017,
     "authors": [
       "Hadi Mohammed",
@@ -1562,16 +1622,59 @@
   },
   {
     "kind": "bachelors",
-    "title": "Simulering av mikrobeforurensning i Brusdalsvatnet",
-    "url": "https://nva.sikt.no/registration/0198eef8954c-eaec12ab-507d-4560-b2e4-accd7007f0f0",
+    "title": "Simulering av mikrobeforurensning i ledningsnettet",
+    "url": "https://nva.sikt.no/registration/0198ef049e11-617404cb-3394-403d-af2f-e60460c66fe3",
     "language": "nb",
     "venue": "",
-    "year": 2016,
+    "date": "2017",
+    "year": 2017,
     "authors": [
-      "Andreas Longva",
-      "Andreas Relling",
-      "Eskil Stranden",
-      "Jonar Gausdal"
+      "Anders Hemningsbye",
+      "Henrik Wærnes Schnell",
+      "Preben Akerø Malmedal",
+      "Even Bjørstad Kipperberg"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Evaluering av foreslåtte vannbehandlingsanlegg ved mikrobiell påvirkning fra spillvann og overvann",
+    "url": "https://nva.sikt.no/registration/0198ef069f51-405be0cf-b7c3-4b83-a9c1-97835cc9b70c",
+    "language": "nb",
+    "venue": "",
+    "date": "2017",
+    "year": 2017,
+    "authors": [
+      "Sindre Holm Giske",
+      "Henrik Grevsnes Brekken",
+      "Robert Almaas Giskegjerde"
+    ]
+  },
+  {
+    "kind": "article",
+    "title": "Determination of kinetic constants from the co-digestion of dairy cow slurry and municipal food waste at increasing organic loading rates",
+    "url": "https://doi.org/10.1016/j.renene.2017.09.081",
+    "language": "en",
+    "venue": "Renewable Energy",
+    "date": "2017",
+    "year": 2017,
+    "authors": [
+      "John Morken",
+      "Magnus Olimstad Gjetmundsen",
+      "Kristian Fjørtoft"
+    ]
+  },
+  {
+    "kind": "chapter",
+    "title": "Comparison of Adaptive Neuro-Fuzzy Inference System (ANFIS) and Gaussian Process for Machine Learning (GPML) Algorithms for the Prediction of Norovirus Concentration in Drinking Water Supply",
+    "url": "https://doi.org/10.1007/978-3-662-56121-8_4",
+    "language": "en",
+    "venue": "Lecture Notes in Computer Science",
+    "date": "2017",
+    "year": 2017,
+    "authors": [
+      "Hadi Mohammed",
+      "Ibrahim A. Hameed",
+      "Razak Seidu"
     ]
   },
   {
@@ -1580,6 +1683,7 @@
     "url": "https://doi.org/10.1371/journal.pntd.0005161",
     "language": "en",
     "venue": "PLOS Neglected Tropical Diseases",
+    "date": "2016-12-06",
     "year": 2016,
     "authors": [
       "Isaac Dennis Amoah",
@@ -1595,6 +1699,7 @@
     "url": "https://doi.org/10.1016/j.ijrefrig.2016.08.014",
     "language": "en",
     "venue": "International Journal of Refrigeration",
+    "date": "2016-12",
     "year": 2016,
     "authors": [
       "Richard Opoku",
@@ -1602,6 +1707,21 @@
       "Issac A Edwin",
       "Muyiwa S. Adaramola",
       "Razak Seidu"
+    ]
+  },
+  {
+    "kind": "bachelors",
+    "title": "Simulering av mikrobeforurensning i Brusdalsvatnet",
+    "url": "https://nva.sikt.no/registration/0198eef8954c-eaec12ab-507d-4560-b2e4-accd7007f0f0",
+    "language": "nb",
+    "venue": "",
+    "date": "2016",
+    "year": 2016,
+    "authors": [
+      "Andreas Longva",
+      "Andreas Relling",
+      "Eskil Stranden",
+      "Jonar Gausdal"
     ]
   }
 ]

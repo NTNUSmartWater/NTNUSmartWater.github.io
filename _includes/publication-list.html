@@ -2,6 +2,7 @@
 "Selected publications": a labelled list of entries from the publication data.
 Pass `urls` (DOI or record links of entries in the publication data), `lang` and `heading`
 (h2 on a project page, h3 inside a Resources card). Shown only when `urls` has entries.
+Entries appear newest first, whatever the order of `urls` (see sort-publications.html).
 {%- endcomment -%}
 {% if include.urls.size > 0 %}
 {% assign pub_locale = site.data.locales[include.lang] %}
@@ -10,16 +11,19 @@ Pass `urls` (DOI or record links of entries in the publication data), `lang` and
 <section>
   <{{ include.heading }} class="section-label">{{ pub_locale.selected_publications }}</{{ include.heading }}>
   <ul class="reference-list compact">
+    {% assign selected = "" | split: "" %}
     {% for url in include.urls %}
       {% assign entry = all_publications | where: "url", url | first %}
-      {% if entry %}
+      {% if entry %}{% assign selected = selected | push: entry %}{% endif %}
+    {% endfor %}
+    {% include sort-publications.html entries=selected %}
+    {% for entry in sorted_publications %}
         <li>
           <a href="{{ entry.url | escape }}"{% if entry.language and entry.language != "" %} lang="{{ entry.language | escape }}"{% endif %}>{{ entry.title | normalize_whitespace | escape }}</a>
           <p class="reference-meta">
             {{ entry.authors | join: ", " | escape }}{% if entry.year %} · {{ entry.year }}{% endif %}{% if entry.venue and entry.venue != "" %} · <cite>{{ entry.venue | escape }}</cite>{% endif %}
           </p>
         </li>
-      {% endif %}
     {% endfor %}
   </ul>
 </section>

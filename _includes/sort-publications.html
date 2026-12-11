@@ -1,0 +1,13 @@
+{%- comment -%}
+Sets `sorted_publications` to `entries`, newest first by `date` (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`).
+Within a year, entries with a fuller date come before those with only the year. Entries with the
+same date are in alphabetical order of title. Entries without a date come last.
+{%- endcomment -%}
+{%- assign sorted_publications = "" | split: "" -%}
+{%- assign publication_dates = include.entries | map: "date" | compact | uniq | sort | reverse -%}
+{%- for publication_date in publication_dates -%}
+  {%- assign same_date = include.entries | where: "date", publication_date | sort_natural: "title" -%}
+  {%- assign sorted_publications = sorted_publications | concat: same_date -%}
+{%- endfor -%}
+{%- assign undated = include.entries | where_exp: "item", "item.date == nil" | sort_natural: "title" -%}
+{%- assign sorted_publications = sorted_publications | concat: undated -%}

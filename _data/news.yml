@@ -31,7 +31,7 @@
   url: https://web.archive.org/web/20260316112620/https://alesund.kommune.no/aktuelt/siste-nytt/vannkrise-er-kvinnekrise-pa-programmet.70452.aspx
   archived: true
   outlet: Ålesund kommune
-  year: 2026
+  date: 2026-03-16
   language: nb
   summary:
     en: Ålesund municipality announced a joint, open event with NTNU Ålesund to mark World Water Day, at NTNU in Ålesund on 23 March 2026. Speakers from NTNU, the municipality and international partners were to give talks and join a panel discussion on water, sanitation and gender equality, the theme of the day.
@@ -42,7 +42,7 @@
   url: https://web.archive.org/web/20260211100100/https://nyheter.ntnu.no/kopling-som-har-gitt-ny-og-nyttig-kunnskap/
   archived: true
   outlet: NTNU Nyheter
-  year: 2026
+  date: 2026-01-29
   language: nn
   summary:
     en: NTNU and Ålesund municipality review their drinking-water collaboration since 2016, including the DigiWater study of Brusdalsvatnet.
@@ -52,6 +52,7 @@
 - title: How partnerships and student mobility help with reaching the SDG for sustainable water supply
   url: https://hkdir.no/en/project-examples/how-partnerships-and-student-mobility-help-with-reaching-the-sdg-for-sustainable-water-supply
   outlet: HK-dir
+  date: 2025-12-22
   language: en
   summary:
     en: The Norwegian Directorate for Higher Education and Skills presents ALL4WASH, led by Razak Seidu, as an example of how academic partnerships and student mobility support sustainable water supply.

@@ -3,11 +3,12 @@ title: ALL4WASH
 lang: nb
 permalink: /nb/projects/all4wash/
 project_order: 3
-period: 2021–2026
+period: 2022–2026
 summary: "Et internasjonalt samarbeid om inkluderende utdanning og forskning innen vannforsyning, sanitær og hygiene."
 funding:
   - funder: Norsk partnerskapsprogram for globalt akademisk samarbeid (NORPART)
-    url: https://hkdir.no/en/project-examples/how-partnerships-and-student-mobility-help-with-reaching-the-sdg-for-sustainable-water-supply
+    award: "NORPART-2021/10027"
+    award_url: "https://espressoprojects.hkdir.no/?0&project=NORPART-2021/10027"
 partners:
   - name: Addis Ababa University
     url: https://www.aau.edu.et/

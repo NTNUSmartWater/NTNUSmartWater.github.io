@@ -15,8 +15,11 @@ partners:
   - name: Nofima
     url: https://nofima.com/
   - name: University of Barcelona
+    url: https://web.ub.edu/en/research
   - name: VEAS
+    url: https://www.veas.nu/
   - name: VIVA IKS
+    url: https://www.lier.kommune.no/politikk-og-samfunnsutvikling/samfunnsutvikling/eierportal/eierskap-oversikt/interkommunale-selskap/vestviken-vva-selskap-iks/
 publications:
   - https://nva.sikt.no/registration/01a22333176b-81c9b590-4a4e-41de-a145-5f656593d199
 resources:

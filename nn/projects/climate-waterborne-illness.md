@@ -2,7 +2,7 @@
 title: Klimaendringar og vassboren sjukdom
 lang: nn
 permalink: /nn/projects/climate-waterborne-illness/
-project_order: 5
+project_order: 6
 period: 2015–2019
 summary: "Ein studie av korleis ekstremvêr og klimaendringar påverkar drikkevasskvaliteten og risikoen for vassboren sjukdom i Noreg."
 funding:

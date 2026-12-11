@@ -2,7 +2,7 @@
 title: Climate change and waterborne illness
 lang: en
 permalink: /projects/climate-waterborne-illness/
-project_order: 5
+project_order: 6
 period: 2015–2019
 summary: "A study of how extreme weather and climate change affect drinking-water quality and the risk of waterborne illness in Norway."
 funding:

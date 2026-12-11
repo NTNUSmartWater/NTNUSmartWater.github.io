@@ -2,7 +2,7 @@
 title: ALL4WASH
 lang: en
 permalink: /projects/all4wash/
-project_order: 2
+project_order: 3
 period: 2021–2026
 summary: "An international partnership for inclusive education and research in water supply, sanitation and hygiene."
 funding:
@@ -25,6 +25,7 @@ partners:
     note: South Africa
 news:
   - https://hkdir.no/en/project-examples/how-partnerships-and-student-mobility-help-with-reaching-the-sdg-for-sustainable-water-supply
+  - https://www.ntnu.no/aktuelt/millioner-til-prosjekt-for-rent-vann-i-utviklingsland
 resources:
   - label: "ALL4WASH project site"
     url: "https://www.all4wash.com/"

@@ -2,7 +2,7 @@
 title: PLASTPATH
 lang: en
 permalink: /projects/plastpath/
-project_order: 3
+project_order: 4
 period: 2020–2024
 summary: "A study of whether microplastics carry food- and waterborne pathogens through wastewater, fresh water and the food chain."
 funding:

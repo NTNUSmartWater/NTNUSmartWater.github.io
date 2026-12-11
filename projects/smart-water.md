@@ -2,7 +2,7 @@
 title: Smart Water
 lang: en
 permalink: /projects/smart-water/
-project_order: 4
+project_order: 5
 period: 2018–2022
 summary: "NTNU and Ålesund municipality developed sensing, data analysis and models for the city's drinking-water source, distribution network and wastewater system."
 funding:

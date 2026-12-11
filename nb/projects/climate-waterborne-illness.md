@@ -2,7 +2,7 @@
 title: Klimaendringer og vannbåren sykdom
 lang: nb
 permalink: /nb/projects/climate-waterborne-illness/
-project_order: 5
+project_order: 6
 period: 2015–2019
 summary: "En studie av hvordan ekstremvær og klimaendringer påvirker drikkevannskvaliteten og risikoen for vannbåren sykdom i Norge."
 funding:

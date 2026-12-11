@@ -2,7 +2,7 @@
 title: PLASTPATH
 lang: nn
 permalink: /nn/projects/plastpath/
-project_order: 3
+project_order: 4
 period: 2020–2024
 summary: "Ein studie av om mikroplast fører med seg mat- og vassborne sjukdomsframkallande mikrobar gjennom avløpsvatn, ferskvatn og matkjeda."
 funding:

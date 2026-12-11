@@ -4,7 +4,7 @@ The website's code and its text content are licensed separately.
 
 ## Code: MIT
 
-The layouts, includes, stylesheets, scripts and configuration are licensed under the MIT License in [LICENSE](LICENSE). This covers `_layouts/`, `_includes/`, `assets/css/`, `assets/js/`, `_config.yml` and `Gemfile`.
+The layouts, includes, stylesheets, scripts and configuration are licensed under the MIT License in [LICENSE](LICENSE). This covers `_layouts/`, `_includes/`, `assets/css/`, `assets/js/`, `tools/`, `.github/`, `_config.yml` and `Gemfile`.
 
 ## Text content: CC BY 4.0
 

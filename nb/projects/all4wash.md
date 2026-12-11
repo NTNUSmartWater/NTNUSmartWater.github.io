@@ -6,7 +6,7 @@ project_order: 3
 period: 2022–2026
 summary: "Et internasjonalt samarbeid om inkluderende utdanning og forskning innen vannforsyning, sanitær og hygiene."
 funding:
-  - funder: Norsk partnerskapsprogram for globalt akademisk samarbeid (NORPART)
+  - funder: Direktoratet for høyere utdanning og kompetanse (HK-dir), NORPART-programmet
     award: "NORPART-2021/10027"
     award_url: "https://espressoprojects.hkdir.no/?project=NORPART-2021/10027"
 partners:

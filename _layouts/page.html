@@ -16,7 +16,7 @@ layout: default
   <div class="page-body">
     {% if page.banner %}
     <figure class="page-banner">
-      <img src="{{ page.banner.file | prepend: '/assets/images/resources/' | append: '.jpg' | relative_url }}" alt="{{ page.banner.alt | escape }}">
+      <img src="{{ page.banner.file | prepend: '/assets/images/resources/' | append: '.jpg' | relative_url }}" alt="{{ page.banner.alt | escape }}"{% if page.banner.width %} width="{{ page.banner.width }}" height="{{ page.banner.height }}"{% endif %}>
       {% if page.banner.credit %}<figcaption class="photo-credit">{{ page.banner.credit | escape }}</figcaption>{% endif %}
     </figure>
     {% endif %}

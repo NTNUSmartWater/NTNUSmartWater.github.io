@@ -29,7 +29,7 @@ blurbs:
     text: "NTNU's full-scale outdoor test centre for maritime and marine technology, part of the Norwegian Ocean Technology Center. Based at NTNU Ocean Campus in Ålesund harbour, it covers the coast and fjords from Fosnavåg to Geiranger and provides sea and aerial drones and a research vessel, as well as computational resources for managing research data."
   - title: "Environmental monitoring systems"
     url: "/resources/monitoring-equipment/"
-    text: "Monitoring systems that the group operates in cooperation with Ålesund municipality primarily at Brusdalsvatnet, a drinking-water source for Ålesund and the neighboring municipalities."
+    text: "Monitoring systems that the group operates in cooperation with Ålesund municipality primarily at Brusdalsvatnet, a drinking-water source for Ålesund and the neighbouring municipalities."
     photos:
       - file: profiler-buoy
         alt: "The yellow profiler buoy, with solar panels and an instrument mast, moored on Brusdalsvatnet."

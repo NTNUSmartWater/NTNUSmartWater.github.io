@@ -5,6 +5,8 @@ permalink: /nb/resources/monitoring-equipment/
 parent: resources
 banner:
   file: brusdalsvatnet-panorama
+  width: 2400
+  height: 606
   alt: "Panorama over Brusdalsvatnet en stille dag, med den skogkledde strandlinjen speilet i vannet."
   credit: "Russell Primeau, 2024"
 # Fixed stations come before vehicles. In each group, the one that measures water quality
@@ -35,7 +37,7 @@ blurbs:
     maker: "Maritime Robotics"
     maker_url: "https://www.maritimerobotics.com/"
     model: "Otter"
-    text: "Et ubemannet overflatefartøy av typen Otter fører en multiparametersonde av typen AML-3 XC fra AML Oceanographic langs programmerte ruter og kartlegger vannkvaliteten i innsjøen mellom de faste målepunktene."
+    text: "Et ubemannet overflatefartøy av typen Otter fører en multiparametersonde av typen AML-3 XC fra AML Oceanographic langs programmerte ruter og kartlegger vannkvaliteten i innsjøen mellom de faste målepunktene, som profileringsbøyen."
     photos:
       - file: otter-on-lake
         alt: "Det ubemannede overflatefartøyet Otter, merket med logoene til NTNU og Ålesund kommune, på innsjøen."
@@ -66,8 +68,8 @@ blurbs:
         credit: "Joseph Kwarko-Kyei, 2024"
 ---
 
-Gruppen samarbeider med vann- og avløpsavdelingen i Ålesund kommune om å overvåke miljøforholdene og hvordan de påvirker vannsystemet i Ålesund. Mye av arbeidet gjelder Brusdalsvatnet, den viktigste drikkevannskilden for Ålesund og flere nabokommuner.
+Gruppen samarbeider tett med vann- og avløpsavdelingen i Ålesund kommune om å overvåke miljøforholdene og hvordan de samvirker med vanninfrastrukturen i Ålesund. Mye av arbeidet gjelder Brusdalsvatnet, en drikkevannskilde for Ålesund og flere nabokommuner.
 
-Pågående og tidligere undersøkelser bruker innsjøen som case for digitalisering og automatisering i kildevern, blant annet i prosjektene [DigiWater]({{ '/nb/projects/digiwater/' | relative_url }}), [Smart Water]({{ '/nb/projects/smart-water/' | relative_url }}) og [Klimaendringer og vannbåren sykdom]({{ '/nb/projects/climate-waterborne-illness/' | relative_url }}).
+Tidligere og pågående undersøkelser bruker innsjøen som case for digitaliserings- og automatiseringsteknologi i kildevern, blant annet i prosjektene [DigiWater]({{ '/nb/projects/digiwater/' | relative_url }}), [Smart Water]({{ '/nb/projects/smart-water/' | relative_url }}) og [Klimaendringer og vannbåren sykdom]({{ '/nb/projects/climate-waterborne-illness/' | relative_url }}).
 
 {% include blurbs.html %}

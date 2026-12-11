@@ -26,10 +26,10 @@ blurbs:
   - title: "Fjordlab Ålesund"
     url: "https://www.ntnu.no/norskhavteknologisenter/fjordlab/alesund"
     language: "nb"
-    text: "NTNU sitt fullskala utandørs testsenter for maritim og marin teknologi og ein del av Norsk havteknologisenter. Senteret har base ved NTNU Ocean Campus i Ålesund hamn, dekkjer kysten og fjordane frå Fosnavåg til Geiranger og har sjø- og luftdronar og eit forskingsfartøy."
+    text: "NTNU sitt fullskala utandørs testsenter for maritim og marin teknologi og ein del av Norsk havteknologisenter. Senteret har base ved NTNU Ocean Campus i Ålesund hamn, dekkjer kysten og fjordane frå Fosnavåg til Geiranger og har sjø- og luftdronar og eit forskingsfartøy, i tillegg til datakraft for forvalting av forskingsdata."
   - title: "System for miljøovervaking"
     url: "/resources/monitoring-equipment/"
-    text: "Overvakingssystem som gruppa driv saman med Ålesund kommune i Brusdalsvatnet, den viktigaste drikkevasskjelda for Ålesund, frå ei profileringsbøye og ein vêrstasjon til ubemanna overflatefartøy."
+    text: "Overvakingssystem som gruppa driv i samarbeid med Ålesund kommune, først og fremst ved Brusdalsvatnet, ei drikkevasskjelde for Ålesund og nabokommunane."
     photos:
       - file: profiler-buoy
         alt: "Den gule profileringsbøya med solcellepanel og instrumentmast, forankra i Brusdalsvatnet."
@@ -45,7 +45,7 @@ blurbs:
         credit: "Russell Primeau, 2024"
   - title: "Digitale verktøy og programvareutvikling"
     url: "/resources/digital-tools/"
-    text: "Verktøy som gruppa utviklar og validerer for overvaking, modellering og styring av vassystem, mellom anna nettplattformer for hydrodynamisk simulering og vasskvalitetssimulering."
+    text: "Verktøy for overvaking, modellering, tolking og styring av vassystem og data, utvikla av gruppa."
 ---
 
 {% include blurbs.html %}

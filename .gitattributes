@@ -1,0 +1,7 @@
+# Store and check out text with LF line endings on every platform, so editors and tools agree.
+* text=auto eol=lf
+
+*.jpg binary
+*.png binary
+*.ico binary
+*.woff2 binary

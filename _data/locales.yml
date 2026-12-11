@@ -1,6 +1,8 @@
 en:
   name: English
   prefix: ""
+  # NTNU's site in this language, for the footer links to the department, faculty, university and campus.
+  ntnu_site: https://www.ntnu.edu
   skip: Skip to content
   menu: Main navigation
   languages: Languages
@@ -59,16 +61,17 @@ en:
     news: News & outreach
     resources: Resources
   roles:
-    head: Group Leader
-    faculty_staff: Faculty & Staff
+    head: Group leader
+    faculty_staff: Faculty & staff
     postdocs: Postdoctoral fellows
     doctoral: PhD candidates
     phd_graduates: PhD graduates
-    masters_alumni: Master’s graduates
+    masters_alumni: Master's graduates
 
 nb:
   name: Norsk bokmål
   prefix: /nb
+  ntnu_site: https://www.ntnu.no
   skip: Hopp til innhold
   menu: Hovedmeny
   languages: Språk
@@ -137,6 +140,7 @@ nb:
 nn:
   name: Norsk nynorsk
   prefix: /nn
+  ntnu_site: https://www.ntnu.no
   skip: Hopp til innhald
   menu: Hovudmeny
   languages: Språk

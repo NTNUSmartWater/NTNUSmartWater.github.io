@@ -170,6 +170,7 @@ h3 { font-size: 1.1rem; font-weight: 700; }
 .nav-list {
   display: flex;
   flex-wrap: wrap;
+  column-gap: clamp(1rem, 3vw, 2.1rem);
   margin-block: 0;
 }
 
@@ -237,8 +238,6 @@ h3 { font-size: 1.1rem; font-weight: 700; }
 }
 
 .primary-nav { border-top: 1px solid var(--line); }
-
-.nav-list { column-gap: clamp(1rem, 3vw, 2.1rem); }
 
 .nav-list a {
   display: block;
@@ -400,10 +399,6 @@ main { flex: 1 0 auto; }
   font-size: .85rem;
 }
 
-@media (max-width: 40rem) {
-  .photo-grid { grid-template-columns: 1fr 1fr; }
-}
-
 .photo-grid img {
   display: block;
   width: 100%;
@@ -546,6 +541,7 @@ main { flex: 1 0 auto; }
   .nav-list a { min-height: 2.5rem; padding-block: .55rem .45rem; font-size: .9rem; }
   .lead { font-size: 1.06rem; }
   .page-header { margin-bottom: 1.1rem; }
+  .photo-grid { grid-template-columns: 1fr 1fr; }
 }
 
 /* NTNU blue as the footer background, with white text. */
@@ -555,7 +551,10 @@ main { flex: 1 0 auto; }
   color: #fff;
 }
 
-.site-footer a { color: #fff; }
+.site-footer a {
+  color: #fff;
+  font-size: .94rem;
+}
 
 /* Two columns, organisation and contact, with the licence on its own row below. */
 .footer-layout {
@@ -578,4 +577,3 @@ main { flex: 1 0 auto; }
   .footer-license { white-space: nowrap; }
   .footer-license { grid-column: 1 / -1; }
 }
-.site-footer a { font-size: .94rem; }

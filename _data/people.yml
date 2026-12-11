@@ -1,3 +1,7 @@
+# Publications can list theses by people who are not on this roster: a doctorate co-supervised by
+# a member for a collaborator's group (Di Wu, 2022), or a master's degree from another institution
+# that a member co-supervised (Luis Baldeon Franco, USN, 2023). Add such a person here only when
+# their lab affiliation is confirmed, not because a member supervised their thesis.
 groups:
   - head
   - faculty_staff
@@ -23,7 +27,7 @@ members:
     initials: KF
     group: faculty_staff
     roles:
-      en: Assistant Professor
+      en: Assistant professor
       nb: Universitetslektor
       nn: Universitetslektor
     links:
@@ -53,7 +57,7 @@ members:
     initials: TB
     group: doctoral
     links:
-      ntnu: https://www.ntnu.no/ansatte/themba.baloyi
+      ntnu: https://www.ntnu.edu/employees/themba.baloyi
       orcid: https://orcid.org/0000-0002-8861-7667
       nva: https://nva.sikt.no/research-profile/1813689
 
@@ -66,6 +70,7 @@ members:
       nva: https://nva.sikt.no/research-profile/1516805
 
   - name: Cristian Muñoz Mas
+    family_name: Muñoz Mas
     initials: CM
     group: doctoral
     links:

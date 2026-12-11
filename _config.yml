@@ -12,6 +12,9 @@ url: https://ntnusmartwater.github.io
 baseurl: ""
 markdown: kramdown
 theme: null
+# Writes /sitemap.xml, which robots.txt names. Pages with `sitemap: false` are left out.
+plugins:
+  - jekyll-sitemap
 
 defaults:
   - scope:

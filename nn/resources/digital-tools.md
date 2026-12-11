@@ -10,7 +10,7 @@ blurbs:
     url: "https://github.com/NTNUSmartWater/DigiH2O-Platform"
     licence: "GPL-3.0"
     projects: ["/projects/digiwater/"]
-    text: "DigiH2O-Platform er utvikla i samarbeid med Ålesund kommune. Det er ei nettbasert plattform, drifta frå ein Windows-tenar, som gir ferdig oppsett hydrodynamisk simulering og vasskvalitetssimulering basert på den opne modellpakken Delft3D FM. Kopling til nedbørfeltmodellen wflow er delvis implementert i ei utviklingsgrein. Målet er å gjere simuleringsbasert scenarioanalyse tilgjengeleg for brukarar som kommunale vassforsyningsleiarar, som kanskje manglar ressursane og kompetansen som trengst for å utvikle slike modellar og arbeidsflytar frå kjeldekoden åleine. Den nærskylde HydroAI Platform er ein nettapplikasjon for fleire brukarar frå gruppa som i tillegg har modellkalibrering og nedbørfelthydrologi."
+    text: "DigiH2O-Platform er ei nettbasert plattform, drifta frå ein Windows-tenar, som gir ferdig oppsett hydrodynamisk simulering og vasskvalitetssimulering basert på den opne modellpakken Delft3D FM. Kopling til den hydrologiske modellpakken wflow er under utvikling. Plattforma er utvikla i samarbeid med Ålesund kommune, med mål om å gjere simuleringsbasert scenarioanalyse tilgjengeleg for brukarar som kommunale vassforsyningsleiarar, som kanskje manglar dei spesialiserte ressursane og kapasiteten som trengst for å byggje slike arbeidsflytar frå rådata og kjeldekode. Etterfølgjaren HydroAI Platform er ein nettapplikasjon for fleire brukarar som i tillegg har modellkalibrering og nedbørfelthydrologi."
     resources:
       - label: "Delft3D FM"
         url: "https://oss.deltares.nl/web/delft3dfm"
@@ -19,15 +19,11 @@ blurbs:
       - label: "HydroAI Platform"
         url: "https://github.com/Lam-V-Nguyen/HydroAI-Platform"
   - title: "HWQSS"
+    projects: ["/projects/climate-waterborne-illness/"]
     text: "Eit tidlegare verktøy frå gruppa for hydrodynamisk simulering og vasskvalitetssimulering. Den første hydrodynamiske vasskvalitetsmodellen til gruppa for Brusdalsvatnet vart laga med GEMSS (Generalized Environmental Modeling System for Surfacewaters) i KLIMAFORSK-prosjektet."
     publications: ["https://doi.org/10.3390/w11030527"]
-    resources:
-      - label: "Prosjektet Klimaendringar og vassboren sjukdom"
-        url: "/projects/climate-waterborne-illness/"
 ---
 
-Ein viktig del av forskinga i gruppa er å utvikle og validere digitale verktøy for overvaking, modellering og styring av vassystem. Nokre av verktøya er offentleg tilgjengelege, medan andre kan gjerast tilgjengelege etter avtale.
-
-Gruppa publiserer verktøya med open kjeldekode på [GitHub](https://github.com/NTNUSmartWater).
+Ein viktig del av forskinga i gruppa er å utvikle og validere digitale verktøy for overvaking, modellering og styring av vassystem. Nokre av verktøya er offentleg tilgjengelege på [GitHub](https://github.com/NTNUSmartWater), medan andre kan gjerast tilgjengelege etter avtale.
 
 {% include blurbs.html %}

@@ -5,7 +5,7 @@
     "url": "https://nva.sikt.no/registration/01a22333176b-81c9b590-4a4e-41de-a145-5f656593d199",
     "language": "en",
     "venue": "Science of the Total Environment",
-    "date": "2026-12-20",
+    "date": "2026-12",
     "year": 2026,
     "authors": [
       "Themba Baloyi",
@@ -94,7 +94,7 @@
     "date": "2025-06-06",
     "year": 2025,
     "authors": [
-      "SImon Alexander Feet Völker"
+      "Simon Alexander Feet Völker"
     ]
   },
   {
@@ -218,7 +218,7 @@
     "date": "2024-08-05",
     "year": 2024,
     "authors": [
-      "Russell Burch Primeau",
+      "Russell Primeau",
       "Razak Seidu",
       "Guoyuan Li"
     ]
@@ -326,7 +326,7 @@
     "date": "2024",
     "year": 2024,
     "authors": [
-      "Lam Nguyen Van"
+      "Lam Van Nguyen"
     ]
   },
   {
@@ -338,7 +338,7 @@
     "date": "2024",
     "year": 2024,
     "authors": [
-      "Russell Burch Primeau"
+      "Russell Primeau"
     ]
   },
   {
@@ -388,7 +388,7 @@
     "date": "2023-12-08",
     "year": 2023,
     "authors": [
-      "Lam Nguyen Van",
+      "Lam Van Nguyen",
       "Dieu Tien Bui",
       "Razak Seidu"
     ]
@@ -456,7 +456,7 @@
       "Sang Nguyen Van",
       "Long Khuong Van",
       "Dung Tran Tuan",
-      "Lam Nguyen Van",
+      "Lam Van Nguyen",
       "Bui Cong Que",
       "Do Van Mong",
       "Bui Dang Quang",
@@ -505,8 +505,8 @@
     "date": "2023-05-30",
     "year": 2023,
     "authors": [
-      "Lam Nguyen Van",
-      "Seidu Razak"
+      "Lam Van Nguyen",
+      "Razak Seidu"
     ]
   },
   {
@@ -566,7 +566,7 @@
     "kind": "masters",
     "title": "Geo-romlig analyse av overvannsavrenning fra en motorvei i nedbørsfeltet til Brusdalsvatnet i Ålesund",
     "url": "https://nva.sikt.no/registration/019913dca178-691ac660-3ed2-4968-a89f-f60cb356106f",
-    "language": "en",
+    "language": "nb",
     "venue": "",
     "date": "2023",
     "year": 2023,
@@ -597,7 +597,7 @@
     "date": "2023",
     "year": 2023,
     "authors": [
-      "Lam Nguyen Van",
+      "Lam Van Nguyen",
       "Dieu Tien Bui",
       "Razak Seidu"
     ]
@@ -611,8 +611,8 @@
     "date": "2022-12-07",
     "year": 2022,
     "authors": [
-      "Lam Nguyen Van",
-      "Seidu Razak"
+      "Lam Van Nguyen",
+      "Razak Seidu"
     ]
   },
   {
@@ -671,7 +671,7 @@
     "date": "2022-01-19",
     "year": 2022,
     "authors": [
-      "Lam Nguyen Van",
+      "Lam Van Nguyen",
       "Hoese Michel Tornyeviadzi",
       "Dieu Tien Bui",
       "Razak Seidu"
@@ -854,7 +854,7 @@
     "date": "2021",
     "year": 2021,
     "authors": [
-      "Lam Nguyen Van",
+      "Lam Van Nguyen",
       "Dieu Tien Bui",
       "Razak Seidu"
     ]
@@ -961,7 +961,7 @@
     "authors": [
       "Van-Sang Nguyen",
       "Van-Tuyen Pham",
-      "Lam Nguyen Van",
+      "Lam Van Nguyen",
       "Ole Baltazar Andersen",
       "Rene Forsberg",
       "Dieu Tien Bui"
@@ -1115,7 +1115,7 @@
     "kind": "bachelors",
     "title": "Prosjektering av stolpebygg til landbruksformål, vurderinger av ulike konstruksjonsløsninger og oppretting av saksdokumenter til søknad om byggetillatelse",
     "url": "https://nva.sikt.no/registration/0198ef0470b8-c4ac373f-43c4-43eb-bd55-2f88cae1ce2b",
-    "language": "",
+    "language": "nb",
     "venue": "",
     "date": "2020",
     "year": 2020,
@@ -1127,7 +1127,7 @@
     "kind": "bachelors",
     "title": "Overvannshåndtering fra veianlegg",
     "url": "https://nva.sikt.no/registration/0198eef7ba1f-3b906752-af9c-4431-8650-1b82a9ba0186",
-    "language": "",
+    "language": "nb",
     "venue": "",
     "date": "2020",
     "year": 2020,
@@ -1152,7 +1152,7 @@
     "kind": "bachelors",
     "title": "Evaluering av SCALGO Live og MIKE URBAN for kartlegging av overvann",
     "url": "https://nva.sikt.no/registration/0198ef09ed64-600f8737-d91f-4143-bbc0-73410c4d8427",
-    "language": "",
+    "language": "nb",
     "venue": "",
     "date": "2020",
     "year": 2020,
@@ -1164,7 +1164,7 @@
     "kind": "bachelors",
     "title": "Design av elektroflokkuleringsreaktor",
     "url": "https://nva.sikt.no/registration/0198ef077eff-98613879-4776-4aa3-b90e-3f8013b01c54",
-    "language": "",
+    "language": "nb",
     "venue": "",
     "date": "2020",
     "year": 2020,
@@ -1530,19 +1530,6 @@
       "Poovendhery Reddy",
       "Razak Seidu",
       "Thor Axel Stenstrom"
-    ]
-  },
-  {
-    "kind": "masters",
-    "title": "Wastewater Management in Ålesund Kommune: Status, performance,impacts and suggested secondary wastewater treatment processes",
-    "url": "https://nva.sikt.no/registration/0198cc520a64-16ccb05c-3033-46d2-a4b8-23638f8d3dfd",
-    "language": "no",
-    "venue": "",
-    "date": "2018",
-    "year": 2018,
-    "authors": [
-      "Razak Seidu",
-      "Andreas Longva"
     ]
   },
   {

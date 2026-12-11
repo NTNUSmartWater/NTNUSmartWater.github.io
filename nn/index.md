@@ -5,7 +5,7 @@ permalink: /nn/
 description: "Forsking på vasskvalitet, reinsing, hydraulikk og digitale vassystem ved NTNU i Ålesund."
 ---
 
-Forskingsgruppa ved NTNU i Ålesund kombinerer laboratorie- og feltmålingar med modellar for å betre overvaking, reinsing og forvalting av vatn.
+Smart Water Lab er eit forskingslaboratorium for vass- og miljøteknikk ved NTNU i Ålesund. Laboratoriet høyrer til forskingsgruppa for smart infrastruktur ved Institutt for havromsoperasjonar og byggteknikk (IHB) og arbeider med å utvikle «smarte» vassystem for effektiv drift, vedlikehald og heilskapleg forvalting av vass- og avløpssystem.
 
 ## Forskingsområde
 

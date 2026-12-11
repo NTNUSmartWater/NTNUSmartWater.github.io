@@ -8,7 +8,10 @@
 <html lang="{{ language }}">
 <head>
   <meta charset="utf-8">
+  {%- comment -%} GitHub Pages cannot send headers, so the policy is set here. Every resource is served from this site. {%- endcomment %}
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
   <title>{{ page.title | escape }}{% unless page.title == site.title %} · {{ site.title | escape }}{% endunless %}</title>
   {% assign description = page.description | default: page.lead | default: page.summary -%}
   {% if description %}<meta name="description" content="{{ description | escape }}">{% endif %}
@@ -29,7 +32,7 @@
     <div class="wrap masthead">
       <a class="site-name" href="{{ '/' | prepend: locale.prefix | relative_url }}">
         <img class="site-logo" src="{{ '/assets/images/logo.png' | relative_url }}" alt="" width="48" height="48">
-        {{ site.title }} <span>{{ site.campus | escape }}</span>
+        {{ site.title | escape }} <span>{{ site.campus | escape }}</span>
       </a>
       <details class="language-picker">
         <summary><span class="visually-hidden">{{ locale.languages }} · </span>{{ locale.name }}</summary>
@@ -68,10 +71,10 @@
   <footer class="site-footer">
     <div class="wrap footer-layout">
       <ul class="footer-org">
-        <li><a href="https://www.ntnu.edu/ihb">{{ locale.affiliation }}</a></li>
-        <li><a href="https://www.ntnu.edu/iv">{{ locale.faculty }}</a></li>
-        <li><a href="https://www.ntnu.edu/">{{ locale.university }}</a></li>
-        <li><a href="https://www.ntnu.edu/alesund">{{ site.campus | escape }}</a></li>
+        <li><a href="{{ locale.ntnu_site }}/ihb">{{ locale.affiliation }}</a></li>
+        <li><a href="{{ locale.ntnu_site }}/iv">{{ locale.faculty }}</a></li>
+        <li><a href="{{ locale.ntnu_site }}/">{{ locale.university }}</a></li>
+        <li><a href="{{ locale.ntnu_site }}/alesund">{{ site.campus | escape }}</a></li>
       </ul>
       <ul class="footer-contact">
         <li>{{ locale.contact }}: <a href="{{ site.contact.profile[language] }}">{{ site.contact.name | escape }}</a>, {{ locale.contact_title }}</li>

@@ -6,6 +6,7 @@
 #
 #   date:    YYYY-MM-DD, or `year:` when only the year is known
 #   language: language of the linked page (en, nb or nn)
+#   paywalled: true when the story is for subscribers only
 
 - title: Heider for innsats i vatn- og miljøfag
   url: https://www.ntnu.no/aktuelt/skulstad-mottek-heider-for-innsats-i-vatn-og-miljofag-av-ntnu
@@ -59,6 +60,16 @@
     nb: Direktoratet for høyere utdanning og kompetanse presenterer ALL4WASH, ledet av Razak Seidu, som eksempel på hvordan akademiske partnerskap og studentmobilitet bidrar til bærekraftig vannforsyning.
     nn: Direktoratet for høgare utdanning og kompetanse presenterer ALL4WASH, leidd av Razak Seidu, som døme på korleis akademiske partnarskap og studentmobilitet bidreg til berekraftig vassforsyning.
 
+- title: Påfyll med sikkerhet på menyen i Ålesund
+  url: https://www.ntnu.no/aktuelt/pafyll-med-sikkerhet-pa-menyen-i-alesund
+  outlet: NTNU
+  date: 2024-09-27
+  language: nb
+  summary:
+    en: NTNU announced the autumn edition of Påfyll, its popular-science talk show, at Parken kulturhus in Ålesund on 14 October 2024, on the theme of safety and preparedness. Razak Seidu was to speak on safe drinking water and sanitation, drawing on DigiWater and the group's other research, together with Andreas Relling of Ålesund municipality.
+    nb: NTNU kunngjorde høstens Påfyll, NTNUs populærvitenskapelige talkshow, i Parken kulturhus i Ålesund 14. oktober 2024, med sikkerhet og beredskap som tema. Razak Seidu skulle snakke om trygt drikkevann og sanitær, med utgangspunkt i DigiWater og gruppens øvrige forskning, sammen med Andreas Relling fra Ålesund kommune.
+    nn: NTNU kunngjorde haustens Påfyll, det populærvitskaplege talkshowet til NTNU, i Parken kulturhus i Ålesund 14. oktober 2024, med tryggleik og beredskap som tema. Razak Seidu skulle snakke om trygt drikkevatn og sanitær, med utgangspunkt i DigiWater og anna forsking i gruppa, saman med Andreas Relling frå Ålesund kommune.
+
 - title: Digital tvilling skal sikre reint drikkevatn i Ålesund
   url: https://www.universitetsavisa.no/brusdalsvatnet-drikkevann-forureining/digital-tvilling-skal-sikre-reint-drikkevatn-i-alesund/388929
   outlet: Universitetsavisa
@@ -74,3 +85,36 @@
       outlet: Anlegg & Transport
       date: 2023-10-18
       language: nb
+    - title: Digital tvilling sikrar drikkevatnet i framtida
+      url: https://web.archive.org/web/20231203213344/https://nyheter.ntnu.no/digital-tvilling-sikrar-drikkevatnet-i-framtida/
+      archived: true
+      outlet: NTNU Nyheter
+      date: 2023-10-18
+      language: nn
+    - title: Forsker på Brusdalsvatnet
+      url: https://bypatrioten.com/byblogg/forsker-pa-brusdalsvatnet/
+      outlet: Bypatrioten
+      date: 2023-10-22
+      language: nb
+
+- title: Teknologi gir miljøgevinst for reint vatn
+  url: https://web.archive.org/web/20241112084347/https://nyheter.ntnu.no/teknologi-gir-miljogevinst-for-reint-vatn/
+  archived: true
+  outlet: NTNU Nyheter
+  date: 2021-06-18
+  language: nn
+  summary:
+    en: NTNU and Ålesund municipality presented the Smart Water project's simulation and visual digital tools for Brusdalsvatnet and the local water supply. Equipment installed in the lake collects and transmits water quality data to a real-time digital twin of the drinking-water source, and the tools show weak points in the pipe network.
+    nb: NTNU og Ålesund kommune presenterte simulering og visuelle digitale verktøy fra Smart Water-prosjektet for Brusdalsvatnet og vannforsyningen i området. Utstyr i vannet samler inn og overfører data om vannkvalitet til en digital tvilling av drikkevannskilden i sanntid, og verktøyene viser svakheter i ledningsnettet.
+    nn: NTNU og Ålesund kommune presenterte simulering og visuelle digitale verktøy frå Smart Water-prosjektet for Brusdalsvatnet og vassforsyninga i området. Utstyr i vatnet samlar inn og overfører data om vasskvalitet til ein digital tvilling av drikkevasskjelda i sanntid, og verktøya viser svakheiter i leidningsnettet.
+
+- title: Unik smart-bøye sjekker drikkevannet vårt
+  url: https://www.smp.no/nyheter/n/w8rq05/unik-smart-boye-sjekker-drikkevannet-vart
+  outlet: Sunnmørsposten
+  date: 2020-06-09
+  language: nb
+  paywalled: true
+  summary:
+    en: Sunnmørsposten reported on the yellow smart buoy deployed in the middle of Brusdalsvatnet on 9 June 2020 to collect continuous data on the condition of the drinking-water source for nearly 70,000 people.
+    nb: Sunnmørsposten omtalte den gule smart-bøya som ble satt ut midt i Brusdalsvatnet 9. juni 2020 for å samle inn data kontinuerlig om tilstanden i drikkevannskilden for nær 70 000 mennesker.
+    nn: Sunnmørsposten omtalte den gule smart-bøya som vart sett ut midt i Brusdalsvatnet 9. juni 2020 for å samle inn data kontinuerleg om tilstanden i drikkevasskjelda for nær 70 000 menneske.

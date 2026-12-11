@@ -26,6 +26,7 @@ en:
   projects_label: Projects
   publication_types: Publication types
   archived_copy: archived copy
+  subscribers_only: subscribers only
   also_covered: "Also covered in:"
   day_suffix: ""
   months: [January, February, March, April, May, June, July, August, September, October, November, December]
@@ -93,6 +94,7 @@ nb:
   projects_label: Prosjekter
   publication_types: Publikasjonstyper
   archived_copy: arkivert kopi
+  subscribers_only: for abonnenter
   also_covered: "Også omtalt i:"
   day_suffix: "."
   months: [januar, februar, mars, april, mai, juni, juli, august, september, oktober, november, desember]
@@ -160,6 +162,7 @@ nn:
   projects_label: Prosjekt
   publication_types: Publikasjonstypar
   archived_copy: arkivert kopi
+  subscribers_only: for abonnentar
   also_covered: "Også omtalt i:"
   day_suffix: "."
   months: [januar, februar, mars, april, mai, juni, juli, august, september, oktober, november, desember]

@@ -10,6 +10,9 @@ funding:
 partners:
   - name: Ålesund kommune
     url: https://alesund.kommune.no/
+news:
+  - https://web.archive.org/web/20241112084347/https://nyheter.ntnu.no/teknologi-gir-miljogevinst-for-reint-vatn/
+  - https://www.smp.no/nyheter/n/w8rq05/unik-smart-boye-sjekker-drikkevannet-vart
 publications:
   - https://doi.org/10.3390/w16091238
   - https://doi.org/10.1016/j.aei.2023.102135

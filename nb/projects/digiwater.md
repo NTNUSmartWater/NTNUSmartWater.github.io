@@ -16,6 +16,7 @@ partners:
 news:
   - https://www.ntnu.no/aktuelt/skulstad-mottek-heider-for-innsats-i-vatn-og-miljofag-av-ntnu
   - https://web.archive.org/web/20260211100100/https://nyheter.ntnu.no/kopling-som-har-gitt-ny-og-nyttig-kunnskap/
+  - https://www.ntnu.no/aktuelt/pafyll-med-sikkerhet-pa-menyen-i-alesund
   - https://www.universitetsavisa.no/brusdalsvatnet-drikkevann-forureining/digital-tvilling-skal-sikre-reint-drikkevatn-i-alesund/388929
 publications:
   - https://doi.org/10.3390/s26196175

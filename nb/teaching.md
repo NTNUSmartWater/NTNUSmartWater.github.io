@@ -1,5 +1,6 @@
 ---
 title: "Undervisning"
+description: "Emner i vann- og avløpsteknikk og bachelorprogrammet i bygg ved NTNU i Ålesund, med undervisere fra Smart Water Lab."
 lang: nb
 permalink: /nb/teaching/
 lead: "Studieprogrammer og emner ved NTNU i Ålesund der gruppens medlemmer underviser."

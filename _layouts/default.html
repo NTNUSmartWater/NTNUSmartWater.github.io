@@ -5,14 +5,15 @@
   {% assign route = route | remove_first: locale.prefix -%}
 {% endif -%}
 <!doctype html>
-<html lang="{{ language }}">
+<html lang="{{ locale.code }}">
 <head>
   <meta charset="utf-8">
   {%- comment -%} GitHub Pages cannot send headers, so the policy is set here. Every resource is served from this site. {%- endcomment %}
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
-  <title>{{ page.title | escape }}{% unless page.title == site.title %} · {{ site.title | escape }}{% endunless %}</title>
+  {%- comment -%} A home page gives its own `title_tag`; other pages add the lab and campus to their title. {%- endcomment %}
+  <title>{% if page.title_tag %}{{ page.title_tag | escape }}{% else %}{{ page.title | escape }} · {{ site.title | escape }} · {{ site.campus | escape }}{% endif %}</title>
   {% assign description = page.description | default: page.lead | default: page.summary -%}
   {% if description %}<meta name="description" content="{{ description | escape }}">{% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -31,7 +32,7 @@
   <header class="site-header">
     <div class="wrap masthead">
       <a class="site-name" href="{{ '/' | prepend: locale.prefix | relative_url }}">
-        <img class="site-logo" src="{{ '/assets/images/logo.png' | relative_url }}" alt="" width="48" height="48">
+        <img class="site-logo" src="{{ '/assets/images/logo.png' | relative_url }}" alt="NTNU" width="48" height="48">
         {{ site.title | escape }} <span>{{ site.campus | escape }}</span>
       </a>
       <details class="language-picker">
@@ -40,7 +41,7 @@
           <ul class="language-list">
             {% for entry in site.data.locales -%}
               {% assign alternate = route | prepend: entry[1].prefix %}
-              <li><a href="{{ alternate | relative_url }}" lang="{{ entry[0] }}" hreflang="{{ entry[0] }}"{% if entry[0] == language %} aria-current="page"{% endif %}>{{ entry[1].name }}</a></li>
+              <li><a href="{{ alternate | relative_url }}" lang="{{ entry[1].code }}" hreflang="{{ entry[0] }}"{% if entry[0] == language %} aria-current="page"{% endif %}>{{ entry[1].name }}</a></li>
             {% endfor %}
           </ul>
         </nav>

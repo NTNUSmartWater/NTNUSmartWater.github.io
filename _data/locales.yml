@@ -1,5 +1,7 @@
 en:
   name: English
+  # Language and region for the page's lang attribute. hreflang uses the language alone, so search engines show the page in every region.
+  code: en-GB
   prefix: ""
   # NTNU's site in this language, for the footer links to the department, faculty, university and campus.
   ntnu_site: https://www.ntnu.edu
@@ -70,6 +72,7 @@ en:
 
 nb:
   name: Norsk bokmål
+  code: nb-NO
   prefix: /nb
   ntnu_site: https://www.ntnu.no
   skip: Hopp til innhold
@@ -139,6 +142,7 @@ nb:
 
 nn:
   name: Norsk nynorsk
+  code: nn-NO
   prefix: /nn
   ntnu_site: https://www.ntnu.no
   skip: Hopp til innhald

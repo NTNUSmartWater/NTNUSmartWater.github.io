@@ -24,6 +24,8 @@ LINK_ORDER = %w[ntnu thesis doctoral_thesis orcid nva scholar].freeze
 # A partner with one of these notes is the project owner, which is listed first.
 OWNER_NOTES = ["project owner", "prosjektansvarlig", "prosjektansvarleg"].freeze
 LANGUAGE_CODE = /\A[a-z]{2,3}\z/
+# A lang or hreflang attribute may add a region, as the page's <html lang> does (en-GB).
+LANGUAGE_TAG = /\A[a-z]{2,3}(-[A-Z]{2})?\z/
 
 options = { site: File.join(ROOT, "_site"), base: nil }
 OptionParser.new do |o|
@@ -280,7 +282,7 @@ if Dir.exist?(site)
       %w[lang hreflang].each do |attribute|
         value = node[attribute]
         next if value.nil? || (attribute == "hreflang" && value == "x-default")
-        error(rel, "#{attribute}=#{value.inspect} is not a language code") unless value.match?(LANGUAGE_CODE)
+        error(rel, "#{attribute}=#{value.inspect} is not a language tag") unless value.match?(LANGUAGE_TAG)
       end
     end
     doc.css("img").each { |img| error(rel, "image without alt: #{img['src']}") unless img.key?("alt") }

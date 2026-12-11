@@ -1,5 +1,6 @@
 ---
 title: "Systemer for miljøovervåking"
+description: "Profileringsbøye, værstasjon og ubemannede overflatefartøy som overvåker vannkvaliteten i Brusdalsvatnet, en drikkevannskilde for Ålesund."
 lang: nb
 permalink: /nb/resources/monitoring-equipment/
 parent: resources

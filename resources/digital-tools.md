@@ -1,5 +1,6 @@
 ---
 title: "Digital tools & software development"
+description: "Smart Water Lab software for modelling water systems, including DigiH2O-Platform for hydrodynamic and water quality simulation with Delft3D FM."
 lang: en
 permalink: /resources/digital-tools/
 parent: resources

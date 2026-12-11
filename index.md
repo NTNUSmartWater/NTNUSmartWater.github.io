@@ -1,5 +1,6 @@
 ---
 title: "Smart Water Lab"
+title_tag: "Smart Water Lab · Water engineering research at NTNU Ålesund"
 lang: en
 permalink: /
 description: "Research on water quality, treatment, hydraulics and digital water systems at NTNU Ålesund."

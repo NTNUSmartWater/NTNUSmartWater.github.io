@@ -1,5 +1,6 @@
 ---
 title: "Teaching"
+description: "Water and wastewater engineering courses and the civil engineering bachelor's programme at NTNU Ålesund, taught by members of the Smart Water Lab."
 lang: en
 permalink: /teaching/
 lead: "Study programmes and courses at NTNU Ålesund taught by members of the group."

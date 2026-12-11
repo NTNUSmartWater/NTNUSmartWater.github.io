@@ -23,6 +23,11 @@ defaults:
     values:
       lang: en
       layout: page
+  # Google Search Console's ownership file: served as is, but kept out of the sitemap.
+  - scope:
+      path: "google689edcc69d5e3cf7.html"
+    values:
+      sitemap: false
 
 exclude:
   - .local

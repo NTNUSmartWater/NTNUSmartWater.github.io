@@ -1,5 +1,6 @@
 ---
 title: "Resources"
+description: "Laboratories, environmental monitoring systems and digital modelling tools that the Smart Water Lab at NTNU Ålesund uses and develops for water research."
 lang: en
 permalink: /resources/
 lead: "Facilities, equipment and digital tools that the group uses and develops."

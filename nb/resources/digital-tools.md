@@ -1,5 +1,6 @@
 ---
 title: "Digitale verktøy og programvareutvikling"
+description: "Programvare fra Smart Water Lab for modellering av vannsystemer, blant annet DigiH2O-Platform for hydrodynamisk simulering og vannkvalitetssimulering med Delft3D FM."
 lang: nb
 permalink: /nb/resources/digital-tools/
 parent: resources

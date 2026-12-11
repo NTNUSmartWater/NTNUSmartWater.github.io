@@ -1,5 +1,6 @@
 ---
 title: "Environmental monitoring systems"
+description: "Profiler buoy, weather station and uncrewed surface vehicles that monitor water quality in Brusdalsvatnet, a drinking-water source for Ålesund."
 lang: en
 permalink: /resources/monitoring-equipment/
 parent: resources
